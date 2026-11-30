@@ -1,181 +1,165 @@
 {
   "schema": 1,
-  "updatedAt": "2026-11-27T14:20:00+01:00",
-  "nextRun": "2026-11-30T07:00:00+01:00",
+  "updatedAt": "2026-11-30T07:20:00+01:00",
+  "nextRun": "2026-11-30T07:55:00+01:00",
   "long": [
     {
-      "name": "IQM Quantum Computers",
-      "ticker": "IQMX",
-      "country": "FI",
+      "name": "Sol-Gel Technologies",
+      "ticker": "SLGL",
+      "country": "IL",
       "exchange": "Nasdaq",
-      "priceEur": 7.17,
-      "hint": "Vorbörslich rund +19 % nach Quantencomputer-Auftrag aus Südkorea",
+      "priceEur": 77.04,
+      "hint": "Über Nacht +54 % vor den Phase-3-Daten zu SGT-610 um 13:00 Uhr",
       "bullets": [
-        "Die Aktie des finnischen Quantencomputer-Herstellers steht vorbörslich bei rund 7,85 $, etwa 19 % über dem Mittwochsschluss von 6,60 $, umgerechnet rund 7,17 €.",
-        "Auslöser ist ein Auftrag über 8 bis 10 Mio. € für einen 54-Qubit-Rechner „Radiance R3“, den der südkoreanische Anbieter QAI in Seoul aufstellt; Umsatz fließt erst 2027.",
-        "Seit Jahresbeginn liegt die Aktie rund 49 % im Minus und hatte im letzten Jahr 25 Tagesbewegungen über 5 %; heute wird nur bis 19:00 Uhr gehandelt."
+        "Im Overnight-Handel stieg die Aktie um 53,6 % auf 84,14 $, umgerechnet rund 77 €; Freitagsschluss war 54,78 $.",
+        "Um 13:00 Uhr kommen die Topline-Daten der Zulassungsstudie zum Hautkrebs-Gel SGT-610 bei Gorlin-Syndrom, um 14:00 Uhr folgt die Telefonkonferenz.",
+        "Das ist ein Ja-oder-Nein-Termin: Eine frühere Phase-3-Studie mit dem Wirkstoff war gescheitert, ein Fehlschlag kann den Sprung komplett umdrehen."
       ],
       "sources": [
         {
-          "title": "StockAnalysis: Premarket Gainers 27.11. (IQMX +18,94 % bei 7,85 $)",
-          "url": "https://stockanalysis.com/markets/premarket/"
+          "title": "RTTNews: Sol-Gel (SLGL) Surges 53% Overnight Ahead Of Phase 3 Gorlin Syndrome Results (29.11.)",
+          "url": "https://www.rttnews.com/3718824/sol-gel-slgl-surges-53-overnight-ahead-of-phase-3-gorlin-syndrome-results.aspx"
         },
         {
-          "title": "IQM: Partnerschaft mit QAI für Quantencomputer in Südkorea",
-          "url": "https://iqm.tech/press-releases/iqm-quantum-computers-partners-with-qai-a-south-korean-quantum-ai-company-to-deploy-a-quantum-computer-in-their-private-ai-data-center-in-korea/"
+          "title": "Sol-Gel: Konferenz zu den Phase-3-Daten am 30.11.",
+          "url": "https://ir.sol-gel.com/news-releases/news-release-details/sol-gel-technologies-host-conference-call-discuss-top-line"
         },
         {
-          "title": "StockStory: Why is IQM Quantum Computers stock soaring today (25.11.)",
-          "url": "https://stockstory.org/us/stocks/nasdaq/iqmx/news/why-up-down/why-is-iqm-quantum-computers-stock-soaring-today"
-        },
-        {
-          "title": "Yahoo Finance: EUR/USD 1,0951, GBP/EUR 1,1972 (27.11., 14:10)",
-          "url": "https://finance.yahoo.com/quote/EURUSD%3DX/"
+          "title": "Yahoo Finance Chart-API: Kurse und EUR/USD 1,0921, EUR/CHF 0,9153, EUR/JPY 174,19, EUR/KRW 1445,2 (30.11., 07:14)",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/EURUSD=X?range=1d&interval=5m"
         }
       ]
     },
     {
-      "name": "Vera Therapeutics",
-      "ticker": "VERA",
-      "country": "US",
-      "exchange": "Nasdaq",
-      "priceEur": 31.87,
-      "hint": "Vorbörslich +18 %, weil die FDA das Vertex-Konkurrenzmittel später prüft",
+      "name": "Maruwa",
+      "ticker": "5344",
+      "country": "JP",
+      "exchange": "Tokio",
+      "priceEur": 272.34,
+      "hint": "Tokio rund +14 %, weil Aktivist ValueAct 6,33 % hält",
       "bullets": [
-        "Vorbörslich steht die Aktie bei 34,90 $, gut 18 % über dem Mittwochsschluss von 29,50 $, umgerechnet rund 31,87 €.",
-        "Die FDA entscheidet über das Vertex-Konkurrenzmittel Povetacicept erst bis spätestens 28. Februar 2027 statt am 30. November.",
-        "Veras Mittel bei IgA-Nephropathie hat damit länger einen Vorsprung; heute ist der erste reguläre Handel nach der Meldung."
+        "Der Keramik-Zulieferer steht in Tokio bei 47.440 Yen, rund 14 % über dem Freitagsschluss von 41.450 Yen, umgerechnet etwa 272 €.",
+        "Der US-Aktivist ValueAct hat 6,33 % offengelegt und will der Führung ausdrücklich Vorschläge machen dürfen.",
+        "ValueAct nennt die Keramikteile unverzichtbar für optische Verbindungen in KI-Rechenzentren, dazu läuft Chip-Rückenwind in Tokio."
       ],
       "sources": [
         {
-          "title": "StockAnalysis: Premarket Gainers 27.11. (VERA +18,31 % bei 34,90 $)",
-          "url": "https://stockanalysis.com/markets/premarket/"
+          "title": "Investing.com: Maruwa-Aktie springt nach Einstieg von US-Aktivist ValueAct um 11 % an (30.11.)",
+          "url": "https://de.investing.com/news/stock-market-news/maruwaaktie-springt-nach-einstieg-von-usaktivist-valueact-um-11--an-93CH-3789400"
         },
         {
-          "title": "24/7 Wall St.: Vera Therapeutics soars after hours as FDA delays Vertex's rival drug (26.11.)",
-          "url": "https://247wallst.com/investing/2026/11/26/vera-therapeutics-stock-soars-after-hours-as-the-fda-delays-vertexs-rival-kidney-drug/"
+          "title": "Matsui: Gewinnerliste Tokio Vormittag 30.11.",
+          "url": "https://finance.matsui.co.jp/news/644489/index"
         },
         {
-          "title": "Yahoo Finance: EUR/USD 1,0951, GBP/EUR 1,1972 (27.11., 14:10)",
-          "url": "https://finance.yahoo.com/quote/EURUSD%3DX/"
+          "title": "Yahoo Finance Chart-API: Kurse und EUR/USD 1,0921, EUR/CHF 0,9153, EUR/JPY 174,19, EUR/KRW 1445,2 (30.11., 07:14)",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/EURUSD=X?range=1d&interval=5m"
         }
       ]
     },
     {
-      "name": "Nebius Group",
-      "ticker": "NBIS",
-      "country": "NL",
-      "exchange": "Nasdaq",
-      "priceEur": 84.99,
-      "hint": "Vorbörslich bis zu +9,5 % in der Erholung der KI-Rechenzentrumswerte",
+      "name": "LG Innotek",
+      "ticker": "011070",
+      "country": "KR",
+      "exchange": "KRX",
+      "priceEur": 218.65,
+      "hint": "Seoul rund +15 % mit der Rally der Chip-Substrat-Werte",
       "bullets": [
-        "Vorbörslich lag die Aktie laut Investing.com zeitweise 9,5 % im Plus, gemessen am Mittwochsschluss von 84,99 $ also bei rund 93 $, umgerechnet rund 85 €.",
-        "Die KI-Cloud-Anbieter erholen sich nach dem Abverkauf: Nebius hatte im letzten Monat rund 50 % verloren, CoreWeave stieg vorbörslich 7,9 %.",
-        "Gegenwind: Laut CNBC drohen Nvidia-Händler den Cloud-Anbietern, keine Chips mehr zu liefern, wenn sie Rechenleistung an chinesische Firmen vermieten."
+        "In Seoul steht die Aktie bei 316.000 Won, rund 15 % über dem Freitagsschluss von 275.500 Won, umgerechnet etwa 219 €.",
+        "Die ganze Gruppe der Chip-Substrat-Hersteller zieht an, Samsung Electro-Mechanics und Isu Petasys liegen ebenfalls kräftig im Plus.",
+        "Der Kospi steigt um gut 4 %, weil Südkorea seinen Börsen-Stabilisierungsfonds aufstockt und Chipwerte nach dem Novemberrutsch zurückkommen."
       ],
       "sources": [
         {
-          "title": "Investing.com: Premarket movers – AI stocks rebound, Vertex slides on FDA review (27.11.)",
-          "url": "https://www.investing.com/news/stock-market-news/premarket-movers-ai-stocks-rebound-vertex-slides-on-fda-review-5053411"
+          "title": "CBC Globe: Semiconductor Substrate Stocks Rally Early in the Week, LG Innotek Soars (30.11.)",
+          "url": "https://cbcglobe.com/en/articles/2026/11/30/semiconductor-substrate-stocks-rally-early-in-the-week-lg-in-4b159219"
         },
         {
-          "title": "TipRanks: Neocloud-Aktien IREN, Nebius, CoreWeave vorbörslich fester (27.11.)",
-          "url": "https://www.tipranks.com/news/neocloud-stocks-iren-nebius-and-coreweave-rally-premarket-despite-new-nvidia-chip-restrictions"
+          "title": "CNBC: Stock market today, Live updates (30.11.)",
+          "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
         },
         {
-          "title": "Yahoo Finance: EUR/USD 1,0951, GBP/EUR 1,1972 (27.11., 14:10)",
-          "url": "https://finance.yahoo.com/quote/EURUSD%3DX/"
+          "title": "Yahoo Finance Chart-API: Kurse und EUR/USD 1,0921, EUR/CHF 0,9153, EUR/JPY 174,19, EUR/KRW 1445,2 (30.11., 07:14)",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/EURUSD=X?range=1d&interval=5m"
         }
       ]
     }
   ],
   "short": [
     {
-      "name": "Alvotech",
-      "ticker": "ALVO",
-      "country": "IS",
-      "exchange": "Nasdaq",
-      "priceEur": 3.46,
-      "hint": "Gericht stoppt US-Start des Simponi-Biosimilars, vorbörslich −10 %",
+      "name": "HODL1",
+      "ticker": "2345",
+      "country": "JP",
+      "exchange": "Tokio",
+      "priceEur": 0.45,
+      "hint": "Tokio rund −22 %, Partnerschaft mit SuperX geplatzt",
       "bullets": [
-        "Vorbörslich fällt die Aktie um 10 % auf 3,79 $, umgerechnet rund 3,46 €.",
-        "Ein US-Bezirksgericht in Virginia hat Janssen eine einstweilige Verfügung gegen AVT05 gewährt, Alvotechs Nachahmer des Rheumamittels Simponi; Alvotech geht in Berufung.",
-        "Dazu kommen schwache Zahlen: Umsatz im dritten Quartal 111,6 Mio. $ statt erwarteter rund 125 Mio. $, die Kasse schrumpfte auf 61,5 Mio. $."
+        "Die Aktie steht in Tokio bei 79 Yen, rund 22 % unter dem Freitagsschluss von 101 Yen, umgerechnet etwa 0,45 €.",
+        "Die geplante Partnerschaft mit der Japan-Tochter von SuperX AI Technology kam nicht zustande, die Absichtserklärung wurde nicht unterschrieben.",
+        "Damit ist auch die Kapitalerhöhung über bis zu rund 2,4 Mrd. Yen geplatzt, der Wertpapierprospekt wurde am Freitag zurückgezogen."
       ],
       "sources": [
         {
-          "title": "Reuters via Boursorama: Alvotech chute après le blocage de son biosimilaire (27.11., 11:29)",
-          "url": "https://www.boursorama.com/bourse/actualites/alvotech-chute-apres-qu-un-tribunal-a-bloque-son-biosimilaire-aux-etats-unis-40ed0dd9677b007de290cc74d644c574"
+          "title": "Matsui: HODL1 fällt weiter, Partnerschaft mit SuperX ohne Einigung (30.11.)",
+          "url": "https://finance.matsui.co.jp/news/644473/index"
         },
         {
-          "title": "Alvotech: Berufung gegen die einstweilige Verfügung zu AVT05 (26.11.)",
-          "url": "https://www.alvotech.com/newsroom/alvotech-to-appeal-us-preliminary-injunction-decision-relating-to-avt05"
+          "title": "Matsui: Verliererliste Tokio Vormittag 30.11.",
+          "url": "https://finance.matsui.co.jp/news/644488/index"
         },
         {
-          "title": "Investing.com: Why is Alvotech stock sliding today? (27.11.)",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-alvotech-stock-sliding-today-93CH-5053270"
-        },
-        {
-          "title": "Yahoo Finance: EUR/USD 1,0951, GBP/EUR 1,1972 (27.11., 14:10)",
-          "url": "https://finance.yahoo.com/quote/EURUSD%3DX/"
+          "title": "Yahoo Finance Chart-API: Kurse und EUR/USD 1,0921, EUR/CHF 0,9153, EUR/JPY 174,19, EUR/KRW 1445,2 (30.11., 07:14)",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/EURUSD=X?range=1d&interval=5m"
         }
       ]
     },
     {
-      "name": "Vertex Pharmaceuticals",
-      "ticker": "VRTX",
-      "country": "US",
-      "exchange": "Nasdaq",
-      "priceEur": 477.7,
-      "hint": "FDA verschiebt Entscheidung zu Povetacicept, vorbörslich gut −7 %",
+      "name": "JBCC Holdings",
+      "ticker": "9889",
+      "country": "JP",
+      "exchange": "Tokio",
+      "priceEur": 11.5,
+      "hint": "Tokio rund −11 %, Großaktionäre geben Aktien ab",
       "bullets": [
-        "Vorbörslich liegt die Aktie gut 7 % im Minus bei rund 523 $, umgerechnet rund 477,70 €.",
-        "Die FDA hat die Prüfung des Nierenmittels Povetacicept um bis zu drei Monate verlängert, neue Frist ist der 28. Februar 2027.",
-        "Heute ist der erste reguläre US-Handel nach der Meldung, wegen Black Friday nur bis 19:00 Uhr deutscher Zeit."
+        "Die Aktie steht in Tokio bei 2.003 Yen, rund 11 % unter dem Freitagsschluss von 2.249 Yen, umgerechnet etwa 11,50 €.",
+        "Auslöser: Meiji Electric Industries und weitere Großaktionäre wollen ihre Pakete abgeben, das drückt auf das Angebot.",
+        "Solche Platzierungen laufen meist mit Abschlag, bis der Preis feststeht, bleibt die Aktie unter Druck."
       ],
       "sources": [
         {
-          "title": "CNBC: Stocks making the biggest moves premarket (27.11.)",
-          "url": "https://www.cnbc.com/2026/11/27/stocks-moving-the-most-today-live-updates.html"
+          "title": "Matsui: Verliererliste Tokio Vormittag 30.11. (JBCC −10,5 %, Aktienabgabe von Großaktionären)",
+          "url": "https://finance.matsui.co.jp/news/644488/index"
         },
         {
-          "title": "Vertex: Verlängerung des PDUFA-Termins für Povetacicept",
-          "url": "https://investors.vrtx.com/news-releases/news-release-details/vertex-announces-extension-pdufa-target-action-date-three-months"
-        },
-        {
-          "title": "Yahoo Finance: EUR/USD 1,0951, GBP/EUR 1,1972 (27.11., 14:10)",
-          "url": "https://finance.yahoo.com/quote/EURUSD%3DX/"
+          "title": "Yahoo Finance Chart-API: Kurse und EUR/USD 1,0921, EUR/CHF 0,9153, EUR/JPY 174,19, EUR/KRW 1445,2 (30.11., 07:14)",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/EURUSD=X?range=1d&interval=5m"
         }
       ]
     },
     {
-      "name": "Power Probe",
-      "ticker": "PWR",
-      "country": "GB",
-      "exchange": "London AIM",
-      "priceEur": 0.63,
-      "hint": "Prognose gesenkt, in London rund −25 %",
+      "name": "Clariant",
+      "ticker": "CLN",
+      "country": "CH",
+      "exchange": "SIX",
+      "priceEur": 11.24,
+      "hint": "Ashland-Übernahme fix, CD&R bekommt 30 % über neue Aktien",
       "bullets": [
-        "Die Aktie des Herstellers von Kfz-Prüfgeräten fiel in London nach einer Geschäftsprognose zeitweise um 26,4 % bis auf 50,6 Pence und lag zuletzt um 52,5 Pence, umgerechnet rund 0,63 €.",
-        "Das US-Geschäft lief im zweiten Halbjahr deutlich schlechter als erwartet; für 2026 nennt die Firma nur noch 34,5 bis 36,0 Mio. $ Umsatz.",
-        "Der Vorstand rechnet damit, dass der Gegenwind ins Jahr 2027 reicht; das Jahrestief liegt bei 42 Pence."
+        "Clariant übernimmt Ashland für 74 $ je Aktie in bar, Unternehmenswert rund 4,7 Mrd. $, fast so groß wie Clariant selbst; Freitagsschluss 10,29 CHF, rund 11,24 €.",
+        "Finanziert wird unter anderem mit neuen Aktien für CD&R, das 30 % hält; der Preis dafür liegt zwischen 9,67 und 10,62 CHF und wird bis 18. Dezember ermittelt.",
+        "Schon als die Gespräche bekannt wurden, fiel die Aktie am 24.11. um gut 4 %; ob heute 7,5 % drin sind, ist offen, denn der Deal war erwartet."
       ],
       "sources": [
         {
-          "title": "Investing.com: Why is Power Probe stock plummeting today? (27.11.)",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-power-probe-stock-plummeting-today-93CH-5053132"
+          "title": "Clariant Ad-hoc: Übernahme von Ashland und Verkauf von Adsorbents (30.11.)",
+          "url": "https://www.globenewswire.com/news-release/2026/11/30/3411636/0/en/clariant-to-become-a-global-consumer-solutions-leader-through-the-acquisition-of-ashland-and-the-divestment-of-adsorbents.html"
         },
         {
-          "title": "London Stock Exchange: Power Probe Trading Update (PWR)",
-          "url": "https://www.londonstockexchange.com/en/news/article/PWR/trading-update/eca5-90-9d-6d-a4-43daab"
+          "title": "Investing.com: Clariant-Aktie unter 10 Franken, Ashland kostet fast so viel wie Clariant selbst (24.11.)",
+          "url": "https://de.investing.com/news/stock-market-news/clariantaktie-unter-10-franken--ashland-kostet-fast-so-viel-wie-clariant-selbst-3783829"
         },
         {
-          "title": "Morningstar/Alliance News: Winners & Losers – Power Probe und Stelrad (27.11.)",
-          "url": "https://global.morningstar.com/en-gb/news/alliance-news/1795773769850525900/winners-losers-tough-market-conditions-hit-power-probe-and-stelrad"
-        },
-        {
-          "title": "Yahoo Finance: EUR/USD 1,0951, GBP/EUR 1,1972 (27.11., 14:10)",
-          "url": "https://finance.yahoo.com/quote/EURUSD%3DX/"
+          "title": "Yahoo Finance Chart-API: Kurse und EUR/USD 1,0921, EUR/CHF 0,9153, EUR/JPY 174,19, EUR/KRW 1445,2 (30.11., 07:14)",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/EURUSD=X?range=1d&interval=5m"
         }
       ]
     }
