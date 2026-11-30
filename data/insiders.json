@@ -1,6 +1,6 @@
 {
   "example": false,
-  "asOf": "2026-11-27",
+  "asOf": "2026-11-30",
   "notes": "Alle Einträge aus SEC-Form-4-Meldungen (Code S = Verkauf am Markt). Zusammengefasst je Person und Tag, Preis = gewichteter Durchschnitt. Seit Juni 2026 habe ich bei TSLA, SPCX und RKLB keinen einzigen Insider-Kauf am Markt gefunden. Viele Verkäufe laufen über vorab festgelegte 10b5-1-Pläne oder decken Steuern – das ist weniger aussagekräftig als ein spontaner Verkauf. Nicht aufgeführt: Musks Optionsausübung bei Tesla am 16.06.2026 mit Einbehalt von Aktien für Steuern (kein Marktverkauf).",
   "trades": [
     {
@@ -494,6 +494,42 @@
         {
           "title": "SEC Form 4: Elon Musk (SPCX), Handel am 02.04.2026",
           "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026044069/wk-form4_1781740812.xml"
+        }
+      ]
+    },
+    {
+      "id": "ins-rklb-klein-2026-11-25",
+      "person": "Frank Klein",
+      "role": "Betriebschef (COO) – automatischer Verkauf nach 10b5-1-Plan vom 19.09.2025",
+      "symbol": "RKLB",
+      "company": "Rocket Lab",
+      "side": "verkauf",
+      "shares": 36860,
+      "priceUsd": 45.0,
+      "date": "2026-11-25",
+      "example": false,
+      "sources": [
+        {
+          "title": "SEC Form 4: Frank Klein (RKLB), Handel am 25.11.2026, gemeldet 27.11.",
+          "url": "https://www.sec.gov/Archives/edgar/data/1819994/000200101126000159/edgardoc.xml"
+        }
+      ]
+    },
+    {
+      "id": "ins-rklb-kampani-2026-11-25",
+      "person": "Arjun Kampani",
+      "role": "SVP und Chefjurist – automatischer Verkauf nach 10b5-1-Plan vom 19.09.2025",
+      "symbol": "RKLB",
+      "company": "Rocket Lab",
+      "side": "verkauf",
+      "shares": 6254,
+      "priceUsd": 44.98,
+      "date": "2026-11-25",
+      "example": false,
+      "sources": [
+        {
+          "title": "SEC Form 4: Arjun Kampani (RKLB), Handel am 25.11.2026, gemeldet 27.11.",
+          "url": "https://www.sec.gov/Archives/edgar/data/1671507/000200101126000158/edgardoc.xml"
         }
       ]
     }

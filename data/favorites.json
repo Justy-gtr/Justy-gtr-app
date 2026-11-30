@@ -1,6 +1,6 @@
 {
   "example": false,
-  "asOf": "2026-11-27",
+  "asOf": "2026-11-30",
   "owner": "Karl",
   "title": "Karls Top 10",
   "note": "Zehn Aktien aus dem ganzen Markt, nicht nur aus dem Musk-Umfeld. Kurse in Euro. Tesla und Rocket Lab stehen mit dabei, weil sie schon in der Bilanz sind. Die älteren Themen Starlink und Tesla Energie bleiben im Treffer-Check, sie sind keine eigenen Aktien.",
@@ -50,7 +50,7 @@
       "symbol": "SPCX",
       "name": "SpaceX",
       "score": 7,
-      "reason": "SpaceX wächst stark (Q3 +161 % Umsatz) und verdient Geld. Im Q3 flossen 16,4 Mrd. US-Dollar in die KI-Sparte, mehr als der Quartalsumsatz. Lock-up am 8.12. und rund 1,9 Billionen US-Dollar Bewertung bleiben das Risiko.",
+      "reason": "SpaceX wächst stark (Q3 +161 % Umsatz) und verdient Geld. Im Q3 flossen 16,4 Mrd. US-Dollar in die KI-Sparte, mehr als der Quartalsumsatz. Lock-up am 8.12. und rund 1,9 Billionen US-Dollar Bewertung bleiben das Risiko. Neu (30.11.): WSJ meldet, die Fusion mit Tesla sei nahe; der nötige Aufschlag für Tesla-Aktionäre ginge zulasten der SpaceX-Aktionäre. Dazu kommt der Washington-Post-Bericht zu Starlink im Iran, den SpaceX zurückweist.",
       "horizon": "langfrist",
       "counterArgument": "Das Q3-Wachstum lag bei plus 161 Prozent Umsatz. Der Schwarm gewichtet die Stärke höher als den Preis.",
       "sources": [
@@ -73,6 +73,14 @@
         {
           "title": "@elonmusk: $100B trajectory",
           "url": "https://x.com/elonmusk/status/2118789262393090314"
+        },
+        {
+          "title": "Investing.com (nach WSJ): SpaceX und Tesla vor Mega-Fusion per Aktientausch (30.11., 04:02)",
+          "url": "https://de.investing.com/news/stock-market-news/spacex-und-tesla-vor-megafusion-per-aktientausch--wsj-3789365"
+        },
+        {
+          "title": "CNBC: SpaceX weist Washington-Post-Bericht über Starlink-Nutzung durch Iran zurück (29.11.)",
+          "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
         }
       ],
       "example": false,
@@ -276,8 +284,8 @@
       "priceEur": 358.15,
       "priceAsOf": "2026-11-23",
       "priceVenue": "Xetra",
-      "swarmNote": "Sawyer nennt sich Investor, Farzad bleibt bei halten. Gary findet die Bewertung zu hoch. Kein lautes Kaufsignal.",
-      "reason": "Tesla liefert, der Speicher wächst, das Autogeschäft schrumpft im Jahresvergleich. Der Großteil des Werts hängt an Versprechen für 2027. Karl traut dem Preis nicht.",
+      "swarmNote": "Sawyer nennt sich Investor, Farzad bleibt bei halten. Gary findet die Bewertung zu hoch. Keine laute Kaufseite.",
+      "reason": "Tesla liefert, der Speicher wächst, das Autogeschäft schrumpft im Jahresvergleich. Der Großteil des Werts hängt an Versprechen für 2027. Karl traut dem Preis nicht. Neu (30.11.): Laut WSJ sind Tesla und SpaceX einer Fusion per Aktientausch nahe; Tesla-Aktionäre dürften rund 20 % Aufschlag verlangen. Bestätigt ist nichts.",
       "counterArgument": "Lieferungen und Speicher wachsen schon jetzt.",
       "example": false,
       "sources": [
@@ -292,6 +300,14 @@
         {
           "title": "@garyblack00 auf X: Geschäft ja, Bewertung nein",
           "url": "https://x.com/garyblack00/status/2117562102982299798"
+        },
+        {
+          "title": "Investing.com (nach WSJ): SpaceX und Tesla vor Mega-Fusion per Aktientausch (30.11., 04:02)",
+          "url": "https://de.investing.com/news/stock-market-news/spacex-und-tesla-vor-megafusion-per-aktientausch--wsj-3789365"
+        },
+        {
+          "title": "Benzinga: WSJ – Tesla-Aktionäre dürften rund 20 % Aufschlag verlangen; TSLA nachts +2,3 % (30.11.)",
+          "url": "https://www.benzinga.com/markets/tech/26/11/63691673/spacex-tesla-merger-20-percent-premium-shay-boloor-tesla-stock"
         }
       ]
     },
