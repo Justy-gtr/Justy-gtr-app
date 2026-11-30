@@ -1,85 +1,93 @@
 {
   "schema": 1,
-  "updatedAt": "2026-11-30T07:38:00+01:00",
-  "nextRun": "2026-11-30T14:00:00+01:00",
+  "updatedAt": "2026-11-30T14:25:00+01:00",
+  "nextRun": "2026-12-01T07:00:00+01:00",
   "long": [
     {
       "name": "Sol-Gel Technologies",
       "ticker": "SLGL",
       "country": "IL",
       "exchange": "Nasdaq",
-      "priceEur": 77.07,
-      "hint": "Über Nacht +54 % vor den Phase-3-Daten zu SGT-610 um 13:00 Uhr",
+      "priceEur": 168.87,
+      "hint": "Vorbörslich rund +236 % nach positiven Phase-3-Daten zu SGT-610",
       "bullets": [
-        "Im Overnight-Handel stieg die Aktie um 53,6 % auf 84,14 $, umgerechnet rund 77 €; Freitagsschluss war 54,78 $.",
-        "Um 13:00 Uhr kommen die Topline-Daten der Zulassungsstudie zum Hautkrebs-Gel SGT-610 bei Gorlin-Syndrom, um 14:00 Uhr folgt die Telefonkonferenz.",
-        "Das ist ein Ja-oder-Nein-Termin: Eine frühere Phase-3-Studie mit dem Wirkstoff war gescheitert, ein Fehlschlag kann den Sprung komplett umdrehen."
+        "Vorbörslich steht die Aktie bei rund 184 $, nach 54,78 $ am Freitag, umgerechnet etwa 169 €.",
+        "Das Gel SGT-610 senkte neue Basalzellkarzinome im Gesicht bei Gorlin-Syndrom um 53 % gegenüber Placebo, das Hauptziel ist erreicht.",
+        "Ein Nebenziel, die operationspflichtigen Tumoren, verfehlte die statistische Signifikanz, das kann den Sprung im regulären Handel bremsen."
       ],
       "sources": [
         {
-          "title": "RTTNews: Sol-Gel (SLGL) Surges 53% Overnight Ahead Of Phase 3 Gorlin Syndrome Results (29.11.)",
-          "url": "https://www.rttnews.com/3718824/sol-gel-slgl-surges-53-overnight-ahead-of-phase-3-gorlin-syndrome-results.aspx"
+          "title": "Yahoo Finance: SLGL Chart inkl. Vorbörse (30.11., 14:21)",
+          "url": "https://finance.yahoo.com/quote/SLGL/"
         },
         {
-          "title": "Sol-Gel: Konferenz zu den Phase-3-Daten am 30.11.",
-          "url": "https://ir.sol-gel.com/news-releases/news-release-details/sol-gel-technologies-host-conference-call-discuss-top-line"
+          "title": "GlobeNewswire: Sol-Gel meldet positive Phase-3-Daten zu SGT-610 (30.11.)",
+          "url": "https://www.globenewswire.com/news-release/2026/11/30/3411801/0/en/sol-gel-technologies-announces-positive-top-line-results-from-pivotal-phase-3-clinical-trial-of-sgt-610-patidegib-gel-2-in-gorlin-syndrome.html"
         },
         {
-          "title": "Yahoo Finance: EUR/USD 1,0918, EUR/JPY 174,30, EUR/KRW 1.445 (30.11., 07:36)",
+          "title": "Yahoo Finance: EUR/USD 1,0903 (30.11., 14:20)",
           "url": "https://finance.yahoo.com/quote/EURUSD%3DX/"
         }
       ]
     },
     {
-      "name": "Maruwa",
-      "ticker": "5344",
-      "country": "JP",
-      "exchange": "Tokio",
-      "priceEur": 272.47,
-      "hint": "Tokio rund +15 %, weil Aktivist ValueAct 6,33 % hält",
+      "name": "Summit Therapeutics",
+      "ticker": "SMMT",
+      "country": "US",
+      "exchange": "Nasdaq",
+      "priceEur": 16.73,
+      "hint": "Vorbörslich rund +72 % nach Phase-3-Daten zu Ivonescimab",
       "bullets": [
-        "Der Keramik-Zulieferer steht in Tokio bei 47.490 Yen, rund 15 % über dem Freitagsschluss von 41.450 Yen, umgerechnet etwa 272 €.",
-        "Der US-Aktivist ValueAct hat 6,33 % offengelegt und will der Führung ausdrücklich Vorschläge machen dürfen.",
-        "ValueAct nennt die Keramikteile unverzichtbar für optische Verbindungen in KI-Rechenzentren, dazu läuft Chip-Rückenwind in Tokio."
+        "Vorbörslich steht die Aktie bei rund 18,24 $, nach 10,63 $ am Freitag, umgerechnet etwa 16,70 €.",
+        "In der Studie HARMONi-3 senkte Ivonescimab mit Chemo das Risiko für Fortschreiten oder Tod beim Plattenepithel-Lungenkrebs um 30 % gegenüber Keytruda mit Chemo.",
+        "Das Gesamtüberleben zeigt bisher nur einen Trend, und die FDA hatte einen früheren Antrag wegen überwiegend chinesischer Daten abgelehnt."
       ],
       "sources": [
         {
-          "title": "Investing.com: Maruwa-Aktie springt nach Einstieg von US-Aktivist ValueAct um 11 % an (30.11.)",
-          "url": "https://de.investing.com/news/stock-market-news/maruwaaktie-springt-nach-einstieg-von-usaktivist-valueact-um-11--an-93CH-3789400"
+          "title": "Yahoo Finance: SMMT Chart inkl. Vorbörse (30.11., 14:21)",
+          "url": "https://finance.yahoo.com/quote/SMMT/"
         },
         {
-          "title": "Matsui: Gewinnerliste Tokio Vormittag 30.11.",
-          "url": "https://finance.matsui.co.jp/news/644489/index"
+          "title": "Summit Therapeutics: HARMONi-3-Ergebnisse (30.11.)",
+          "url": "https://smmttx.com/news/press-releases/news-details/2026/Ivonescimab-Plus-Chemo-Demonstrates-Statistically-Significant--Clinically-Meaningful-PFS-Improvement-Compared-to-Pembrolizumab-Plus-Chemo-in-1L-Squamous-NSCLC-Reducing-Risk-of-Disease-Progression-or-Death-by-30--Improving-Median-PFS-by-4-0-Months/default.aspx"
         },
         {
-          "title": "Yahoo Finance: EUR/USD 1,0918, EUR/JPY 174,30, EUR/KRW 1.445 (30.11., 07:36)",
+          "title": "CNBC: Summit Therapeutics springt nach Studiendaten (30.11.)",
+          "url": "https://www.cnbc.com/2026/11/30/stocks-moving-the-most-today-live-updates.html"
+        },
+        {
+          "title": "Fierce Pharma: FDA kritisiert China-lastige Daten im Summit-Bescheid",
+          "url": "https://www.fiercepharma.com/pharma/fdas-complete-response-letter-summit-ivonescimab-cites-china-heavy-data-beyond-survival-miss"
+        },
+        {
+          "title": "Yahoo Finance: EUR/USD 1,0903 (30.11., 14:20)",
           "url": "https://finance.yahoo.com/quote/EURUSD%3DX/"
         }
       ]
     },
     {
-      "name": "LG Innotek",
-      "ticker": "011070",
-      "country": "KR",
-      "exchange": "KRX",
-      "priceEur": 219.03,
-      "hint": "Seoul rund +15 % mit der Rally der Chip-Substrat-Werte",
+      "name": "SEALSQ",
+      "ticker": "LAES",
+      "country": "CH",
+      "exchange": "Nasdaq",
+      "priceEur": 1.73,
+      "hint": "Vorbörslich rund +38 %, Zweitnotiz in Paris ab 2.12.",
       "bullets": [
-        "In Seoul steht die Aktie bei 316.500 Won, rund 15 % über dem Freitagsschluss von 275.500 Won, umgerechnet etwa 219 €.",
-        "Die ganze Gruppe der Chip-Substrat-Hersteller zieht an, Samsung Electro-Mechanics und Isu Petasys liegen ebenfalls kräftig im Plus.",
-        "Der Kospi steigt um gut 4 %, weil Südkorea seinen Börsen-Stabilisierungsfonds aufstockt und Chipwerte nach dem Novemberrutsch zurückkommen."
+        "Vorbörslich steht die Aktie bei rund 1,89 $, nach 1,37 $ am Freitag, umgerechnet etwa 1,73 €.",
+        "Schon am Freitag stieg der Chipwert um 28 %, getragen von der Erholung der Halbleiteraktien.",
+        "Ab Mi 2.12. ist die Aktie zusätzlich an der Euronext Growth Paris handelbar, ohne neue Aktien; eine frische Firmenmeldung für heute gibt es nicht."
       ],
       "sources": [
         {
-          "title": "CBC Globe: Semiconductor Substrate Stocks Rally Early in the Week, LG Innotek Soars (30.11.)",
-          "url": "https://cbcglobe.com/en/articles/2026/11/30/semiconductor-substrate-stocks-rally-early-in-the-week-lg-in-4b159219"
+          "title": "Yahoo Finance: LAES Chart inkl. Vorbörse (30.11., 14:21)",
+          "url": "https://finance.yahoo.com/quote/LAES/"
         },
         {
-          "title": "CNBC: Stock market today, Live updates (30.11.)",
-          "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+          "title": "Benzinga: Warum SEALSQ am Montag steigt (30.11.)",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/11/63696128/why-sealsq-shares-are-surging-on-monday"
         },
         {
-          "title": "Yahoo Finance: EUR/USD 1,0918, EUR/JPY 174,30, EUR/KRW 1.445 (30.11., 07:36)",
+          "title": "Yahoo Finance: EUR/USD 1,0903 (30.11., 14:20)",
           "url": "https://finance.yahoo.com/quote/EURUSD%3DX/"
         }
       ]
@@ -87,86 +95,98 @@
   ],
   "short": [
     {
-      "name": "HODL1",
-      "ticker": "2345",
-      "country": "JP",
-      "exchange": "Tokio",
-      "priceEur": 0.45,
-      "hint": "Tokio rund −22 %, Partnerschaft mit SuperX geplatzt",
+      "name": "DBV Technologies",
+      "ticker": "DBVT",
+      "country": "FR",
+      "exchange": "Nasdaq",
+      "priceEur": 7.59,
+      "hint": "Vorbörslich rund −21 %, FDA gibt nur Standardprüfung",
       "bullets": [
-        "Die Aktie steht in Tokio bei 79 Yen, rund 22 % unter dem Freitagsschluss von 101 Yen, umgerechnet etwa 0,45 €.",
-        "Die geplante Partnerschaft mit der Japan-Tochter von SuperX AI Technology kam nicht zustande, die Absichtserklärung wurde nicht unterschrieben.",
-        "Damit ist auch die Kapitalerhöhung über bis zu rund 2,4 Mrd. Yen geplatzt, der Wertpapierprospekt wurde am Freitag zurückgezogen."
+        "Vorbörslich steht die ADR bei rund 8,27 $, nach 10,42 $ am Freitag, umgerechnet etwa 7,60 €.",
+        "Die FDA hat den Antrag für das Erdnuss-Pflaster Viaskin bei Kindern von 4 bis 7 Jahren angenommen, aber ohne die erhoffte beschleunigte Prüfung.",
+        "Die Entscheidung fällt damit erst bis 29.09.2027, und das Geld reicht laut Firma nur bis ins dritte Quartal 2027."
       ],
       "sources": [
         {
-          "title": "Matsui: HODL1 fällt weiter, Partnerschaft mit SuperX ohne Einigung (30.11.)",
-          "url": "https://finance.matsui.co.jp/news/644473/index"
+          "title": "Yahoo Finance: DBVT Chart inkl. Vorbörse (30.11., 14:21)",
+          "url": "https://finance.yahoo.com/quote/DBVT/"
         },
         {
-          "title": "Matsui: Verliererliste Tokio Vormittag 30.11.",
-          "url": "https://finance.matsui.co.jp/news/644488/index"
+          "title": "Investing.com: DBV stürzt ab, FDA setzt Standardprüfung (30.11.)",
+          "url": "https://www.investing.com/news/stock-market-news/dbv-technologies-shares-plunge-as-fda-sets-standard-review-for-allergy-patch-5055176"
         },
         {
-          "title": "Yahoo Finance: EUR/USD 1,0918, EUR/JPY 174,30, EUR/KRW 1.445 (30.11., 07:36)",
+          "title": "DBV Technologies: FDA nimmt BLA für Viaskin Peanut an (30.11.)",
+          "url": "https://dbv-technologies.com/press_releases/dbv-technologies-announces-fda-acceptance-of-biologics-license-application-for-the-viaskin-peanut-patch-in-children-aged-4-through-7-years/"
+        },
+        {
+          "title": "Boursorama: DBV fällt mangels Prioritätsprüfung (30.11.)",
+          "url": "https://www.boursorama.com/bourse/actualites/dbv-technologies-chute-faute-d-examen-prioritaire-la-tresorerie-inquiete-4a144aa7c5285440169732bba1d0cbae"
+        },
+        {
+          "title": "Yahoo Finance: EUR/USD 1,0903 (30.11., 14:20)",
           "url": "https://finance.yahoo.com/quote/EURUSD%3DX/"
         }
       ]
     },
     {
-      "name": "JBCC Holdings",
-      "ticker": "9889",
-      "country": "JP",
-      "exchange": "Tokio",
-      "priceEur": 11.51,
-      "hint": "Tokio rund −11 %, Großaktionäre geben Aktien ab",
+      "name": "Pomdoctor",
+      "ticker": "POM",
+      "country": "CN",
+      "exchange": "Nasdaq",
+      "priceEur": 1.97,
+      "hint": "Vorbörslich rund −31 % nach Kursverdopplung am Freitag",
       "bullets": [
-        "Die Aktie steht in Tokio bei 2.006 Yen, rund 11 % unter dem Freitagsschluss von 2.249 Yen, umgerechnet etwa 11,51 €.",
-        "Auslöser: Meiji Electric Industries und weitere Großaktionäre wollen ihre Pakete abgeben, das drückt auf das Angebot.",
-        "Solche Platzierungen laufen meist mit Abschlag, bis der Preis feststeht, bleibt die Aktie unter Druck."
+        "Vorbörslich steht die Aktie bei rund 2,15 $, nach 3,12 $ am Freitag, umgerechnet etwa 1,97 €.",
+        "Am Freitag hatte sich der Kurs von 1,61 $ fast verdoppelt, eine Firmenmeldung dazu gibt es nicht.",
+        "Der Börsenwert liegt nur bei gut 7 Mio. $, bei so wenig Umsatz schwankt der Kurs besonders stark."
       ],
       "sources": [
         {
-          "title": "Matsui: Verliererliste Tokio Vormittag 30.11. (JBCC −10,5 %, Aktienabgabe von Großaktionären)",
-          "url": "https://finance.matsui.co.jp/news/644488/index"
+          "title": "Yahoo Finance: POM Chart inkl. Vorbörse (30.11., 14:21)",
+          "url": "https://finance.yahoo.com/quote/POM/"
         },
         {
-          "title": "Yahoo Finance: EUR/USD 1,0918, EUR/JPY 174,30, EUR/KRW 1.445 (30.11., 07:36)",
+          "title": "StockAnalysis: Vorbörsliche Verlierer (30.11.)",
+          "url": "https://stockanalysis.com/markets/premarket/losers/"
+        },
+        {
+          "title": "EODData: POM Kurshistorie",
+          "url": "https://www.eoddata.com/stockquote/NASDAQ/POM.htm"
+        },
+        {
+          "title": "Yahoo Finance: EUR/USD 1,0903 (30.11., 14:20)",
           "url": "https://finance.yahoo.com/quote/EURUSD%3DX/"
         }
       ]
     },
     {
-      "name": "HLB",
-      "ticker": "028300",
-      "country": "KR",
-      "exchange": "KOSDAQ",
-      "priceEur": 20.8,
-      "hint": "Seoul rund −5 % gegen den starken Markt, Sorge um Fusion mit HLB Life Science",
+      "name": "Uni-Fuels Holdings",
+      "ticker": "UFG",
+      "country": "SG",
+      "exchange": "Nasdaq",
+      "priceEur": 1.85,
+      "hint": "Vorbörslich rund −16 % nach +40 % am Freitag",
       "bullets": [
-        "Die Biotech-Aktie steht in Seoul bei 30.050 Won, gut 5 % unter dem Freitagsschluss von 31.700 Won, umgerechnet etwa 20,80 €, obwohl der Kosdaq rund 3 % steigt.",
-        "Auslöser ist der eingereichte Wertpapierprospekt zur Übernahme der Tochter HLB Life Science; der Markt fürchtet Ausstiegsrechte der Aktionäre und neue Aktien.",
-        "Ausländische Anleger trennen sich laut Börsendaten von Aktien im Wert von rund 19 Mrd. Won; hält der Druck an, sind 7,5 % bis Handelsschluss möglich."
+        "Vorbörslich steht die Aktie bei rund 2,02 $, nach 2,41 $ am Freitag, umgerechnet etwa 1,85 €.",
+        "Am Freitag stieg sie um 40 %, nachdem die Firma die Umsatzprognose für 2026 über die Erwartungen angehoben hatte.",
+        "Heute nehmen Anleger Gewinne mit, der Börsenwert liegt unter 10 Mio. $."
       ],
       "sources": [
         {
-          "title": "Global Economic: Wichtige Pflichtmitteilungen vor Handelsbeginn, u. a. HLB (30.11., 08:28 KST)",
-          "url": "https://www.g-enews.com/article/Securities/2026/11/202611300828402762923c501012_1"
+          "title": "Yahoo Finance: UFG Chart inkl. Vorbörse (30.11., 14:21)",
+          "url": "https://finance.yahoo.com/quote/UFG/"
         },
         {
-          "title": "Alphapass: HLB Kurs und Handel ausländischer Anleger 30.11.",
-          "url": "https://www.alphapass.kr/stock/028300/today"
+          "title": "Benzinga: 20 Aktien vorbörslich in Bewegung (30.11.)",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/11/63692718/why-sk-hynix-shares-are-trading-higher-by-over-5-here-are-20-stocks-moving-premarket"
         },
         {
-          "title": "Financial News: Kospi-Vormittag, HLB −3,94 % (30.11.)",
-          "url": "https://www.fnnews.com/news/202611301009298499"
+          "title": "StockAnalysis: Vorbörsliche Verlierer (30.11.)",
+          "url": "https://stockanalysis.com/markets/premarket/losers/"
         },
         {
-          "title": "Yahoo Finance: HLB 028300.KQ",
-          "url": "https://finance.yahoo.com/quote/028300.KQ/"
-        },
-        {
-          "title": "Yahoo Finance: EUR/USD 1,0918, EUR/JPY 174,30, EUR/KRW 1.445 (30.11., 07:36)",
+          "title": "Yahoo Finance: EUR/USD 1,0903 (30.11., 14:20)",
           "url": "https://finance.yahoo.com/quote/EURUSD%3DX/"
         }
       ]
@@ -1071,24 +1091,24 @@
     ]
   },
   "rocketLabNews": {
-    "text": "Electron ist in der Nacht um 01:15 Uhr zum 101. Mal gestartet und hat den 14. StriX-Radarsatelliten für Synspective auf 569 km gebracht, der 22. Start 2026 und ein Jahresrekord; die Aktie liegt vorbörslich im Plus, und ab 1. Dezember bündelt der neue Zweifach-Hebel-ETF Tradr SPAT Rocket Lab mit AST SpaceMobile und SpaceX, während fünf Manager laut Form-4-Meldungen am 23.11. zusammen gut 76.000 Aktien nur zur Steuerdeckung abgaben.",
-    "updatedAt": "2026-11-27T14:20:00+01:00",
+    "text": "Rocket Lab hat heute bis 14:20 Uhr weder eine Pressemitteilung noch eine neue SEC-Meldung veröffentlicht, die Aktie liegt vorbörslich rund 1,5 % über dem Freitagsschluss von 50,88 $, ab Dienstag bündelt der neue Hebel-ETF Tradr SPAT Rocket Lab mit AST SpaceMobile und SpaceX, und der nächste Electron-Start (BlackSky Gen-3 6) ist frühestens für den 31. Dezember gelistet.",
+    "updatedAt": "2026-11-30T14:25:00+01:00",
     "sources": [
       {
-        "title": "Rocket Lab: Mission Success – 101. Electron-Mission (27.11.)",
-        "url": "https://rocketlabcorp.com/updates/mission-success-rocket-lab-launches-101st-electron-mission/"
+        "title": "Yahoo Finance: RKLB Chart inkl. Vorbörse (30.11., 14:21)",
+        "url": "https://finance.yahoo.com/quote/RKLB/"
       },
       {
-        "title": "Synspective: 14. StriX-Satellit im Zielorbit (27.11.)",
-        "url": "https://www.synspective.com/news/14th_launch/"
+        "title": "SEC EDGAR: Rocket Lab Meldungen",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001819994&type=&dateb=&owner=include&count=40"
       },
       {
         "title": "TipRanks: Warum Rocket Lab und AST SpaceMobile vorbörslich steigen (27.11.)",
         "url": "https://www.tipranks.com/news/why-rocket-lab-ast-spacemobile-stocks-are-rising-in-premarket-trading-today"
       },
       {
-        "title": "SEC Form 4: Frank Klein (RKLB), Handel am 23.11.2026",
-        "url": "https://www.sec.gov/Archives/edgar/data/1819994/000200101126000153/edgardoc.xml"
+        "title": "NewSpace Market: Electron BlackSky Gen-3 6, NET 31.12.",
+        "url": "https://newspacemarket.com/launches/electron-blacksky-gen-3-6/"
       }
     ]
   }
