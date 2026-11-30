@@ -1,42 +1,58 @@
 {
   "example": false,
-  "date": "2026-11-27",
+  "date": "2026-11-30",
   "title": "Morgen-Briefing",
   "greeting": "Guten Morgen, Justy.",
-  "summary": "Der Dax hat sich am Donnerstag kräftig erholt und schloss 2,1 % höher bei 25.216 Punkten; vorbörslich liegt er heute weiter im Plus. Die Wall Street war wegen Thanksgiving geschlossen, heute ist Black Friday mit verkürztem Handel bis 19 Uhr deutscher Zeit. Am Donnerstag stiegen die Nasdaq-Futures laut Reuters um 2,4 %, Asien legte zu (Handelsblatt, Reuters).",
+  "summary": "Großes Thema zum Wochenstart: Laut Wall Street Journal stehen SpaceX und Tesla kurz vor einer Fusion per Aktientausch, eine Einigung ist bis Jahresende oder kurz danach möglich. Tesla stieg im Overnight-Handel um rund 2,3 % auf 409,23 $, SpaceX blieb fast unverändert. Asien legt kräftig zu (Kospi gut +3,5 %, Nikkei +1,3 %), Nasdaq-Futures +1,1 %, der Dax wird rund 0,7 % höher erwartet (WSJ via Investing.com, Benzinga, CNA, Stooq).",
   "bullets": [
-    "Fokus-Werte an deutschen Plätzen (Donnerstag): SpaceX 118,38 € (+2,4 %), Tesla 347,65 € (+3,6 %), Rocket Lab 44,05 € (+3,0 %). US-Schluss vom Mittwoch: SpaceX 127,44 $, Tesla 380,14 $, Rocket Lab 47,02 $ (Yahoo Finance).",
-    "SpaceX stieg über Nacht auf der Plattform Blue Ocean ATS um 7,47 %: Musk will jedes Jahr eine weitere SpaceX-Aktie an alle Kinder in den USA spenden. Rocket Lab hat in der Nacht den 101. Electron-Start erfolgreich geflogen (CNBC, Rocket Lab).",
-    "Asien am Donnerstag: Nikkei +1,9 %, Südkorea +3,9 %, Kioxia rund +12,6 %, SoftBank +7,3 %. Die Bank of Korea hob den Leitzins auf 3,25 % an (Reuters, The Boom Bust).",
-    "Nvidia schloss am Mittwoch bei 149,30 $ (−3,9 %), nachbörslich 151,22 $. Laut Reuters hat Nvidia den Serververkauf an vier südostasiatische Länder gestoppt (Reuters, The Boom Bust).",
-    "Heute: US-Handel nur bis 19 Uhr, dünne Umsätze. Adobe erwartet 12,9 Mrd. $ US-Onlineumsatz am Black Friday (+9,2 %). In Deutschland stehen Arbeitsmarktdaten und Stimmungsdaten aus der Eurozone an, außerdem der Investorentag von Rheinmetall (Handelsblatt, The Boom Bust).",
-    "Moonshots Long: Vera Therapeutics, LiveWire, Ingenic. Short: Vertex, Palo Alto Networks, Energiekontor."
+    "Freitagsschluss (verkürzter Handel): SpaceX 133,59 $ (+4,8 %), Tesla 400,00 $ (+5,2 %), Rocket Lab 50,88 $ (+8,2 %) gegenüber Mittwoch; umgerechnet rund 122,36 €, 366,37 € und 46,60 € (Yahoo Finance, EUR/USD 1,0918).",
+    "Fusion SpaceX/Tesla: Sonderausschüsse beider Firmen verhandeln das Umtauschverhältnis; laut WSJ bräuchten Tesla-Aktionäre wohl rund 20 % Aufschlag. Manche Beteiligte wollten eine Einigung vor Teslas Hauptversammlung am Donnerstag, 3. Dezember. Nötig ist die Zustimmung von 50 % aller Tesla-Aktien, dazu Prüfungen in EU und China.",
+    "Rocket Lab hat am 27.11. den 101. Electron-Start geflogen, den 19. Orbitalflug 2026 und damit Jahresrekord; weitere Starts bis Jahresende sind angekündigt (Rocket Lab, Spaceflight Now).",
+    "Heute: vorläufige Inflation Deutschland für November am Nachmittag, BIP- und Preisdaten aus weiteren EU-Ländern. Nvidia startet heute seine Entwicklerkonferenz in Washington; Freitag folgt der US-Arbeitsmarktbericht (Prognose +90.000), der Markt rechnet zu 99 % mit einer Fed-Zinserhöhung im Dezember (Handelsblatt, CNA).",
+    "Euro bei 1,0918 $ nahe dem 20-Monats-Tief; Ölpreis höher, nachdem OPEC+ keine Förderziele für 2027 genannt hat (CNA, AP).",
+    "Moonshots Long: Sol-Gel (Studiendaten 13:00 Uhr), Maruwa, LG Innotek. Short: HODL1, JBCC, HLB."
   ],
   "audioUrl": null,
   "sources": [
     {
-      "title": "Handelsblatt: Dax und Börse aktuell – fünf Punkte (27.11., 06:17)",
+      "title": "Investing.com: SpaceX and Tesla near all-stock merger deal, WSJ reports (29.11.)",
+      "url": "https://www.investing.com/news/stock-market-news/spacex-and-tesla-near-allstock-merger-deal-wsj-reports-5054864"
+    },
+    {
+      "title": "Benzinga: Tesla-Aktionäre könnten 20 % Aufschlag verlangen, Overnight-Kurse (30.11.)",
+      "url": "https://www.benzinga.com/markets/tech/26/11/63691673/spacex-tesla-merger-20-percent-premium-shay-boloor-tesla-stock"
+    },
+    {
+      "title": "CHOSUNBIZ: SpaceX and Tesla near merger agreement (30.11.)",
+      "url": "https://biz.chosun.com/en/en-international/2026/11/30/OG77SHIGHRAYZHGOOYUY2CTJ4Y/"
+    },
+    {
+      "title": "CNA/Reuters: Asia shares build a bounce, Nvidia in focus (30.11.)",
+      "url": "https://www.channelnewsasia.com/business/asia-shares-build-bounce-nvidia-in-focus-6591621"
+    },
+    {
+      "title": "Stooq: Index-Futures 30.11.",
+      "url": "https://stooq.pl/t/?d=20261130&i=527&o=6"
+    },
+    {
+      "title": "Handelsblatt: Dax und Börse aktuell – fünf Punkte (30.11., 06:50)",
       "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-und-boerse-aktuell-fuenf-punkte-die-fuer-anleger-heute-wichtig-sind/100002161.html"
     },
     {
-      "title": "Reuters via Investing.com: Morning Bid – Is this a dead turkey bounce? (27.11.)",
-      "url": "https://www.investing.com/news/economy-news/morning-bid-is-this-a-dead-turkey-bounce-5052930"
+      "title": "AP: Asian markets advance (30.11.)",
+      "url": "https://apnews.com/article/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158"
     },
     {
-      "title": "The Boom Bust: Pre-Market Brief, 27.11.2026",
-      "url": "https://www.theboombust.com/post/pre-market-brief-friday-november-27-2026"
+      "title": "Rocket Lab: Mission Success – 101. Electron-Mission",
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-launches-101st-electron-mission"
+    },
+    {
+      "title": "Spaceflight Now: Electron-Rekordjahr (28.11.)",
+      "url": "https://spaceflightnow.com/2026/11/28/rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket/"
     },
     {
       "title": "Yahoo Finance: Kurse SPCX/TSLA/RKLB",
       "url": "https://finance.yahoo.com/quote/SPCX/"
-    },
-    {
-      "title": "CNBC: SpaceX-Aktie springt über Nacht nach Musks Spendenplan (27.11.)",
-      "url": "https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html"
-    },
-    {
-      "title": "Rocket Lab: Mission Success – 101. Electron-Mission (27.11.)",
-      "url": "https://rocketlabcorp.com/updates/mission-success-rocket-lab-launches-101st-electron-mission/"
     }
   ]
 }
