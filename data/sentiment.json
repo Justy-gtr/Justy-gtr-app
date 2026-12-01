@@ -1,7 +1,7 @@
 {
   "example": false,
   "schema": 1,
-  "updatedAt": "2026-12-01T13:38:43Z",
+  "updatedAt": "2026-12-01T14:06:15Z",
   "symbols": {
     "SPCX": {
       "mood": "gut",
@@ -10,40 +10,40 @@
       "reason": "Weiter Thema: NVIDIA und SpaceX planen KI-Rechner im All. Dazu Fusionsdebatte mit Tesla und Starlink-Starts, die jetzt auf Starship wandern.",
       "sources": [
         {
+          "title": "@RonnyGolisch auf X (01.12., 15:03)",
+          "url": "https://x.com/RonnyGolisch/status/2127765409264783825"
+        },
+        {
+          "title": "@fraskey007 auf X (01.12., 14:50)",
+          "url": "https://x.com/fraskey007/status/2127762171434058173"
+        },
+        {
           "title": "@Teslarati auf X (01.12., 14:32)",
           "url": "https://x.com/Teslarati/status/2127757632068862142"
-        },
-        {
-          "title": "@ValueMediaNews auf X (01.12., 14:25)",
-          "url": "https://x.com/ValueMediaNews/status/2127755987574755657"
-        },
-        {
-          "title": "@GamerGioHD auf X (01.12., 14:28)",
-          "url": "https://x.com/GamerGioHD/status/2127756694453100617"
         }
       ],
-      "updatedAt": "2026-12-01T13:38:43Z"
+      "updatedAt": "2026-12-01T14:06:15Z"
     },
     "TSLA": {
       "mood": "gut",
-      "score": 60,
+      "score": 55,
       "postsCount": 24,
-      "reason": "Tesla steigt laut Posts über 6 % nach Berichten über eine Fusion mit SpaceX. Viele rechnen das Tauschverhältnis von etwa 3 zu 1 durch.",
+      "reason": "Fusion mit SpaceX bleibt Hauptthema, Tesla zuletzt deutlich im Plus. Einige zweifeln, ob Musk den Deal fair für Tesla-Aktionäre gestaltet.",
       "sources": [
+        {
+          "title": "@RykerStone123__ auf X (01.12., 14:58)",
+          "url": "https://x.com/RykerStone123__/status/2127764288274407889"
+        },
+        {
+          "title": "@bsimeone auf X (01.12., 15:00)",
+          "url": "https://x.com/bsimeone/status/2127764695390289961"
+        },
         {
           "title": "@SoCalTrueBlue auf X (01.12., 14:18)",
           "url": "https://x.com/SoCalTrueBlue/status/2127754093863297297"
-        },
-        {
-          "title": "@grok auf X (01.12., 14:38)",
-          "url": "https://x.com/grok/status/2127759155469471983"
-        },
-        {
-          "title": "@JensKlattFX auf X (01.12., 14:30)",
-          "url": "https://x.com/JensKlattFX/status/2127757111572701561"
         }
       ],
-      "updatedAt": "2026-12-01T13:38:43Z"
+      "updatedAt": "2026-12-01T14:06:15Z"
     },
     "RKLB": {
       "mood": "gut",
@@ -64,7 +64,7 @@
           "url": "https://x.com/AxiosRose/status/2127754896107573721"
         }
       ],
-      "updatedAt": "2026-12-01T13:38:43Z"
+      "updatedAt": "2026-12-01T14:06:15Z"
     }
   }
 }
