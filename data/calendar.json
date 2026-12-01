@@ -1592,7 +1592,7 @@
     },
     {
       "id": "evt-ez-hvpi-nov",
-      "title": "Euro-Zone: Inflation November (Schnellschätzung)",
+      "title": "Euro-Zone: Inflation November 3,7 % (veröffentlicht)",
       "date": "2026-12-01",
       "time": "11:00",
       "timezone": "Europe/Berlin",
@@ -1605,18 +1605,22 @@
         "RKLB",
         "MRVL"
       ],
-      "probabilityPct": 98,
+      "probabilityPct": 100,
       "impact": "mittel",
-      "reasoning": "Eurostat veröffentlicht die Schnellschätzung um 11:00 Uhr. Erwartet werden 3,9 % nach 4,0 % im Oktober, dem höchsten Stand seit drei Jahren (Finance Calendar nach FactSet). Die Zahl ist ein Baustein für die EZB-Sitzung am 17.12., bei der eine dritte Zinserhöhung in diesem Jahr als fast sicher gilt (Handelsblatt). Für die US-Werte ist der Einfluss indirekt über Euro und Zinsen. 98 %: fester Termin.",
+      "reasoning": "Eurostat meldet für November 3,7 % nach 4,0 % im Oktober, die Kernrate fiel auf 2,4 % von 2,6 % (Eurostat). Erwartet waren 3,8 % bis 3,9 %, der Rückgang fiel also stärker aus als gedacht (Investing.com, tagesschau). Energie bleibt mit +18,1 % der größte Preistreiber; eine Zinserhöhung der EZB am 17.12. gilt trotzdem als wahrscheinlich (tagesschau). Für die US-Werte ist der Einfluss indirekt über Euro und Zinsen.",
       "example": false,
       "sources": [
         {
-          "title": "Finance Calendar: Eurozone Flash CPI November 2026 (1.12., 11:00)",
-          "url": "https://www.financecalendar.com/event/eurozone-flash-cpi-december-2026/"
+          "title": "Eurostat: Euro area annual inflation down to 3.7% (1.12.)",
+          "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
         },
         {
-          "title": "Handelsblatt: Fünf Punkte, die für Anleger heute wichtig sind (1.12., 06:15)",
-          "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-und-boerse-aktuell-sechs-punkte-die-fuer-anleger-heute-wichtig-sind/100002161.html"
+          "title": "Investing.com/Reuters: Euro zone inflation slows to 3.7% (1.12.)",
+          "url": "https://www.investing.com/news/economic-indicators/euro-zone-inflation-slows-to-37-in-november-core-eases-to-24-5057859"
+        },
+        {
+          "title": "tagesschau: Inflation im Euroraum fällt auf 3,7 Prozent (1.12.)",
+          "url": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-eurozone-november-100.html"
         }
       ]
     },
