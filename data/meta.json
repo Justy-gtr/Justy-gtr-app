@@ -1,16 +1,16 @@
 {
   "dataMode": "live",
-  "lastUpdated": "2026-12-01T20:20:00+01:00",
-  "pricesUpdated": "2026-12-01T15:37:52.641Z",
+  "lastUpdated": "2026-12-01T22:31:57.910Z",
+  "pricesUpdated": "2026-12-01T22:31:57.910Z",
   "timezone": "Europe/Berlin",
   "owner": "Justy",
   "researchVoice": "Karl",
   "disclaimer": "Keine Anlageberatung. Nur Recherche und Bildung.",
   "fx": {
     "pair": "EURUSD",
-    "rate": 1.0874,
+    "rate": 1.0864,
     "meaning": "USD je 1 EUR. Umrechnung: Preis_EUR = Preis_USD / rate.",
-    "asOf": "2026-12-01T15:37:52.641Z",
+    "asOf": "2026-12-01T22:31:57.910Z",
     "source": {
       "title": "Yahoo Finance EURUSD=X",
       "url": "https://finance.yahoo.com/quote/EURUSD=X"
@@ -21,10 +21,10 @@
       "ok": true,
       "stale": false,
       "method": "direct_eur",
-      "venue": "Xetra",
-      "symbol": "SPX.DE",
+      "venue": "Stuttgart",
+      "symbol": "SPX.SG",
       "intradayMethod": "direct_eur_plus_us",
-      "overnight": null,
+      "overnight": "nachhandel",
       "source": "alpaca-iex",
       "error": null
     },
@@ -32,10 +32,10 @@
       "ok": true,
       "stale": false,
       "method": "direct_eur",
-      "venue": "Xetra",
-      "symbol": "TL0.DE",
+      "venue": "Stuttgart",
+      "symbol": "TL0.SG",
       "intradayMethod": "direct_eur_plus_us",
-      "overnight": null,
+      "overnight": "nachhandel",
       "source": "alpaca-iex",
       "error": null
     },
@@ -46,7 +46,7 @@
       "venue": "Stuttgart",
       "symbol": "6RJ0.SG",
       "intradayMethod": "direct_eur_plus_us",
-      "overnight": null,
+      "overnight": "nachhandel",
       "source": "alpaca-iex",
       "error": null
     },
@@ -54,10 +54,10 @@
       "ok": true,
       "stale": false,
       "method": "direct_eur",
-      "venue": "Frankfurt",
-      "symbol": "9MW.F",
+      "venue": "Stuttgart",
+      "symbol": "9MW.SG",
       "intradayMethod": "direct_eur_plus_us",
-      "overnight": null,
+      "overnight": "nachhandel",
       "source": "alpaca-iex",
       "error": null
     }
