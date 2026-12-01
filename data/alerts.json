@@ -784,62 +784,32 @@
       ]
     },
     {
-      "id": "SPCX-2026-12-01",
-      "symbol": "SPCX",
-      "name": "SpaceX",
-      "changePct": 6.07,
-      "priceEur": 124.8,
+      "id": "MRVL-2026-12-01",
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "changePct": 2.25,
+      "priceEur": 135.18,
       "thresholdPct": 2,
       "direction": "up",
-      "timestamp": "2026-12-01T04:03:09.433Z",
+      "timestamp": "2026-12-01T10:18:08.506Z",
       "notified": false,
       "example": false,
       "sources": [
         {
-          "title": "Alpaca Markets IEX SPCX",
-          "url": "https://data.alpaca.markets/v2/stocks/SPCX/snapshot?feed=iex"
+          "title": "Alpaca Markets IEX MRVL",
+          "url": "https://data.alpaca.markets/v2/stocks/MRVL/snapshot?feed=iex"
         },
         {
-          "title": "Yahoo Finance SPX.DE",
-          "url": "https://finance.yahoo.com/quote/SPX.DE"
+          "title": "Yahoo Finance 9MW.DE",
+          "url": "https://finance.yahoo.com/quote/9MW.DE"
         },
         {
           "title": "Yahoo Finance EURUSD=X",
           "url": "https://finance.yahoo.com/quote/EURUSD=X"
         },
         {
-          "title": "Yahoo Finance SPCX",
-          "url": "https://finance.yahoo.com/quote/SPCX"
-        }
-      ]
-    },
-    {
-      "id": "RKLB-2026-12-01",
-      "symbol": "RKLB",
-      "name": "Rocket Lab",
-      "changePct": 16.33,
-      "priceEur": 51.3,
-      "thresholdPct": 2,
-      "direction": "up",
-      "timestamp": "2026-12-01T04:03:09.433Z",
-      "notified": false,
-      "example": false,
-      "sources": [
-        {
-          "title": "Alpaca Markets IEX RKLB",
-          "url": "https://data.alpaca.markets/v2/stocks/RKLB/snapshot?feed=iex"
-        },
-        {
-          "title": "Yahoo Finance 6RJ0.F",
-          "url": "https://finance.yahoo.com/quote/6RJ0.F"
-        },
-        {
-          "title": "Yahoo Finance EURUSD=X",
-          "url": "https://finance.yahoo.com/quote/EURUSD=X"
-        },
-        {
-          "title": "Yahoo Finance RKLB",
-          "url": "https://finance.yahoo.com/quote/RKLB"
+          "title": "Yahoo Finance MRVL",
+          "url": "https://finance.yahoo.com/quote/MRVL"
         }
       ]
     }
