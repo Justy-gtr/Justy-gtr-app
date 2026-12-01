@@ -1676,6 +1676,33 @@
           "url": "https://ll.thespacedevs.com/2.3.0/launches/8bf5f61e-a7e1-41e6-aede-7b87e4beebab/"
         }
       ]
+    },
+    {
+      "id": "evt-spcx-kyber-galaxy",
+      "title": "SpaceX/Nvidia: Start des KI-Rechensystems „Kyber Galaxy“ in den Orbit (geplant 2027)",
+      "date": "2027-12-31",
+      "time": null,
+      "timezone": "Europe/Berlin",
+      "kind": "company",
+      "category": "start",
+      "company": "SpaceX",
+      "tickers": [
+        "SPCX"
+      ],
+      "probabilityPct": 55,
+      "impact": "mittel",
+      "reasoning": "Nvidia hat am 1.12. ein für den Orbit umgebautes System mit 72 Rubin-GPUs vorgestellt, das 2027 mit SpaceX starten soll. Es wäre der erste große Schritt zu Rechenzentren im All, die Musk als Wachstumsfeld nennt. Rund 55 %, weil neue Raumfahrt-Hardware oft länger braucht als geplant und laut Financial Times selbst Kreditgeber noch Vorbehalte haben, GPU-Sicherheiten ins All zu schicken.",
+      "example": false,
+      "sources": [
+        {
+          "title": "NVIDIA Newsroom: Vera Rubin NVL72 Space Computing Platform mit SpaceX (01.12.)",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+        },
+        {
+          "title": "CNBC: Nvidia entwickelt GPU-System fürs All, Start 2027 mit SpaceX (01.12.)",
+          "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html"
+        }
+      ]
     }
   ]
 }
