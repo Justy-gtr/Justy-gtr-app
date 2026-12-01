@@ -1,29 +1,61 @@
 {
   "example": false,
   "current": {
-    "id": "2026-11-30-rklb",
-    "date": "2026-11-30",
-    "question": "Schließt RKLB am Montag, 30. November, an der Nasdaq höher als am Freitag (50,88 $)?",
+    "id": "2026-12-01-rklb",
+    "date": "2026-12-01",
+    "question": "Schließt RKLB am Dienstag, 1. Dezember, an der Nasdaq höher als am Montag (54,27 $)?",
     "karlAnswer": "nein",
-    "karlReason": "Knapp „nein“, etwa 55 zu 45. Am Freitag sprang RKLB im verkürzten Feiertagshandel um 8,2 % auf 50,88 $ (Yahoo), bei nur gut 10 Mio. gehandelten Aktien statt 20 Mio. am Mittwoch; Handelsblatt weist darauf hin, dass dieser Tag wegen der dünnen Umsätze wenig aussagekräftig ist. Ein Teil des Anstiegs kam vom Gesamtmarkt: Die Nasdaq stieg 2,3 %, die beste Woche seit April (Reuters). Dafür spricht: Laut Morgan Stanley IM könnte die Tech-Erholung nächste Woche weiterlaufen, weil viele Anleger zurückkaufen müssen (Reuters). Eigene Rocket-Lab-Termine gibt es am Wochenende nicht. Karl lag zuletzt mit „ja“ richtig.",
+    "karlReason": "Knapp „nein“, etwa 55 zu 45. RKLB ist in zwei Tagen um rund 15 % gestiegen, von 47,02 $ auf 54,27 $ (Yahoo), getragen von der Cantor-Notiz und einer breiten Raumfahrt-Rally (24/7 Wall St.); nach so einem Lauf nehmen oft einige Gewinne mit. Nachbörslich stand die Aktie aber leicht höher bei rund 54,50 $, und der Nasdaq-100-Future pendelt um null (Yahoo, Regards of Wallstreet). Dafür spricht: Heute startet der Hebel-ETF Tradr SPAT, der Rocket Lab in einem Raumfahrt-Korb doppelt abbilden soll (TipRanks). Karl lag gestern mit „nein“ daneben.",
     "outcome": null,
-    "resolvesAt": "2026-11-30T22:15:00+01:00",
+    "resolvesAt": "2026-12-01T22:15:00+01:00",
     "sources": [
       {
-        "title": "Yahoo Finance: RKLB historische Kurse (Schluss Fr 27.11. 50,88 $)",
+        "title": "Yahoo Finance: RKLB historische Kurse (Schluss Mo 30.11. 54,27 $)",
         "url": "https://finance.yahoo.com/quote/RKLB/history/"
       },
       {
-        "title": "Reuters via Investing.com: Wall Street schließt höher, KI-Werte erholen sich (27.11.)",
-        "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
+        "title": "24/7 Wall St.: Rocket Lab +8 %, Cantor (30.11.)",
+        "url": "https://247wallst.com/investing/2026/11/30/rocket-lab-surges-8-as-cantor-calls-it-materially-undervalued-keeps-111-target-intuitive-machines-jumps-12-planet-labs-rallies-6/"
       },
       {
-        "title": "Handelsblatt: US-Börsen schließen im Plus (27.11., 19:04)",
-        "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-im-plus-anthropic-wieder-ueber-ausgabepreis/100273324.html"
+        "title": "Regards of Wallstreet: US-Futures vor Dienstag (1.12., 01:34 ET)",
+        "url": "https://www.regardsofwallstreet.com/premarket"
+      },
+      {
+        "title": "TipRanks: Tradr SPAT, Start 1.12. (27.11.)",
+        "url": "https://www.tipranks.com/news/why-rocket-lab-ast-spacemobile-stocks-are-rising-in-premarket-trading-today"
       }
     ]
   },
   "history": [
+    {
+      "id": "2026-11-30-rklb",
+      "date": "2026-11-30",
+      "question": "Schließt RKLB am Montag, 30. November, an der Nasdaq höher als am Freitag (50,88 $)?",
+      "karlAnswer": "nein",
+      "karlReason": "Knapp „nein“, etwa 55 zu 45. Am Freitag sprang RKLB im verkürzten Feiertagshandel um 8,2 % auf 50,88 $ (Yahoo), bei nur gut 10 Mio. gehandelten Aktien statt 20 Mio. am Mittwoch; Handelsblatt weist darauf hin, dass dieser Tag wegen der dünnen Umsätze wenig aussagekräftig ist. Ein Teil des Anstiegs kam vom Gesamtmarkt: Die Nasdaq stieg 2,3 %, die beste Woche seit April (Reuters). Dafür spricht: Laut Morgan Stanley IM könnte die Tech-Erholung nächste Woche weiterlaufen, weil viele Anleger zurückkaufen müssen (Reuters). Eigene Rocket-Lab-Termine gibt es am Wochenende nicht. Karl lag zuletzt mit „ja“ richtig.",
+      "outcome": "ja",
+      "resolvesAt": "2026-11-30T22:15:00+01:00",
+      "sources": [
+        {
+          "title": "Yahoo Finance: RKLB historische Kurse (Schluss Fr 27.11. 50,88 $)",
+          "url": "https://finance.yahoo.com/quote/RKLB/history/"
+        },
+        {
+          "title": "Reuters via Investing.com: Wall Street schließt höher, KI-Werte erholen sich (27.11.)",
+          "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
+        },
+        {
+          "title": "Handelsblatt: US-Börsen schließen im Plus (27.11., 19:04)",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-im-plus-anthropic-wieder-ueber-ausgabepreis/100273324.html"
+        },
+        {
+          "title": "Yahoo Finance: RKLB historische Kurse (Schluss Mo 30.11. 54,27 $)",
+          "url": "https://finance.yahoo.com/quote/RKLB/history/"
+        }
+      ],
+      "outcomeNote": "RKLB schloss am Montag, 30. November, bei 54,27 $ (+6,7 %), klar über 50,88 $ (Yahoo). Karl lag mit „nein“ daneben."
+    },
     {
       "id": "2026-11-27-rklb",
       "date": "2026-11-27",
