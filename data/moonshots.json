@@ -206,12 +206,12 @@
   ],
   "example": false,
   "disclaimer": "Keine Anlageberatung. Hebel kann Totalverlust bedeuten. Vergangenheit, keine Vorhersage.",
-  "asOf": "2026-12-01T06:00:00+01:00",
+  "asOf": "2026-12-02T18:09:00+01:00",
   "fx": {
     "pair": "EURUSD",
-    "rate": 1.0864,
+    "rate": 1.0841,
     "meaning": "USD je 1 EUR. Umrechnung: Preis_EUR = Preis_USD / rate.",
-    "asOf": "2026-12-01T23:32:00+01:00",
+    "asOf": "2026-12-02T18:08:33+01:00",
     "source": {
       "title": "Yahoo Finance EURUSD=X",
       "url": "https://finance.yahoo.com/quote/EURUSD=X"
@@ -257,8 +257,8 @@
         "catalystLabel": "Nach Zahlen",
         "daysLabel": "Große Tage",
         "note": "Schluss am Zahlentag bis zum nächsten Handelstag.",
-        "from": "2024-10-22",
-        "to": "2026-12-01",
+        "from": "2024-10-23",
+        "to": "2026-12-02",
         "catalyst": {
           "n": 8,
           "up": 1,
@@ -365,13 +365,12 @@
           "url": "https://support.traderepublic.com/de-de/87"
         }
       ],
-      "priceUsd": 156.75,
-      "priceEur": 144.29,
-      "previousCloseUsd": 152.39,
-      "changePct": 2.86,
+      "priceUsd": 151.94,
+      "priceEur": 140.15,
+      "previousCloseUsd": 156.75,
+      "changePct": -3.07,
       "eurMethod": "usd_div_eurusd",
       "sparkline": [
-        193.52,
         191.52,
         183,
         181.11,
@@ -394,9 +393,10 @@
         136.19,
         137.16,
         139.53,
-        144.29
+        143.96,
+        140.15
       ],
-      "asOf": "2026-12-01T06:00:00+01:00",
+      "asOf": "2026-12-02T18:09:00+01:00",
       "marketSource": {
         "title": "Alpaca Markets IEX NVDA",
         "url": "https://data.alpaca.markets/v2/stocks/NVDA/snapshot?feed=iex"
@@ -442,8 +442,8 @@
         "catalystLabel": "Nach Zahlen",
         "daysLabel": "Große Tage",
         "note": "Schluss am Zahlentag bis zum nächsten Handelstag. Der nächste Termin ist ein Start, kein Zahlentag.",
-        "from": "2024-10-22",
-        "to": "2026-12-01",
+        "from": "2024-10-23",
+        "to": "2026-12-02",
         "catalyst": {
           "n": 8,
           "up": 2,
@@ -550,13 +550,12 @@
           "url": "https://support.traderepublic.com/de-de/87"
         }
       ],
-      "priceUsd": 240.7,
-      "priceEur": 221.56,
-      "previousCloseUsd": 237.74,
-      "changePct": 1.25,
+      "priceUsd": 240.9,
+      "priceEur": 222.21,
+      "previousCloseUsd": 240.7,
+      "changePct": 0.08,
       "eurMethod": "usd_div_eurusd",
       "sparkline": [
-        175.47,
         173.35,
         170.06,
         172.18,
@@ -579,9 +578,10 @@
         207.38,
         209.82,
         217.33,
-        221.56
+        221.25,
+        222.21
       ],
-      "asOf": "2026-12-01T06:00:00+01:00",
+      "asOf": "2026-12-02T18:08:44+01:00",
       "marketSource": {
         "title": "Alpaca Markets IEX TTWO",
         "url": "https://data.alpaca.markets/v2/stocks/TTWO/snapshot?feed=iex"
@@ -627,8 +627,8 @@
         "catalystLabel": "Nach Zahlen",
         "daysLabel": "Große Tage",
         "note": "Schluss am Zahlentag bis zum nächsten Handelstag.",
-        "from": "2024-10-22",
-        "to": "2026-12-01",
+        "from": "2024-10-23",
+        "to": "2026-12-02",
         "catalyst": {
           "n": 8,
           "up": 3,
@@ -735,13 +735,12 @@
           "url": "https://support.traderepublic.com/de-de/87"
         }
       ],
-      "priceUsd": 153.75,
-      "priceEur": 141.53,
-      "previousCloseUsd": 144.86,
-      "changePct": 6.14,
+      "priceUsd": 151.51,
+      "priceEur": 139.75,
+      "previousCloseUsd": 153.75,
+      "changePct": -1.46,
       "eurMethod": "usd_div_eurusd",
       "sparkline": [
-        226.11,
         195.72,
         175.63,
         153.64,
@@ -764,9 +763,10 @@
         119.44,
         128.09,
         132.56,
-        141.53
+        141.2,
+        139.75
       ],
-      "asOf": "2026-12-01T06:00:00+01:00",
+      "asOf": "2026-12-02T18:09:00+01:00",
       "marketSource": {
         "title": "Alpaca Markets IEX MRVL",
         "url": "https://data.alpaca.markets/v2/stocks/MRVL/snapshot?feed=iex"
@@ -775,22 +775,22 @@
     }
   ],
   "nearTerm": {
-    "pickedOn": "2026-12-01",
+    "pickedOn": "2026-12-02",
     "window": 5,
     "expanded": true,
-    "from": "2026-11-30",
-    "to": "2026-12-07",
+    "from": "2026-12-02",
+    "to": "2026-12-09",
     "includesToday": true,
-    "note": "In den nächsten 3 Handelstagen lagen zu wenig Termine. Fenster bis 5 Handelstage, 7. Dezember 2026.",
+    "note": "In den nächsten 3 Handelstagen lagen zu wenig Termine. Fenster bis 5 Handelstage, 9. Dezember 2026.",
     "tradingDays": [
-      "2026-11-30",
-      "2026-12-01",
       "2026-12-02",
       "2026-12-03",
       "2026-12-04",
-      "2026-12-07"
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09"
     ],
-    "asOf": "2026-12-01T06:00:00+01:00",
+    "asOf": "2026-12-02T18:09:08+01:00",
     "sources": [
       {
         "title": "Nasdaq: Zahlentermine",
@@ -807,9 +807,9 @@
         "symbol": "SNOW",
         "name": "Snowflake",
         "usdSymbol": "SNOW",
-        "daysAway": 2,
+        "daysAway": 0,
         "for": [
-          "Der Termin liegt in 2 Handelstagen.",
+          "Der Termin liegt heute.",
           "In 8 früheren Quartalen lag die Bewegung am Folgetag 5 Mal bei mindestens +5 %."
         ],
         "against": [
@@ -840,8 +840,8 @@
         "history": {
           "catalystLabel": "Am Folgetag",
           "note": "Schluss am Zahlentag bis zum nächsten Handelstag.",
-          "from": "2024-10-22",
-          "to": "2026-12-01",
+          "from": "2024-10-23",
+          "to": "2026-12-02",
           "catalyst": {
             "n": 8,
             "up": 5,
@@ -913,13 +913,12 @@
             "url": "https://en.wikipedia.org/wiki/List_of_NASDAQ-100_companies"
           }
         ],
-        "priceUsd": 299.99,
-        "priceEur": 276.14,
-        "previousCloseUsd": 291.47,
-        "changePct": 2.92,
+        "priceUsd": 297.33,
+        "priceEur": 274.26,
+        "previousCloseUsd": 299.99,
+        "changePct": -0.89,
         "eurMethod": "usd_div_eurusd",
         "sparkline": [
-          305.41,
           296.05,
           273.71,
           260.54,
@@ -942,9 +941,10 @@
           244.22,
           251.81,
           266.35,
-          276.14
+          275.4,
+          274.26
         ],
-        "asOf": "2026-12-01T06:00:00+01:00",
+        "asOf": "2026-12-02T18:09:05+01:00",
         "marketSource": {
           "title": "Alpaca Markets IEX SNOW",
           "url": "https://data.alpaca.markets/v2/stocks/SNOW/snapshot?feed=iex"
@@ -952,151 +952,300 @@
         "source": "alpaca-iex"
       },
       {
-        "id": "cprt-2026-12-01",
-        "symbol": "CPRT",
-        "name": "Copart",
-        "usdSymbol": "CPRT",
-        "daysAway": 1,
+        "id": "avgo-2026-12-09",
+        "symbol": "AVGO",
+        "name": "Broadcom",
+        "usdSymbol": "AVGO",
+        "daysAway": 5,
         "for": [
-          "Der Termin liegt am nächsten Handelstag.",
-          "In 8 früheren Quartalen lag die Bewegung am Zahlentag 0 Mal bei mindestens +5 %."
+          "Der Termin liegt in 5 Handelstagen.",
+          "In 8 früheren Quartalen lag die Bewegung am Folgetag 3 Mal bei mindestens +5 %."
         ],
         "against": [
-          "In denselben 8 Quartalen lag die Bewegung am Zahlentag 0 Mal bei mindestens −5 %.",
+          "In denselben 8 Quartalen lag die Bewegung am Folgetag 3 Mal bei mindestens −5 %.",
           "Das sind frühere Termine. Keine Vorhersage."
         ],
         "catalyst": {
           "label": "Zahlen",
-          "date": "2026-12-01",
+          "date": "2026-12-09",
           "time": null,
           "timezone": "Europe/Berlin",
-          "session": "bmo",
-          "detail": "Nasdaq: vorbörslich. Die Uhr ist die US-Eröffnung in Berliner Zeit."
+          "session": "amc",
+          "detail": "Nasdaq: nachbörslich. Die Uhr ist der US-Schluss in Berliner Zeit."
         },
         "pastCatalysts": {
-          "kind": "earnings_before_open",
+          "kind": "earnings_after_close",
           "dates": [
-            "2024-11-21",
-            "2025-02-20",
-            "2025-05-22",
+            "2024-12-12",
+            "2025-03-06",
+            "2025-06-05",
             "2025-09-04",
-            "2025-11-20",
-            "2026-02-19",
-            "2026-05-21",
-            "2026-09-10"
+            "2025-12-11",
+            "2026-03-04",
+            "2026-06-03",
+            "2026-09-02"
           ]
         },
         "history": {
-          "catalystLabel": "Am Zahlentag",
-          "note": "Schluss am Vortag bis zum Schluss am Zahlentag. Frühere Termine sind wie der nächste vor der Eröffnung gezählt.",
-          "from": "2024-10-22",
-          "to": "2026-12-01",
+          "catalystLabel": "Am Folgetag",
+          "note": "Schluss am Zahlentag bis zum nächsten Handelstag.",
+          "from": "2024-10-23",
+          "to": "2026-12-02",
           "catalyst": {
             "n": 8,
-            "up": 0,
-            "down": 0,
+            "up": 3,
+            "down": 3,
             "showPct": true
           },
           "moves": [
             {
-              "date": "2024-11-21",
-              "base": "2024-11-20",
-              "reaction": "2024-11-21",
-              "pct": 2.67
+              "date": "2024-12-12",
+              "base": "2024-12-12",
+              "reaction": "2024-12-13",
+              "pct": 24.43
             },
             {
-              "date": "2025-02-20",
-              "base": "2025-02-19",
-              "reaction": "2025-02-20",
-              "pct": -2.54
+              "date": "2025-03-06",
+              "base": "2025-03-06",
+              "reaction": "2025-03-07",
+              "pct": 8.64
             },
             {
-              "date": "2025-05-22",
-              "base": "2025-05-21",
-              "reaction": "2025-05-22",
-              "pct": -0.7
+              "date": "2025-06-05",
+              "base": "2025-06-05",
+              "reaction": "2025-06-06",
+              "pct": -5
             },
             {
               "date": "2025-09-04",
-              "base": "2025-09-03",
-              "reaction": "2025-09-04",
-              "pct": 3.84
+              "base": "2025-09-04",
+              "reaction": "2025-09-05",
+              "pct": 9.41
             },
             {
-              "date": "2025-11-20",
-              "base": "2025-11-19",
-              "reaction": "2025-11-20",
-              "pct": -0.85
+              "date": "2025-12-11",
+              "base": "2025-12-11",
+              "reaction": "2025-12-12",
+              "pct": -11.43
             },
             {
-              "date": "2026-02-19",
-              "base": "2026-02-18",
-              "reaction": "2026-02-19",
-              "pct": -0.26
+              "date": "2026-03-04",
+              "base": "2026-03-04",
+              "reaction": "2026-03-05",
+              "pct": 4.8
             },
             {
-              "date": "2026-05-21",
-              "base": "2026-05-20",
-              "reaction": "2026-05-21",
-              "pct": 4.12
+              "date": "2026-06-03",
+              "base": "2026-06-03",
+              "reaction": "2026-06-04",
+              "pct": -12.59
             },
             {
-              "date": "2026-09-10",
-              "base": "2026-09-09",
-              "reaction": "2026-09-10",
-              "pct": -4
+              "date": "2026-09-02",
+              "base": "2026-09-02",
+              "reaction": "2026-09-03",
+              "pct": -2.74
             }
           ]
         },
         "sources": [
           {
-            "title": "Nasdaq: Zahlentermine am 1. Dezember 2026",
+            "title": "Nasdaq: Zahlentermine am 9. Dezember 2026",
             "url": "https://www.nasdaq.com/market-activity/earnings"
           },
           {
-            "title": "Historische Zahlentermine CPRT",
-            "url": "https://www.historicalearnings.com/cprt.html"
+            "title": "Historische Zahlentermine AVGO",
+            "url": "https://www.historicalearnings.com/avgo.html"
           },
           {
             "title": "Universum mit verbreiteten Knock-outs",
             "url": "https://en.wikipedia.org/wiki/List_of_NASDAQ-100_companies"
           }
         ],
-        "priceUsd": 30.25,
-        "priceEur": 27.85,
-        "previousCloseUsd": 31.97,
-        "changePct": -5.38,
+        "priceUsd": 339.71,
+        "priceEur": 313.35,
+        "previousCloseUsd": 342.02,
+        "changePct": -0.68,
         "eurMethod": "usd_div_eurusd",
         "sparkline": [
-          26.02,
-          26.49,
-          26.94,
-          28.62,
-          27.75,
-          29.11,
-          28.91,
-          28.45,
-          29.11,
-          28.78,
-          28.8,
-          28.84,
-          28.8,
-          29.1,
-          28.6,
-          28.62,
-          28.13,
-          28.34,
-          28.82,
-          29.66,
-          30.26,
-          30.26,
-          29.22,
-          27.85
+          309.26,
+          291.59,
+          288.82,
+          296.75,
+          290.42,
+          259.49,
+          261.56,
+          286.6,
+          295.82,
+          309.09,
+          328.39,
+          314.03,
+          302.41,
+          310.6,
+          322.07,
+          315.94,
+          277.5,
+          285.79,
+          276.02,
+          274.45,
+          284.67,
+          296.62,
+          314.12,
+          313.35
         ],
-        "asOf": "2026-12-01T06:00:00+01:00",
+        "asOf": "2026-12-02T18:09:08+01:00",
         "marketSource": {
-          "title": "Alpaca Markets IEX CPRT",
-          "url": "https://data.alpaca.markets/v2/stocks/CPRT/snapshot?feed=iex"
+          "title": "Alpaca Markets IEX AVGO",
+          "url": "https://data.alpaca.markets/v2/stocks/AVGO/snapshot?feed=iex"
+        },
+        "source": "alpaca-iex"
+      },
+      {
+        "id": "snps-2026-12-08",
+        "symbol": "SNPS",
+        "name": "Synopsys",
+        "usdSymbol": "SNPS",
+        "daysAway": 4,
+        "for": [
+          "Der Termin liegt in 4 Handelstagen.",
+          "In 8 früheren Quartalen lag die Bewegung am Folgetag 1 Mal bei mindestens +5 %."
+        ],
+        "against": [
+          "In denselben 8 Quartalen lag die Bewegung am Folgetag 4 Mal bei mindestens −5 %.",
+          "Das sind frühere Termine. Keine Vorhersage."
+        ],
+        "catalyst": {
+          "label": "Zahlen",
+          "date": "2026-12-08",
+          "time": null,
+          "timezone": "Europe/Berlin",
+          "session": "amc",
+          "detail": "Nasdaq: nachbörslich. Die Uhr ist der US-Schluss in Berliner Zeit."
+        },
+        "pastCatalysts": {
+          "kind": "earnings_after_close",
+          "dates": [
+            "2024-12-04",
+            "2025-02-26",
+            "2025-05-28",
+            "2025-09-09",
+            "2025-12-10",
+            "2026-02-25",
+            "2026-05-27",
+            "2026-08-26"
+          ]
+        },
+        "history": {
+          "catalystLabel": "Am Folgetag",
+          "note": "Schluss am Zahlentag bis zum nächsten Handelstag.",
+          "from": "2024-10-23",
+          "to": "2026-12-02",
+          "catalyst": {
+            "n": 8,
+            "up": 1,
+            "down": 4,
+            "showPct": true
+          },
+          "moves": [
+            {
+              "date": "2024-12-04",
+              "base": "2024-12-04",
+              "reaction": "2024-12-05",
+              "pct": -12.37
+            },
+            {
+              "date": "2025-02-26",
+              "base": "2025-02-26",
+              "reaction": "2025-02-27",
+              "pct": -3.35
+            },
+            {
+              "date": "2025-05-28",
+              "base": "2025-05-28",
+              "reaction": "2025-05-29",
+              "pct": -1.61
+            },
+            {
+              "date": "2025-09-09",
+              "base": "2025-09-09",
+              "reaction": "2025-09-10",
+              "pct": -35.84
+            },
+            {
+              "date": "2025-12-10",
+              "base": "2025-12-10",
+              "reaction": "2025-12-11",
+              "pct": 0.3
+            },
+            {
+              "date": "2026-02-25",
+              "base": "2026-02-25",
+              "reaction": "2026-02-26",
+              "pct": -5.16
+            },
+            {
+              "date": "2026-05-27",
+              "base": "2026-05-27",
+              "reaction": "2026-05-28",
+              "pct": -8.61
+            },
+            {
+              "date": "2026-08-26",
+              "base": "2026-08-26",
+              "reaction": "2026-08-27",
+              "pct": 13.39
+            }
+          ]
+        },
+        "sources": [
+          {
+            "title": "Nasdaq: Zahlentermine am 8. Dezember 2026",
+            "url": "https://www.nasdaq.com/market-activity/earnings"
+          },
+          {
+            "title": "Historische Zahlentermine SNPS",
+            "url": "https://www.historicalearnings.com/snps.html"
+          },
+          {
+            "title": "Universum mit verbreiteten Knock-outs",
+            "url": "https://en.wikipedia.org/wiki/List_of_NASDAQ-100_companies"
+          }
+        ],
+        "priceUsd": 425.05,
+        "priceEur": 392.07,
+        "previousCloseUsd": 435.81,
+        "changePct": -2.47,
+        "eurMethod": "usd_div_eurusd",
+        "sparkline": [
+          439.41,
+          418.15,
+          417.75,
+          413.58,
+          413.08,
+          391.91,
+          401.18,
+          418.91,
+          409.85,
+          413.75,
+          417.02,
+          411.94,
+          400.3,
+          395.98,
+          394.81,
+          392.74,
+          361.15,
+          389.18,
+          380.29,
+          369.53,
+          382.85,
+          390.91,
+          400.55,
+          392.07
+        ],
+        "asOf": "2026-12-02T18:08:28+01:00",
+        "marketSource": {
+          "title": "Alpaca Markets IEX SNPS",
+          "url": "https://data.alpaca.markets/v2/stocks/SNPS/snapshot?feed=iex"
         },
         "source": "alpaca-iex"
       }
