@@ -1,97 +1,97 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-01T14:40:00+01:00",
-  "nextRun": "2026-12-02T07:00:00+01:00",
+  "updatedAt": "2026-12-02T07:15:00+01:00",
+  "nextRun": "2026-12-02T07:55:00+01:00",
   "long": [
     {
-      "name": "Cerebras Systems",
-      "ticker": "CBRS",
+      "name": "GitLab",
+      "ticker": "GTLB",
       "country": "US",
       "exchange": "Nasdaq",
-      "priceEur": 108.94,
-      "hint": "Vorbörslich rund +19 % nach mehrjährigem Deal mit Nvidia",
+      "priceEur": 56.22,
+      "hint": "Nachbörslich rund +28 % nach Zahlen über den Erwartungen und erhöhter Jahresprognose",
       "bullets": [
-        "Vorbörslich stand die Aktie bei rund 118,75 $ nach 99,56 $ Schluss, umgerechnet etwa 108,94 €.",
-        "Cerebras koppelt laut Mitteilung von heute 11 Uhr deutscher Zeit Nvidias GB300-NVL72-Racks mit eigenen CS-3-Systemen für schnellere KI-Antworten.",
-        "Das Angebot soll noch dieses Jahr in der Cerebras Cloud verfügbar sein, Nvidia lädt heute zur GTC in Washington."
+        "Nachbörslich lag die Aktie bei rund 61,08 $ nach 47,57 $ Schluss, umgerechnet etwa 56,22 €.",
+        "Der Umsatz im dritten Quartal stieg um 20,2 % auf 293,6 Mio. $, der Gewinn je Aktie lag mit 0,24 $ über den erwarteten 0,20 $.",
+        "GitLab hat die Jahresprognose erneut angehoben und im Quartal rund 3,1 Mio. eigene Aktien zurückgekauft."
       ],
       "sources": [
         {
-          "title": "StockTitan: Stock Market Today Live, 1.12.2026",
+          "title": "StockTitan: Stock Market Today, 1.12.2026",
           "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"
         },
         {
-          "title": "Barron's: Cerebras und Vicor führen vorbörslich (01.12.)",
-          "url": "https://www.barrons.com/articles/s-p-500-futures-climb-in-premarket-trading-cerebras-systems-vicor-lead-d797c775"
+          "title": "Investing.com: After-Hours Movers GTLB, MDB, OKTA, NTAP, MRVL, CRDO",
+          "url": "https://www.investing.com/news/stock-market-news/afterhours-movers-gtlb-mdb-okta-ntap-mrvl-crdo-432SI-5059685"
         },
         {
-          "title": "Yahoo Finance: CBRS inkl. Vorbörse (01.12., 14:25)",
-          "url": "https://finance.yahoo.com/quote/CBRS/"
+          "title": "Yahoo Finance: GTLB inkl. Nachbörse (02.12., ca. 02:00)",
+          "url": "https://finance.yahoo.com/quote/GTLB/"
         },
         {
-          "title": "Yahoo Finance: EUR/USD 1,0900 (01.12., 14:25)",
+          "title": "Yahoo Finance: EUR/USD 1,0864 (02.12., 07:08)",
           "url": "https://finance.yahoo.com/quote/EURUSD%3DX/"
         }
       ]
     },
     {
-      "name": "Vicor",
-      "ticker": "VICR",
-      "country": "US",
-      "exchange": "Nasdaq",
-      "priceEur": 146.33,
-      "hint": "Vorbörslich rund +15 % nach neuer Patentlizenz an einen Hyperscaler",
-      "bullets": [
-        "Vorbörslich stand die Aktie bei rund 159,50 $ nach 138,35 $ Schluss, umgerechnet etwa 146,33 €.",
-        "Vicor vergibt ab 1. Januar 2027 eine Lizenz für seine Vertical-Power-Delivery-Patente an einen großen Hyperscaler, den Namen nennt die Firma nicht.",
-        "Needham hält trotz gesenktem Kursziel (250 statt 350 $) höhere Lizenzerlöse 2027 und 2028 für möglich."
-      ],
-      "sources": [
-        {
-          "title": "Vicor: Vicor Announces New VPD License (30.11.)",
-          "url": "https://vicorcorporation.gcs-web.com/news-releases/news-release-details/vicor-announces-new-vpd-license"
-        },
-        {
-          "title": "Boursorama/Reuters: Vicor steigt nach Lizenzdeal (01.12.)",
-          "url": "https://www.boursorama.com/bourse/actualites/vicor-en-hausse-apres-la-conclusion-d-un-accord-de-licence-de-brevet-avec-un-geant-de-l-hyper-scaling-ed71ce95f27a7bfd2111ad5a92b7ba0e"
-        },
-        {
-          "title": "TipRanks/The Fly: Needham senkt Kursziel auf 250 $",
-          "url": "https://www.tipranks.com/news/the-fly/vicor-price-target-lowered-to-250-from-350-at-needham-thefly-news"
-        },
-        {
-          "title": "Yahoo Finance: VICR inkl. Vorbörse (01.12., 14:25)",
-          "url": "https://finance.yahoo.com/quote/VICR/"
-        },
-        {
-          "title": "Yahoo Finance: EUR/USD 1,0900 (01.12., 14:25)",
-          "url": "https://finance.yahoo.com/quote/EURUSD%3DX/"
-        }
-      ]
-    },
-    {
-      "name": "Infleqtion",
-      "ticker": "INFQ",
+      "name": "Ooma",
+      "ticker": "OOMA",
       "country": "US",
       "exchange": "NYSE",
-      "priceEur": 7.61,
-      "hint": "Vorbörslich rund +14 %, erster Quantencomputer im Nvidia-Forschungszentrum",
+      "priceEur": 18.64,
+      "hint": "Nachbörslich rund +12 % nach Rekord-Ebitda und 27 % Umsatzplus",
       "bullets": [
-        "Vorbörslich stand die Aktie bei rund 8,30 $ nach 7,28 $ Schluss, umgerechnet etwa 7,61 €.",
-        "Infleqtion installiert laut Mitteilung von heute den ersten Neutralatom-Quantencomputer im Quanten-Forschungszentrum von Nvidia.",
-        "Der niedrige Kurs und Nvidias GTC-Auftritt heute können die Schwankung verstärken, in beide Richtungen."
+        "Nachbörslich lag die Aktie bei rund 20,25 $ nach 18,06 $ Schluss, umgerechnet etwa 18,64 €.",
+        "Der Quartalsumsatz stieg um 27 % auf 86,1 Mio. $, das bereinigte Ebitda erreichte mit 12,6 Mio. $ einen Rekord.",
+        "Der Dienst AirDial wuchs um 75 %, dazu kommen Telus als Kunde und StarDial für Starlink-Nutzer."
       ],
       "sources": [
         {
-          "title": "StockTitan: Stock Market Today Live, 1.12.2026",
+          "title": "Ooma: Ergebnisse drittes Quartal Geschäftsjahr 2027 (SEC, 01.12.)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1327688/000132768826000023/ooma-ex99_1.htm"
+        },
+        {
+          "title": "StockTitan: Stock Market Today, 1.12.2026",
           "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"
         },
         {
-          "title": "Yahoo Finance: INFQ inkl. Vorbörse (01.12., 14:25)",
-          "url": "https://finance.yahoo.com/quote/INFQ/"
+          "title": "Yahoo Finance: OOMA inkl. Nachbörse (02.12., ca. 02:00)",
+          "url": "https://finance.yahoo.com/quote/OOMA/"
         },
         {
-          "title": "Yahoo Finance: EUR/USD 1,0900 (01.12., 14:25)",
+          "title": "Yahoo Finance: EUR/USD 1,0864 (02.12., 07:08)",
+          "url": "https://finance.yahoo.com/quote/EURUSD%3DX/"
+        }
+      ]
+    },
+    {
+      "name": "Cerence AI",
+      "ticker": "CRNC",
+      "country": "US",
+      "exchange": "Nasdaq",
+      "priceEur": 7.22,
+      "hint": "Nachbörslich rund +10 % nach Jahreszahlen und Ausblick auf 2027",
+      "bullets": [
+        "Nachbörslich lag die Aktie bei rund 7,85 $ nach 7,16 $ Schluss, umgerechnet etwa 7,22 €.",
+        "Der Jahresumsatz stieg um 24 % auf 312 Mio. $, der freie Cashflow um 80 % auf 84,5 Mio. $.",
+        "Für 2027 nennt Cerence 310 bis 330 Mio. $ Umsatz und Gewinn, der Ausblick für das erste Quartal liegt aber unter den Schätzungen."
+      ],
+      "sources": [
+        {
+          "title": "Cerence AI: Ergebnisse Geschäftsjahr 2026 (01.12.)",
+          "url": "https://investors.cerence.com/news-events/press-releases/detail/388/cerence-ais-fy26-revenue-grows-24-and-operating-cash-flow-climbs-43-fy27-guides-continued-revenue-growth-gaap-profitability-and-net-cash"
+        },
+        {
+          "title": "StockTitan: Stock Market Today, 1.12.2026",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"
+        },
+        {
+          "title": "Yahoo Finance: CRNC inkl. Nachbörse (02.12., ca. 02:00)",
+          "url": "https://finance.yahoo.com/quote/CRNC/"
+        },
+        {
+          "title": "Yahoo Finance: EUR/USD 1,0864 (02.12., 07:08)",
           "url": "https://finance.yahoo.com/quote/EURUSD%3DX/"
         }
       ]
@@ -99,90 +99,94 @@
   ],
   "short": [
     {
-      "name": "Rubrik",
-      "ticker": "RBRK",
-      "country": "US",
-      "exchange": "NYSE",
-      "priceEur": 89.27,
-      "hint": "Vorbörslich rund −17 %, Umsatzausblick für Q4 unter dem Q3-Wert",
-      "bullets": [
-        "Vorbörslich stand die Aktie bei rund 97,30 $ nach 116,73 $ Schluss, umgerechnet etwa 89,27 €.",
-        "Für das 4. Quartal erwartet Rubrik 456 bis 458 Mio. $ Umsatz, weniger als die 461,5 Mio. $ im 3. Quartal.",
-        "Das neue Cloud-ARR soll im Schlussquartal nur noch um etwa 7 % wachsen, nach 25 % im 3. Quartal."
-      ],
-      "sources": [
-        {
-          "title": "Yahoo Finance: Rubrik fällt vorbörslich um 20,1 % (01.12.)",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/rubrik-shares-fall-20-1-111349567.html"
-        },
-        {
-          "title": "StreetInsider/Investing.com: Premarket movers 1.12.",
-          "url": "https://www.streetinsider.com/Investing/Premarket+movers%3A+Nvidia%2C+AMD%2C+Broadcom+rise%3B+Rubrik+plunges+20%25/27417654.html"
-        },
-        {
-          "title": "Yahoo Finance: RBRK inkl. Vorbörse (01.12., 14:25)",
-          "url": "https://finance.yahoo.com/quote/RBRK/"
-        },
-        {
-          "title": "Yahoo Finance: EUR/USD 1,0900 (01.12., 14:25)",
-          "url": "https://finance.yahoo.com/quote/EURUSD%3DX/"
-        }
-      ]
-    },
-    {
-      "name": "Reformation",
-      "ticker": "REF",
-      "country": "US",
-      "exchange": "NYSE",
-      "priceEur": 17.25,
-      "hint": "Vorbörslich rund −8 %, Großaktionär Permira platziert 6 Mio. Aktien",
-      "bullets": [
-        "Vorbörslich stand die Aktie bei rund 18,80 $ nach 20,42 $ Schluss, umgerechnet etwa 17,25 €.",
-        "Eine Permira-Gesellschaft bringt 6 Mio. Aktien plus Option auf 900.000 weitere an den Markt.",
-        "Die Firma bekommt kein Geld aus dem Verkauf, der Platzierungspreis kann unter dem letzten Kurs liegen."
-      ],
-      "sources": [
-        {
-          "title": "Benzinga: Rubrik, Reformation und andere fallen vorbörslich (01.12.)",
-          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63738886/rubrik-reformation-and-other-big-stocks-moving-lower-in-tuesdays-pre-market-session"
-        },
-        {
-          "title": "StreetInsider/Investing.com: Premarket movers 1.12.",
-          "url": "https://www.streetinsider.com/Investing/Premarket+movers%3A+Nvidia%2C+AMD%2C+Broadcom+rise%3B+Rubrik+plunges+20%25/27417654.html"
-        },
-        {
-          "title": "Yahoo Finance: REF inkl. Vorbörse (01.12., 14:25)",
-          "url": "https://finance.yahoo.com/quote/REF/"
-        },
-        {
-          "title": "Yahoo Finance: EUR/USD 1,0900 (01.12., 14:25)",
-          "url": "https://finance.yahoo.com/quote/EURUSD%3DX/"
-        }
-      ]
-    },
-    {
-      "name": "Vaxcyte",
-      "ticker": "PCVX",
+      "name": "Credo Technology",
+      "ticker": "CRDO",
       "country": "US",
       "exchange": "Nasdaq",
-      "priceEur": 57.8,
-      "hint": "Vorbörslich von +24 % auf −3 % gedreht nach VAX-31-Säuglingsdaten",
+      "priceEur": 97.22,
+      "hint": "Nachbörslich rund −10 % wegen schwächerer Margenprognose",
       "bullets": [
-        "Vorbörslich stand die Aktie zuletzt bei rund 63,00 $ nach 65,04 $ Schluss, umgerechnet etwa 57,80 €.",
-        "Vaxcyte nennt die Phase-2-Daten zu VAX-31 bei Säuglingen positiv, vier geteilte Serotypen verfehlten aber eine Vergleichsmarke aus früheren Studien.",
-        "Kurz nach den Daten lag die Aktie schon rund 20 % unter dem Montagsschluss, die Spanne zeigt, wie unsicher die Bewertung ist."
+        "Nachbörslich lag die Aktie bei rund 105,62 $ nach 117,02 $ Schluss, umgerechnet etwa 97,22 €.",
+        "Der Umsatz verdoppelte sich zwar auf 540,2 Mio. $, doch die Bruttomarge soll im nächsten Quartal auf 65 bis 67 % sinken.",
+        "Grund sind laut Management die anfangs niedrigeren Margen der neuen ZeroFlap-Optik."
       ],
       "sources": [
         {
-          "title": "StockTitan: Stock Market Today Live, 1.12.2026",
+          "title": "Investing.com: Why is Credo Technology stock sliding today?",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-credo-technology-stock-sliding-today-93CH-5059719"
+        },
+        {
+          "title": "StockTitan: Stock Market Today, 1.12.2026",
           "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"
         },
         {
-          "title": "Yahoo Finance: PCVX inkl. Vorbörse (01.12., 14:25)",
-          "url": "https://finance.yahoo.com/quote/PCVX/"
+          "title": "Yahoo Finance: CRDO inkl. Nachbörse (02.12., ca. 02:00)",
+          "url": "https://finance.yahoo.com/quote/CRDO/"
         },
         {
-          "title": "Yahoo Finance: EUR/USD 1,0900 (01.12., 14:25)",
+          "title": "Yahoo Finance: EUR/USD 1,0864 (02.12., 07:08)",
+          "url": "https://finance.yahoo.com/quote/EURUSD%3DX/"
+        }
+      ]
+    },
+    {
+      "name": "MongoDB",
+      "ticker": "MDB",
+      "country": "US",
+      "exchange": "Nasdaq",
+      "priceEur": 279.75,
+      "hint": "Nachbörslich rund −10 % trotz Zahlen über den Erwartungen",
+      "bullets": [
+        "Nachbörslich lag die Aktie bei rund 303,92 $ nach 336,00 $ Schluss, umgerechnet etwa 279,75 €.",
+        "Umsatz mit 781,7 Mio. $ und Gewinn je Aktie mit 1,68 $ lagen über den Erwartungen, die Jahresprognose wurde angehoben.",
+        "Nach dem starken Lauf vor den Zahlen reichte das dem Markt nicht, es kam zu deutlichen Gewinnmitnahmen."
+      ],
+      "sources": [
+        {
+          "title": "MarketWatch: Stocks to Watch – Okta, Marvell, MongoDB",
+          "url": "https://www.marketwatch.com/story/stocks-to-watch-okta-marvell-mongodb-0baf0848"
+        },
+        {
+          "title": "Investing.com: After-Hours Movers GTLB, MDB, OKTA, NTAP, MRVL, CRDO",
+          "url": "https://www.investing.com/news/stock-market-news/afterhours-movers-gtlb-mdb-okta-ntap-mrvl-crdo-432SI-5059685"
+        },
+        {
+          "title": "Yahoo Finance: MDB inkl. Nachbörse (02.12., ca. 02:00)",
+          "url": "https://finance.yahoo.com/quote/MDB/"
+        },
+        {
+          "title": "Yahoo Finance: EUR/USD 1,0864 (02.12., 07:08)",
+          "url": "https://finance.yahoo.com/quote/EURUSD%3DX/"
+        }
+      ]
+    },
+    {
+      "name": "Okta",
+      "ticker": "OKTA",
+      "country": "US",
+      "exchange": "Nasdaq",
+      "priceEur": 174.0,
+      "hint": "Nachbörslich rund −8 % nach schwächerem Gewinnausblick für das vierte Quartal",
+      "bullets": [
+        "Nachbörslich lag die Aktie bei rund 189,04 $ nach 206,28 $ Schluss, umgerechnet etwa 174,01 €.",
+        "Der bereinigte Gewinnausblick für das vierte Quartal liegt unter den Schätzungen der Analysten.",
+        "Für das Quartal erwartet Okta nur 10 bis 11 % Umsatzwachstum, Firmenkunden erweitern ihre Lizenzen vorsichtig."
+      ],
+      "sources": [
+        {
+          "title": "MarketWatch: Stocks to Watch – Okta, Marvell, MongoDB",
+          "url": "https://www.marketwatch.com/story/stocks-to-watch-okta-marvell-mongodb-0baf0848"
+        },
+        {
+          "title": "Investing.com: After-Hours Movers GTLB, MDB, OKTA, NTAP, MRVL, CRDO",
+          "url": "https://www.investing.com/news/stock-market-news/afterhours-movers-gtlb-mdb-okta-ntap-mrvl-crdo-432SI-5059685"
+        },
+        {
+          "title": "Yahoo Finance: OKTA inkl. Nachbörse (02.12., ca. 02:00)",
+          "url": "https://finance.yahoo.com/quote/OKTA/"
+        },
+        {
+          "title": "Yahoo Finance: EUR/USD 1,0864 (02.12., 07:08)",
           "url": "https://finance.yahoo.com/quote/EURUSD%3DX/"
         }
       ]
