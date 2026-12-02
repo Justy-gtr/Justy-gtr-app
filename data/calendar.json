@@ -1724,7 +1724,7 @@
     },
     {
       "id": "evt-us-adp-nov",
-      "title": "USA: ADP-Beschäftigungsbericht November (Prognose 80.000)",
+      "title": "USA: ADP-Beschäftigungsbericht November: 76.000 neue Stellen (veröffentlicht)",
       "date": "2026-12-02",
       "time": "14:15",
       "timezone": "Europe/Berlin",
@@ -1737,9 +1737,9 @@
         "RKLB",
         "MRVL"
       ],
-      "probabilityPct": 98,
+      "probabilityPct": 100,
       "impact": "mittel",
-      "reasoning": "ADP veröffentlicht den Bericht zur privaten Beschäftigung im November um 14:15 Uhr Berlin (8:15 Uhr ET). Der Termin steht im Oktober-Bericht fest (ADP). Im Oktober entstanden 86.000 Stellen, der Septemberwert wurde von 90.000 auf 86.000 revidiert (ADP). Ökonomen erwarten rund 80.000 (Investing.com). Der Wert gilt als früher Hinweis auf den offiziellen Arbeitsmarktbericht am Freitag um 14:30 Uhr und kann die Erwartung einer Zinserhöhung der Fed am 9.12. stützen oder dämpfen. 98 %, weil der Veröffentlichungstermin feststeht; nur die Zahl ist offen.",
+      "reasoning": "ADP veröffentlicht den Bericht zur privaten Beschäftigung im November um 14:15 Uhr Berlin (8:15 Uhr ET). Der Termin steht im Oktober-Bericht fest (ADP). Im Oktober entstanden 86.000 Stellen, der Septemberwert wurde von 90.000 auf 86.000 revidiert (ADP). Ökonomen erwarten rund 80.000 (Investing.com). Der Wert gilt als früher Hinweis auf den offiziellen Arbeitsmarktbericht am Freitag um 14:30 Uhr und kann die Erwartung einer Zinserhöhung der Fed am 9.12. stützen oder dämpfen. 98 %, weil der Veröffentlichungstermin feststeht; nur die Zahl ist offen. Stand Mi 14:30: Veröffentlicht. Private Arbeitgeber schufen im November 76.000 Stellen, knapp unter den erwarteten 80.000; am stärksten wuchsen Bildung und Gesundheit (+40.000) sowie Gastgewerbe (+18.000) (ADP, CNBC). Das ändert wenig an der erwarteten Zinserhöhung um 0,25 Punkte am 9.12. 98 → 100 %.",
       "example": false,
       "sources": [
         {
@@ -1753,6 +1753,14 @@
         {
           "title": "Investing.com: ADP-Prognose 80.000, zuvor 86.000; Öl-Lagerbericht (1.12.)",
           "url": "https://www.investing.com/news/stock-market-news/adp-jobs-report-and-oil-inventories-headline-wednesdays-economic-slate-93CH-5059410"
+        },
+        {
+          "title": "ADP: Private Beschäftigung im November +76.000 (02.12.)",
+          "url": "https://www.prnewswire.com/news-releases/adp-national-employment-report-private-sector-employment-increased-by-76-000-jobs-in-november-302955374.html"
+        },
+        {
+          "title": "CNBC: Private Firmen schufen im November 76.000 Stellen (02.12.)",
+          "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
         }
       ]
     },
@@ -1831,6 +1839,33 @@
         {
           "title": "Bloomberg via swissinfo: US-Futures fallen nach Huang-Befragung (02.12., 11:52)",
           "url": "https://www.swissinfo.ch/eng/us-stocks-drop-as-nvidia-falls-after-huang-hearing%3a-markets-wrap/92471490"
+        }
+      ]
+    },
+    {
+      "id": "evt-crm-snow-q3",
+      "title": "Salesforce und Snowflake: Quartalszahlen nach US-Schluss",
+      "date": "2026-12-02",
+      "time": "22:05",
+      "timezone": "Europe/Berlin",
+      "kind": "external",
+      "category": "earnings",
+      "company": "Salesforce / Snowflake",
+      "tickers": [
+        "MRVL"
+      ],
+      "probabilityPct": 97,
+      "impact": "mittel",
+      "reasoning": "Salesforce und Snowflake legen heute nach US-Börsenschluss ihre Zahlen vor. Erwartet werden bei Salesforce 3,45 $ Gewinn je Aktie bei 11,46 Mrd. $ Umsatz, bei Snowflake 0,60 $ je Aktie bei 1,65 Mrd. $ Umsatz (Newsquawk). Der Optionsmarkt preist rund ±10 % bei Salesforce und ±13 % bei Snowflake ein (TipRanks). Nach den Kursrutschen bei MongoDB und Okta trotz guter Zahlen zeigen die beiden, ob Software- und KI-Ausgaben den Tech-Sektor weiter tragen. 97 %, weil die Termine angekündigt sind; die Uhrzeit ist ungefähr.",
+      "example": false,
+      "sources": [
+        {
+          "title": "Newsquawk: US-Gewinnschätzungen 2.12.2026, CRM und SNOW",
+          "url": "https://www.newsquawk.com/headlines/newsquawk-daily-us-earnings-estimates---2nd-december-2026-crm-snow"
+        },
+        {
+          "title": "TipRanks: Implizite Kursbewegungen zu Zahlen am 2.12.2026",
+          "url": "https://www.tipranks.com/news/options-volatility-and-implied-earnings-moves-today-december-02-2026"
         }
       ]
     }
