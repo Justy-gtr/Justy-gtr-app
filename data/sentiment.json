@@ -1,56 +1,60 @@
 {
   "example": false,
   "schema": 1,
-  "updatedAt": "2026-12-02T13:08:39Z",
+  "updatedAt": "2026-12-02T13:36:16Z",
   "symbols": {
     "SPCX": {
-      "mood": "gut",
-      "score": 45,
+      "mood": "gemischt",
+      "score": 10,
       "postsCount": 25,
-      "reason": "Großes Thema ist Kyber Galaxy: Nvidia und SpaceX bauen einen KI-Rechner fürs All, verfügbar ab 2027. Dazu viel Gerede über eine Fusion mit Tesla.",
+      "reason": "SpaceX vorbörslich rund 1,6 % schwächer bei etwa 137 $. Manche erwarten weiteren Ausverkauf, andere setzen auf die Tesla-Fusion (Polymarket: 90 %).",
       "sources": [
         {
-          "title": "@slashdot auf X (02.12., 14:07)",
-          "url": "https://x.com/slashdot/status/2128113808979775787"
+          "title": "@WhaleTwits auf X (02.12., 14:32)",
+          "url": "https://x.com/WhaleTwits/status/2128120178202317017"
         },
         {
-          "title": "@alexsanchez_pro auf X (02.12., 14:05)",
-          "url": "https://x.com/alexsanchez_pro/status/2128113269248536999"
+          "title": "@msxcom auf X (02.12., 14:33)",
+          "url": "https://x.com/msxcom/status/2128120306632126864"
         },
         {
-          "title": "@JasonTheMilly auf X (02.12., 14:08)",
-          "url": "https://x.com/JasonTheMilly/status/2128113956070076482"
+          "title": "@BlueCrewViking auf X (02.12., 14:32)",
+          "url": "https://x.com/BlueCrewViking/status/2128120017182990624"
         }
       ],
-      "updatedAt": "2026-12-02T13:08:39Z"
+      "updatedAt": "2026-12-02T13:36:16Z"
     },
     "TSLA": {
       "mood": "gut",
-      "score": 35,
+      "score": 30,
       "postsCount": 25,
-      "reason": "Tesla schloss bei 424 $, dritter Plustag in Folge, getragen von Fusionsfantasie mit SpaceX. Dämpfer: Verkäufe aus China im November 1,1 % unter Vorjahr.",
+      "reason": "Laut WSJ nähern sich Tesla und SpaceX einer Fusion per Aktientausch. Diskutiert wird, ob die Tesla-Aktionäre zustimmen. Charttrader schauen auf eine Widerstandszone.",
       "sources": [
         {
-          "title": "@hitborg auf X (02.12., 14:05)",
-          "url": "https://x.com/hitborg/status/2128113346125636023"
+          "title": "@thebasemint1 auf X (02.12., 14:31)",
+          "url": "https://x.com/thebasemint1/status/2128119871330525549"
         },
         {
-          "title": "@JungleReportFi auf X (02.12., 14:06)",
-          "url": "https://x.com/JungleReportFi/status/2128113662619435129"
+          "title": "@msxcom auf X (02.12., 14:33)",
+          "url": "https://x.com/msxcom/status/2128120306632126864"
         },
         {
-          "title": "@tesla_modelY auf X (02.12., 14:06)",
-          "url": "https://x.com/tesla_modelY/status/2128113453147509053"
+          "title": "@vinnydif auf X (02.12., 14:32)",
+          "url": "https://x.com/vinnydif/status/2128120137643663652"
         }
       ],
-      "updatedAt": "2026-12-02T13:08:39Z"
+      "updatedAt": "2026-12-02T13:36:16Z"
     },
     "RKLB": {
       "mood": "gut",
-      "score": 40,
-      "postsCount": 24,
-      "reason": "Nikkei berichtet, wie Rocket Lab über Starts hinaus ins Satellitengeschäft wächst. Lob für eine Auszeichnung, dazu viele Listen mit Raumfahrt-Favoriten.",
+      "score": 35,
+      "postsCount": 25,
+      "reason": "Wenig Neues, viel Spam. Fans heben Rekordumsatz im Q3 hervor und sehen Rocket Lab als Komplettanbieter im All. Nikkei-Bericht zum Satellitengeschäft wirkt nach.",
       "sources": [
+        {
+          "title": "@brettgriffis10 auf X (02.12., 14:32)",
+          "url": "https://x.com/brettgriffis10/status/2128120005355336003"
+        },
         {
           "title": "@NikkeiAsia auf X (02.12., 14:00)",
           "url": "https://x.com/NikkeiAsia/status/2128111960994578624"
@@ -58,13 +62,9 @@
         {
           "title": "@StockSavvyShay auf X (02.12., 14:04)",
           "url": "https://x.com/StockSavvyShay/status/2128113123504914533"
-        },
-        {
-          "title": "@FranciscoSpace5 auf X (02.12., 13:49)",
-          "url": "https://x.com/FranciscoSpace5/status/2128109319291871315"
         }
       ],
-      "updatedAt": "2026-12-02T13:08:39Z"
+      "updatedAt": "2026-12-02T13:36:16Z"
     }
   }
 }
