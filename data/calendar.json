@@ -1766,7 +1766,7 @@
       ],
       "probabilityPct": 95,
       "impact": "mittel",
-      "reasoning": "Der Bankenausschuss des US-Senats hört Huang am Donnerstag, 3.12., um 16:00 Uhr Berlin (10:00 Uhr ET) öffentlich zur Kontrolle der Chip-Exporte. Huang ist der einzige geladene Zeuge, die Sitzung wird übertragen (Senat). Am Dienstag hatte Huang fast zwölf Stunden hinter verschlossenen Türen vor dem Repräsentantenhaus ausgesagt. Ausschusschef Mast wirft ihm „willful blindness“ bei der nationalen Sicherheit vor, Huang habe oft gesagt, er erinnere sich nicht (CNBC, NPR). Laut Abgeordnetem Meeks räumte Huang unter Eid ein, dass einige KI-Chips nach China umgeleitet wurden; Huang selbst sagt, Nvidia habe nicht an Kunden verkauft, von denen es eine Umleitung vermutete, und Megaspeed habe nach seinem Kenntnisstand keine Chips nach China umgeleitet (NPR). Heute (Mittwoch) folgt die vertrauliche Befragung von Nvidia-Chefjurist Tim Teter (CNBC, NPR). 95 %, weil der Termin fest auf der Ausschussseite steht; nur eine kurzfristige Verschiebung wäre denkbar. Die Vorwürfe haben über Nacht den Nasdaq-100-Future um rund 1 % gedrückt (Bloomberg). Stand Mi 12:20: Nvidia lag vorbörslich rund 2,4 % tiefer, der Nasdaq-100-Future rund 1 %. Der Ausschussvorsitzende Mast warf Huang nach der Befragung „willful blindness“ vor, die Abgeordneten sehen weiteren Klärungsbedarf (Bloomberg, Yahoo Finance). 95 % unverändert. Stand Do 07:40: Nach der vertraulichen Befragung von Chefjurist Teter sehen die Abgeordneten Widersprüche zu Huangs Aussagen vom Vortag; Ausschusschef Moolenaar spricht von „alarmierender Ahnungslosigkeit“ gegenüber chinesischer Spionage (Reuters). Nvidia schloss am Mittwoch 3,2 % tiefer bei 151,72 $ und gab nachbörslich weiter nach (Reuters, Gotrade). Die Anhörung um 16:00 Uhr Berlin steht weiter auf der Senatsseite. 95 % unverändert. Stand Do 12:25: Laut seiner vorab veröffentlichten Erklärung will Huang sagen, Nvidia habe keine beschränkten Chips an Kunden abgegeben, von denen es eine Umleitung nach China annahm; er glaube nicht, dass Megaspeed Chips umgeleitet habe, Nvidia werde den neuen Hinweisen aber nachgehen und mit den Behörden zusammenarbeiten (Senat, CNBC). US-Futures lagen am Morgen leicht im Minus, der Nasdaq-100-Future rund 0,1 bis 0,6 % (Yahoo Finance, Markets Insider). 95 % unverändert.",
+      "reasoning": "Der Bankenausschuss des US-Senats hört Huang am Donnerstag, 3.12., um 16:00 Uhr Berlin (10:00 Uhr ET) öffentlich zur Kontrolle der Chip-Exporte. Huang ist der einzige geladene Zeuge, die Sitzung wird übertragen (Senat). Am Dienstag hatte Huang fast zwölf Stunden hinter verschlossenen Türen vor dem Repräsentantenhaus ausgesagt. Ausschusschef Mast wirft ihm „willful blindness“ bei der nationalen Sicherheit vor, Huang habe oft gesagt, er erinnere sich nicht (CNBC, NPR). Laut Abgeordnetem Meeks räumte Huang unter Eid ein, dass einige KI-Chips nach China umgeleitet wurden; Huang selbst sagt, Nvidia habe nicht an Kunden verkauft, von denen es eine Umleitung vermutete, und Megaspeed habe nach seinem Kenntnisstand keine Chips nach China umgeleitet (NPR). Heute (Mittwoch) folgt die vertrauliche Befragung von Nvidia-Chefjurist Tim Teter (CNBC, NPR). 95 %, weil der Termin fest auf der Ausschussseite steht; nur eine kurzfristige Verschiebung wäre denkbar. Die Vorwürfe haben über Nacht den Nasdaq-100-Future um rund 1 % gedrückt (Bloomberg). Stand Mi 12:20: Nvidia lag vorbörslich rund 2,4 % tiefer, der Nasdaq-100-Future rund 1 %. Der Ausschussvorsitzende Mast warf Huang nach der Befragung „willful blindness“ vor, die Abgeordneten sehen weiteren Klärungsbedarf (Bloomberg, Yahoo Finance). 95 % unverändert. Stand Do 07:40: Nach der vertraulichen Befragung von Chefjurist Teter sehen die Abgeordneten Widersprüche zu Huangs Aussagen vom Vortag; Ausschusschef Moolenaar spricht von „alarmierender Ahnungslosigkeit“ gegenüber chinesischer Spionage (Reuters). Nvidia schloss am Mittwoch 3,2 % tiefer bei 151,72 $ und gab nachbörslich weiter nach (Reuters, Gotrade). Die Anhörung um 16:00 Uhr Berlin steht weiter auf der Senatsseite. 95 % unverändert. Stand Do 12:25: Laut seiner vorab veröffentlichten Erklärung will Huang sagen, Nvidia habe keine beschränkten Chips an Kunden abgegeben, von denen es eine Umleitung nach China annahm; er glaube nicht, dass Megaspeed Chips umgeleitet habe, Nvidia werde den neuen Hinweisen aber nachgehen und mit den Behörden zusammenarbeiten (Senat, CNBC). US-Futures lagen am Morgen leicht im Minus, der Nasdaq-100-Future rund 0,1 bis 0,6 % (Yahoo Finance, Markets Insider). 95 % unverändert. Stand Do 14:25: Nvidia lag vorbörslich rund 3,6 % tiefer, nachdem Abgeordnete Huangs Darstellung durch die Aussagen von Chefjurist Teter in Frage gestellt sahen (Reuters, WSJ via Quartz). 95 % unverändert.",
       "example": false,
       "sources": [
         {
@@ -1804,6 +1804,10 @@
         {
           "title": "Yahoo Finance: Futures fallen vor Huang-Anhörung (03.12.)",
           "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
+        },
+        {
+          "title": "Quartz: Futures fallen nach Nvidia-Minus und Verschlüsselungssorgen (03.12.)",
+          "url": "https://qz.com/stock-futures-decline-nvidia-drop-ai-encryption-concerns-120326"
         }
       ]
     },
@@ -1896,6 +1900,49 @@
         {
           "title": "Broadcom IR: Telefonkonferenz Q4 2026",
           "url": "https://investors.broadcom.com/events/event-details/q4-2026-broadcom-earnings-conference-call"
+        }
+      ]
+    },
+    {
+      "id": "evt-nsa-postquanten",
+      "title": "NSA, CISA und Weißes Haus: Aufruf zur sofortigen Umstellung auf Post-Quanten-Verschlüsselung",
+      "date": "2026-12-03",
+      "time": "12:00",
+      "timezone": "Europe/Berlin",
+      "end": "2026-12-03T22:00:00+01:00",
+      "kind": "external",
+      "category": "regulierung",
+      "company": null,
+      "tickers": [
+        "SPCX",
+        "TSLA",
+        "RKLB",
+        "MRVL"
+      ],
+      "probabilityPct": 100,
+      "impact": "hoch",
+      "reasoning": "Die NSA hat Betreiber nationaler Sicherheitssysteme aufgefordert, sofort auf Post-Quanten-Kryptografie umzusteigen, weil KI-Firmen ihr Schwachstellen in heute genutzter Verschlüsselung gemeldet haben; eine gemeinsame Erklärung von NSA, CISA und dem Cyberbüro des Weißen Hauses sagt zugleich, es gebe keine unmittelbare, breite Bedrohung (CoinDesk). Anthropic, OpenAI, Amazon, Apple und andere unterstützen den Umstieg in einem gemeinsamen Brief (Dow Jones via Morningstar). Folge am Donnerstag: Bitcoin fiel um über 10 % auf ein Zweijahrestief, Strategy und Coinbase rund 13 bis 18 % vorbörslich, Cybersecurity- und Quantenwerte wie Cloudflare, Palo Alto und D-Wave stiegen um 8 bis 11 %, die Nasdaq-100-Futures lagen rund 1,3 % im Minus (Reuters, CNBC, Yahoo Finance). 100 %, weil der Aufruf veröffentlicht ist; offen ist, wie lange die Sorge die Märkte bewegt.",
+      "example": false,
+      "sources": [
+        {
+          "title": "CoinDesk: Bitcoin auf Zweijahrestief nach NSA- und Cloudflare-Warnungen (03.12.)",
+          "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears"
+        },
+        {
+          "title": "Reuters via Investing.com: Wall-Street-Futures fallen vor Huang-Anhörung (03.12., 14:06)",
+          "url": "https://www.investing.com/news/economy-news/wall-st-futures-fall-as-investors-await-huangs-senate-hearing-5063926"
+        },
+        {
+          "title": "Yahoo Finance: Futures fallen wegen Verschlüsselungssorgen, Huang-Anhörung (03.12., 14:13)",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
+        },
+        {
+          "title": "CNBC: Größte Bewegungen am Donnerstag (03.12.)",
+          "url": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html"
+        },
+        {
+          "title": "Dow Jones via Morningstar: Morning Briefing (03.12.)",
+          "url": "https://www.morningstar.com/news/dow-jones/202612032665/morning-briefing-bitcoin-sinks-investors-await-huang-testimony"
         }
       ]
     }
