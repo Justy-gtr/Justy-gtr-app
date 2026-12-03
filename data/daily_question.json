@@ -1,29 +1,56 @@
 {
   "example": false,
   "current": {
-    "id": "2026-12-02-rklb",
-    "date": "2026-12-02",
-    "question": "Schließt RKLB am Mittwoch, 2. Dezember, an der Nasdaq höher als am Dienstag (58,19 $)?",
+    "id": "2026-12-03-rklb",
+    "date": "2026-12-03",
+    "question": "Schließt RKLB am Donnerstag, 3. Dezember, an der Nasdaq höher als am Mittwoch (58,56 $)?",
     "karlAnswer": "nein",
-    "karlReason": "„Nein“, etwa 60 zu 40. RKLB ist in drei Handelstagen von 47,02 $ auf 58,19 $ gestiegen, rund 24 % (Yahoo). Nachbörslich lag die Aktie schon rund 1,4 % tiefer bei etwa 57,40 $, nachdem Finanzchef Spice die Abgabe von 140.157 Aktien angemeldet hat (Stocktwits, SEC). Dazu fällt der Nasdaq-100-Future rund 1 %, weil Abgeordnete Nvidia-Chef Huang nach seiner Befragung scharf angreifen (Bloomberg). Dafür spricht: Die Raumfahrt-Rally hat zuletzt jeden Rücksetzer schnell aufgefangen. Karl lag mit „nein“ zweimal in Folge daneben.",
+    "karlReason": "Knapp „nein“, etwa 55 zu 45. RKLB schloss am Mittwoch 0,6 % höher bei 58,56 $, rutschte nachbörslich aber auf rund 57,61 $ ab, etwa 1,6 % unter dem Schluss (Yahoo). Nach rund 25 % Plus seit dem 25.11. und dem Aktienverkauf von Finanzchef Spice fehlt ein frischer Anlass (Investing.com). Dafür spricht: Asien legt kräftig zu, der Nasdaq-100-Future liegt rund 0,4 % im Plus (AP). Karl lag mit „nein“ dreimal in Folge daneben.",
     "outcome": null,
-    "resolvesAt": "2026-12-02T22:15:00+01:00",
+    "resolvesAt": "2026-12-03T22:15:00+01:00",
     "sources": [
       {
-        "title": "Yahoo Finance: RKLB historische Kurse (Schluss Di 01.12. 58,19 $)",
-        "url": "https://finance.yahoo.com/quote/RKLB/history/"
+        "title": "Yahoo Finance: RKLB Kurs mit Vor- und Nachbörse (Schluss Mi 02.12. 58,56 $)",
+        "url": "https://finance.yahoo.com/quote/RKLB/"
       },
       {
-        "title": "Stocktwits via Yahoo: RKLB nachbörslich schwächer, Finanzchef meldet Abgabe über 7,6 Mio. $ an (01.12., 20:56 ET)",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/rklb-stock-slips-overnight-rocket-015632648.html"
+        "title": "Investing.com: Rocket-Lab-Finanzchef Spice verkauft Aktien für 8,09 Mio. $ (02.12.)",
+        "url": "https://www.investing.com/news/insider-trading-news/rocket-lab-cfo-adam-spice-sells-809m-in-company-stock-93CH-5062570"
       },
       {
-        "title": "Bloomberg via swissinfo: Aktien geben nach Huang-Befragung nach, Öl steigt (02.12., 07:03)",
-        "url": "https://www.swissinfo.ch/eng/stocks-decline-after-huang-testimony%2C-oil-climbs%3A-markets-wrap/92471490"
+        "title": "AP: Asiatische Börsen uneinheitlich, Nvidia-Untersuchung weitet sich aus (03.12.)",
+        "url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-rates-17c2269d42045d58402e51f85057f3de"
       }
     ]
   },
   "history": [
+    {
+      "id": "2026-12-02-rklb",
+      "date": "2026-12-02",
+      "question": "Schließt RKLB am Mittwoch, 2. Dezember, an der Nasdaq höher als am Dienstag (58,19 $)?",
+      "karlAnswer": "nein",
+      "karlReason": "„Nein“, etwa 60 zu 40. RKLB ist in drei Handelstagen von 47,02 $ auf 58,19 $ gestiegen, rund 24 % (Yahoo). Nachbörslich lag die Aktie schon rund 1,4 % tiefer bei etwa 57,40 $, nachdem Finanzchef Spice die Abgabe von 140.157 Aktien angemeldet hat (Stocktwits, SEC). Dazu fällt der Nasdaq-100-Future rund 1 %, weil Abgeordnete Nvidia-Chef Huang nach seiner Befragung scharf angreifen (Bloomberg). Dafür spricht: Die Raumfahrt-Rally hat zuletzt jeden Rücksetzer schnell aufgefangen. Karl lag mit „nein“ zweimal in Folge daneben.",
+      "outcome": "ja",
+      "resolvesAt": "2026-12-02T22:15:00+01:00",
+      "sources": [
+        {
+          "title": "Yahoo Finance: RKLB historische Kurse (Schluss Di 01.12. 58,19 $)",
+          "url": "https://finance.yahoo.com/quote/RKLB/history/"
+        },
+        {
+          "title": "Stocktwits via Yahoo: RKLB nachbörslich schwächer, Finanzchef meldet Abgabe über 7,6 Mio. $ an (01.12., 20:56 ET)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/rklb-stock-slips-overnight-rocket-015632648.html"
+        },
+        {
+          "title": "Bloomberg via swissinfo: Aktien geben nach Huang-Befragung nach, Öl steigt (02.12., 07:03)",
+          "url": "https://www.swissinfo.ch/eng/stocks-decline-after-huang-testimony%2C-oil-climbs%3A-markets-wrap/92471490"
+        },
+        {
+          "title": "Exa/Massive: RKLB Schluss Mi 02.12. 58,56 $",
+          "url": "https://exa.ai/library/markets/stocks/RKLB?date=2026-12-02&view=daily"
+        }
+      ]
+    },
     {
       "id": "2026-12-01-rklb",
       "date": "2026-12-01",
