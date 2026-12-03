@@ -1702,57 +1702,8 @@
       ]
     },
     {
-      "id": "evt-us-eia-oel",
-      "title": "USA: Wöchentlicher Öl-Lagerbericht (EIA): Rohöllager +3,3 Mio. Barrel",
-      "date": "2026-12-02",
-      "time": "16:30",
-      "timezone": "Europe/Berlin",
-      "kind": "external",
-      "category": "makro",
-      "company": "EIA",
-      "tickers": [
-        "SPCX",
-        "TSLA",
-        "RKLB"
-      ],
-      "probabilityPct": 100,
-      "impact": "mittel",
-      "reasoning": "Die US-Energiebehörde EIA veröffentlicht den wöchentlichen Lagerbericht um 16:30 Uhr Berlin (10:30 Uhr ET). Der 2.12. steht nicht auf der Feiertagsliste und bleibt damit beim Standardtermin (EIA). Der Termin fällt in eine angespannte Ölphase: Nach Angaben der iranischen Revolutionsgarden sind am Dienstag drei Tanker in der Straße von Hormus auf Minen gelaufen. Brent schloss am Dienstag 4,81 % höher bei 94,79 $ und lag am Mittwochfrüh (03:12 Uhr Berlin) bei 95,00 $ (CNBC). API-Zahlen für die Woche bis 27.11. deuteten bereits auf sinkende Rohöllager und steigende Produktlager hin (CNBC). Ein überraschend starker Lageraufbau könnte den Preisdruck etwas nehmen, ein Abbau ihn verstärken; teureres Öl stützt die Erwartung weiterer Zinsschritte der Fed. 98 %, weil der Termin feststeht. Ergebnis (Mi 16:30): Die kommerziellen Rohöllager stiegen in der Woche bis 27.11. um 3,3 Mio. Barrel auf 422,2 Mio. Barrel; erwartet hatte eine Reuters-Umfrage nur +0,36 Mio. Benzin stieg um 1,1 Mio., Destillate um 1,2 Mio. Barrel (Seeking Alpha, Reuters). Der Ölpreis blieb trotzdem fest, weil die Angriffe in der Straße von Hormus weitergehen: Brent lag um 17:45 Uhr Berlin rund 0,4 % höher bei 95,20 $ (OPIS/MarketWatch).",
-      "example": false,
-      "sources": [
-        {
-          "title": "EIA: Terminplan Weekly Petroleum Status Report (Standard Mi 10:30 ET)",
-          "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php"
-        },
-        {
-          "title": "EIA: Weekly Petroleum Status Report",
-          "url": "https://www.eia.gov/petroleum/supply/weekly/"
-        },
-        {
-          "title": "CNBC: Öl steigt am Dienstag um knapp 5 %, drei Tanker auf Minen in Hormus (1.12.)",
-          "url": "https://www.cnbc.com/2026/12/01/oil-mideast-disruptions-supply-wti-brent-hormuz.html"
-        },
-        {
-          "title": "CNBC: Öl legt am Mittwochfrüh weiter zu, Brent 95,00 $ (2.12., 03:12 Berlin)",
-          "url": "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html"
-        },
-        {
-          "title": "Seeking Alpha: EIA, Rohöllager +3,3 Mio. Barrel in der Woche bis 27.11. (02.12., 16:30)",
-          "url": "https://seekingalpha.com/news/4678555-crude-inventory-rises-by-33m-barrels-for-the-week-ended-november-27-eia"
-        },
-        {
-          "title": "Reuters via Investing.com: Öl steigt trotz Lageraufbau, Hormus-Angriffe (02.12.)",
-          "url": "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200"
-        },
-        {
-          "title": "OPIS via MarketWatch: Öl um 11:45 Uhr ET, Brent 95,20 $ (02.12.)",
-          "url": "https://www.marketwatch.com/story/nymex-overview-oil-takes-breather-as-u-s-crude-stocks-increase-opis-be5e2eab"
-        }
-      ]
-    },
-    {
       "id": "evt-nvda-huang-senat",
-      "title": "Nvidia: Öffentliche Anhörung von Chef Huang im Senatsausschuss für Banken",
+      "title": "Nvidia: Öffentliche Anhörung von Chef Huang im Senatsausschuss für Banken (läuft)",
       "date": "2026-12-03",
       "time": "16:00",
       "timezone": "Europe/Berlin",
@@ -1764,9 +1715,9 @@
         "TSLA",
         "MRVL"
       ],
-      "probabilityPct": 95,
+      "probabilityPct": 100,
       "impact": "mittel",
-      "reasoning": "Der Bankenausschuss des US-Senats hört Huang am Donnerstag, 3.12., um 16:00 Uhr Berlin (10:00 Uhr ET) öffentlich zur Kontrolle der Chip-Exporte. Huang ist der einzige geladene Zeuge, die Sitzung wird übertragen (Senat). Am Dienstag hatte Huang fast zwölf Stunden hinter verschlossenen Türen vor dem Repräsentantenhaus ausgesagt. Ausschusschef Mast wirft ihm „willful blindness“ bei der nationalen Sicherheit vor, Huang habe oft gesagt, er erinnere sich nicht (CNBC, NPR). Laut Abgeordnetem Meeks räumte Huang unter Eid ein, dass einige KI-Chips nach China umgeleitet wurden; Huang selbst sagt, Nvidia habe nicht an Kunden verkauft, von denen es eine Umleitung vermutete, und Megaspeed habe nach seinem Kenntnisstand keine Chips nach China umgeleitet (NPR). Heute (Mittwoch) folgt die vertrauliche Befragung von Nvidia-Chefjurist Tim Teter (CNBC, NPR). 95 %, weil der Termin fest auf der Ausschussseite steht; nur eine kurzfristige Verschiebung wäre denkbar. Die Vorwürfe haben über Nacht den Nasdaq-100-Future um rund 1 % gedrückt (Bloomberg). Stand Mi 12:20: Nvidia lag vorbörslich rund 2,4 % tiefer, der Nasdaq-100-Future rund 1 %. Der Ausschussvorsitzende Mast warf Huang nach der Befragung „willful blindness“ vor, die Abgeordneten sehen weiteren Klärungsbedarf (Bloomberg, Yahoo Finance). 95 % unverändert. Stand Do 07:40: Nach der vertraulichen Befragung von Chefjurist Teter sehen die Abgeordneten Widersprüche zu Huangs Aussagen vom Vortag; Ausschusschef Moolenaar spricht von „alarmierender Ahnungslosigkeit“ gegenüber chinesischer Spionage (Reuters). Nvidia schloss am Mittwoch 3,2 % tiefer bei 151,72 $ und gab nachbörslich weiter nach (Reuters, Gotrade). Die Anhörung um 16:00 Uhr Berlin steht weiter auf der Senatsseite. 95 % unverändert. Stand Do 12:25: Laut seiner vorab veröffentlichten Erklärung will Huang sagen, Nvidia habe keine beschränkten Chips an Kunden abgegeben, von denen es eine Umleitung nach China annahm; er glaube nicht, dass Megaspeed Chips umgeleitet habe, Nvidia werde den neuen Hinweisen aber nachgehen und mit den Behörden zusammenarbeiten (Senat, CNBC). US-Futures lagen am Morgen leicht im Minus, der Nasdaq-100-Future rund 0,1 bis 0,6 % (Yahoo Finance, Markets Insider). 95 % unverändert. Stand Do 14:25: Nvidia lag vorbörslich rund 3,6 % tiefer, nachdem Abgeordnete Huangs Darstellung durch die Aussagen von Chefjurist Teter in Frage gestellt sahen (Reuters, WSJ via Quartz). 95 % unverändert.",
+      "reasoning": "Der Bankenausschuss des US-Senats hört Huang am Donnerstag, 3.12., um 16:00 Uhr Berlin (10:00 Uhr ET) öffentlich zur Kontrolle der Chip-Exporte. Huang ist der einzige geladene Zeuge, die Sitzung wird übertragen (Senat). Am Dienstag hatte Huang fast zwölf Stunden hinter verschlossenen Türen vor dem Repräsentantenhaus ausgesagt. Ausschusschef Mast wirft ihm „willful blindness“ bei der nationalen Sicherheit vor, Huang habe oft gesagt, er erinnere sich nicht (CNBC, NPR). Laut Abgeordnetem Meeks räumte Huang unter Eid ein, dass einige KI-Chips nach China umgeleitet wurden; Huang selbst sagt, Nvidia habe nicht an Kunden verkauft, von denen es eine Umleitung vermutete, und Megaspeed habe nach seinem Kenntnisstand keine Chips nach China umgeleitet (NPR). Heute (Mittwoch) folgt die vertrauliche Befragung von Nvidia-Chefjurist Tim Teter (CNBC, NPR). 95 %, weil der Termin fest auf der Ausschussseite steht; nur eine kurzfristige Verschiebung wäre denkbar. Die Vorwürfe haben über Nacht den Nasdaq-100-Future um rund 1 % gedrückt (Bloomberg). Stand Mi 12:20: Nvidia lag vorbörslich rund 2,4 % tiefer, der Nasdaq-100-Future rund 1 %. Der Ausschussvorsitzende Mast warf Huang nach der Befragung „willful blindness“ vor, die Abgeordneten sehen weiteren Klärungsbedarf (Bloomberg, Yahoo Finance). 95 % unverändert. Stand Do 07:40: Nach der vertraulichen Befragung von Chefjurist Teter sehen die Abgeordneten Widersprüche zu Huangs Aussagen vom Vortag; Ausschusschef Moolenaar spricht von „alarmierender Ahnungslosigkeit“ gegenüber chinesischer Spionage (Reuters). Nvidia schloss am Mittwoch 3,2 % tiefer bei 151,72 $ und gab nachbörslich weiter nach (Reuters, Gotrade). Die Anhörung um 16:00 Uhr Berlin steht weiter auf der Senatsseite. 95 % unverändert. Stand Do 12:25: Laut seiner vorab veröffentlichten Erklärung will Huang sagen, Nvidia habe keine beschränkten Chips an Kunden abgegeben, von denen es eine Umleitung nach China annahm; er glaube nicht, dass Megaspeed Chips umgeleitet habe, Nvidia werde den neuen Hinweisen aber nachgehen und mit den Behörden zusammenarbeiten (Senat, CNBC). US-Futures lagen am Morgen leicht im Minus, der Nasdaq-100-Future rund 0,1 bis 0,6 % (Yahoo Finance, Markets Insider). 95 % unverändert. Stand Do 14:25: Nvidia lag vorbörslich rund 3,6 % tiefer, nachdem Abgeordnete Huangs Darstellung durch die Aussagen von Chefjurist Teter in Frage gestellt sahen (Reuters, WSJ via Quartz). 95 % unverändert. Stand Do 16:20: Die Anhörung hat pünktlich begonnen, Huang wurde unter Eid gestellt. Ausschusschef Tim Scott sagte, nichts sei wichtiger als die nationale Sicherheit, und: „Sie können Teil der Aufräumtruppe sein oder der Vertuschungstruppe.“ Senatorin Warren brachte ins Spiel, Nvidia zu zerschlagen, um mehr Wettbewerb zu schaffen (CNBC). Nvidia fiel nach Handelsbeginn um rund 3 % (CNBC). Wall Street eröffnete schwächer: Dow −0,8 %, S&P 500 −0,6 %, Nasdaq −0,5 % (Reuters). Ein Ergebnis gibt es noch nicht; 100 %, weil die Anhörung stattfindet.",
       "example": false,
       "sources": [
         {
@@ -1808,6 +1759,14 @@
         {
           "title": "Quartz: Futures fallen nach Nvidia-Minus und Verschlüsselungssorgen (03.12.)",
           "url": "https://qz.com/stock-futures-decline-nvidia-drop-ai-encryption-concerns-120326"
+        },
+        {
+          "title": "CNBC: Live-Ticker zur Senatsanhörung von Huang (03.12., 10:18 ET)",
+          "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+        },
+        {
+          "title": "Reuters via Investing.com: Wall Street eröffnet schwächer vor Huang-Anhörung (03.12., 15:35)",
+          "url": "https://www.investing.com/news/stock-market-news/wall-st-opens-lower-as-nvidia-ceo-huangs-senate-hearing-looms-5064813"
         }
       ]
     },
@@ -1844,7 +1803,7 @@
     },
     {
       "id": "evt-us-claims-ism-dienst-nov",
-      "title": "USA: Erstanträge auf Arbeitslosenhilfe (14:30) und ISM-Dienstleistungsindex November (16:00)",
+      "title": "USA: Erstanträge auf Arbeitslosenhilfe (14:30) und ISM-Dienstleistungsindex November (16:00) – veröffentlicht",
       "date": "2026-12-03",
       "time": "14:30",
       "end": "2026-12-03T16:00:00+01:00",
@@ -1857,9 +1816,9 @@
         "TSLA",
         "RKLB"
       ],
-      "probabilityPct": 97,
+      "probabilityPct": 100,
       "impact": "mittel",
-      "reasoning": "Um 14:30 Uhr Berlin kommen die wöchentlichen Erstanträge auf Arbeitslosenhilfe (Woche bis 28.11.), erwartet werden rund 195.000 nach 189.000. Um 16:00 Uhr folgt der ISM-Index für Dienstleister im November, erwartet 54,5 wie im Vormonat (The Company Chronicle, Investing.com). Gleichzeitig beginnt die Senatsanhörung von Nvidia-Chef Huang. Starke Zahlen würden die erwartete Zinserhöhung der Fed am 9.12. weiter festigen; der Markt preist schon 91 % für 0,25 Punkte (Reuters). 97 %, weil beide Termine feststehen; nur die Werte sind offen.",
+      "reasoning": "Um 14:30 Uhr Berlin kommen die wöchentlichen Erstanträge auf Arbeitslosenhilfe (Woche bis 28.11.), erwartet werden rund 195.000 nach 189.000. Um 16:00 Uhr folgt der ISM-Index für Dienstleister im November, erwartet 54,5 wie im Vormonat (The Company Chronicle, Investing.com). Gleichzeitig beginnt die Senatsanhörung von Nvidia-Chef Huang. Starke Zahlen würden die erwartete Zinserhöhung der Fed am 9.12. weiter festigen; der Markt preist schon 91 % für 0,25 Punkte (Reuters). 97 %, weil beide Termine feststehen; nur die Werte sind offen. Stand Do 16:20: Beide Zahlen sind da und fielen stärker aus als erwartet. Die Erstanträge sanken um 10.000 auf 181.000, den tiefsten Stand seit Mai 1969; erwartet waren rund 195.000 (Arbeitsministerium, Reuters). Der ISM-Dienstleistungsindex stieg auf 55,8 nach 54,5, erwartet waren 54,5; der Preisindex fiel auf 68,5 nach 73,0, der Beschäftigungsindex rutschte auf 48,9 (ISM, Econoday). Das stützt die erwartete Zinserhöhung der Fed am 9.12. 100 %, weil beide Zahlen veröffentlicht sind.",
       "example": false,
       "sources": [
         {
@@ -1873,6 +1832,22 @@
         {
           "title": "ISM: Veröffentlichungskalender",
           "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"
+        },
+        {
+          "title": "US-Arbeitsministerium: Erstanträge Woche bis 28.11.: 181.000 (03.12.)",
+          "url": "https://www.dol.gov/newsroom/releases/ETA"
+        },
+        {
+          "title": "Reuters via US News: Erstanträge auf tiefstem Stand seit über 57 Jahren (03.12.)",
+          "url": "https://money.usnews.com/investing/news/articles/2026-12-03/us-weekly-jobless-claims-decline-further"
+        },
+        {
+          "title": "ISM via PR Newswire: Dienstleistungsindex November 55,8 % (03.12., 16:00)",
+          "url": "https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html"
+        },
+        {
+          "title": "Econoday: ISM Dienstleister – Konsens 54,5, Ist 55,8 (03.12.)",
+          "url": "https://us.econoday.com/byevent?fid=682820&year=2026"
         }
       ]
     },
@@ -1921,7 +1896,7 @@
       ],
       "probabilityPct": 100,
       "impact": "hoch",
-      "reasoning": "Die NSA hat Betreiber nationaler Sicherheitssysteme aufgefordert, sofort auf Post-Quanten-Kryptografie umzusteigen, weil KI-Firmen ihr Schwachstellen in heute genutzter Verschlüsselung gemeldet haben; eine gemeinsame Erklärung von NSA, CISA und dem Cyberbüro des Weißen Hauses sagt zugleich, es gebe keine unmittelbare, breite Bedrohung (CoinDesk). Anthropic, OpenAI, Amazon, Apple und andere unterstützen den Umstieg in einem gemeinsamen Brief (Dow Jones via Morningstar). Folge am Donnerstag: Bitcoin fiel um über 10 % auf ein Zweijahrestief, Strategy und Coinbase rund 13 bis 18 % vorbörslich, Cybersecurity- und Quantenwerte wie Cloudflare, Palo Alto und D-Wave stiegen um 8 bis 11 %, die Nasdaq-100-Futures lagen rund 1,3 % im Minus (Reuters, CNBC, Yahoo Finance). 100 %, weil der Aufruf veröffentlicht ist; offen ist, wie lange die Sorge die Märkte bewegt.",
+      "reasoning": "Die NSA hat Betreiber nationaler Sicherheitssysteme aufgefordert, sofort auf Post-Quanten-Kryptografie umzusteigen, weil KI-Firmen ihr Schwachstellen in heute genutzter Verschlüsselung gemeldet haben; eine gemeinsame Erklärung von NSA, CISA und dem Cyberbüro des Weißen Hauses sagt zugleich, es gebe keine unmittelbare, breite Bedrohung (CoinDesk). Anthropic, OpenAI, Amazon, Apple und andere unterstützen den Umstieg in einem gemeinsamen Brief (Dow Jones via Morningstar). Folge am Donnerstag: Bitcoin fiel um über 10 % auf ein Zweijahrestief, Strategy und Coinbase rund 13 bis 18 % vorbörslich, Cybersecurity- und Quantenwerte wie Cloudflare, Palo Alto und D-Wave stiegen um 8 bis 11 %, die Nasdaq-100-Futures lagen rund 1,3 % im Minus (Reuters, CNBC, Yahoo Finance). 100 %, weil der Aufruf veröffentlicht ist; offen ist, wie lange die Sorge die Märkte bewegt. Stand Do 16:20: Zur US-Eröffnung lag Bitcoin rund 12 % tiefer bei etwa 52.000 $, Strategy brach ein, Palo Alto und Cloudflare stiegen deutlich (Yahoo Finance). Die Nasdaq eröffnete 0,5 % tiefer, der S&P 500 0,6 % (Reuters). Das Minus fiel damit kleiner aus, als die Futures am Mittag mit rund 1,3 % angezeigt hatten.",
       "example": false,
       "sources": [
         {
@@ -1943,6 +1918,10 @@
         {
           "title": "Dow Jones via Morningstar: Morning Briefing (03.12.)",
           "url": "https://www.morningstar.com/news/dow-jones/202612032665/morning-briefing-bitcoin-sinks-investors-await-huang-testimony"
+        },
+        {
+          "title": "Yahoo Finance: Futures und Krypto fallen wegen Verschlüsselungssorgen (03.12., 14:53)",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
         }
       ]
     }
