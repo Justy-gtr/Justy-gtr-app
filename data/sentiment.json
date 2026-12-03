@@ -1,70 +1,70 @@
 {
   "example": false,
   "schema": 1,
-  "updatedAt": "2026-12-03T20:08:38Z",
+  "updatedAt": "2026-12-03T20:38:27Z",
   "symbols": {
     "SPCX": {
       "mood": "gut",
-      "score": 45,
+      "score": 50,
       "postsCount": 20,
-      "reason": "Große Accounts wie gurgavin verbreiten die CNBC-Meldung zur Fusion bis Weihnachten. Viele finden SpaceX trotzdem noch günstig bewertet.",
+      "reason": "Investing.com und andere melden die Fusion bis Weihnachten. Dazu große Wetten auf langfristig steigende Kurse und Mizuho setzt auf Starlink fürs Handy.",
       "sources": [
         {
-          "title": "@gurgavin auf X (03.12., 20:45)",
-          "url": "https://x.com/gurgavin/status/2128576311224648128"
+          "title": "@Investingcom auf X (03.12., 21:21)",
+          "url": "https://x.com/Investingcom/status/2128585367389700344"
         },
         {
-          "title": "@RealNickMugalli auf X (03.12., 20:42)",
-          "url": "https://x.com/RealNickMugalli/status/2128575553687187835"
+          "title": "@MentoviaX auf X (03.12., 21:33)",
+          "url": "https://x.com/MentoviaX/status/2128588460365611119"
         },
         {
-          "title": "@armanalif5800 auf X (03.12., 21:04)",
-          "url": "https://x.com/armanalif5800/status/2128581074381087041"
+          "title": "@MDCTrades305 auf X (03.12., 21:26)",
+          "url": "https://x.com/MDCTrades305/status/2128586612078764184"
         }
       ],
-      "updatedAt": "2026-12-03T20:08:38Z"
+      "updatedAt": "2026-12-03T20:38:27Z"
     },
     "TSLA": {
-      "mood": "gut",
-      "score": 25,
+      "mood": "gemischt",
+      "score": 10,
       "postsCount": 19,
-      "reason": "Tesla stieg seit den Fusionsgesprächen um fast 14 %. Gerber meint, der Kurs liege schon über Musks Wunschpreis. Robotaxi soll am 10.12. nach Miami.",
+      "reason": "Die Stimmung kippt etwas: Gerber kritisiert die Fusion, andere warnen vor einem Absturz, falls sie platzt. Der Kurs bewegt sich kaum.",
       "sources": [
         {
-          "title": "@WorldInMotionHQ auf X (03.12., 20:42)",
-          "url": "https://x.com/WorldInMotionHQ/status/2128575603343552752"
+          "title": "@GerberKawasaki auf X (03.12., 21:10)",
+          "url": "https://x.com/GerberKawasaki/status/2128582635379368320"
         },
         {
-          "title": "@GerberKawasaki auf X (03.12., 21:03)",
-          "url": "https://x.com/GerberKawasaki/status/2128581016717865114"
+          "title": "@roydendsouza auf X (03.12., 21:28)",
+          "url": "https://x.com/roydendsouza/status/2128587222417080478"
         },
         {
-          "title": "@jakecazz auf X (03.12., 20:18)",
-          "url": "https://x.com/jakecazz/status/2128569473234030646"
+          "title": "@TMA_MarketIntel auf X (03.12., 21:28)",
+          "url": "https://x.com/TMA_MarketIntel/status/2128587317652914437"
         }
       ],
-      "updatedAt": "2026-12-03T20:08:38Z"
+      "updatedAt": "2026-12-03T20:38:27Z"
     },
     "RKLB": {
       "mood": "gut",
       "score": 40,
       "postsCount": 20,
-      "reason": "Fans loben in Analysen die Sensoren und Solarzellen von Rocket Lab und vergleichen die Startbilanz mit SpaceX und Blue Origin.",
+      "reason": "Rocket Lab hält sich laut Fans gut über 60 $. Dazu Lob für die Sensoren und Vergleiche der Startbilanz mit SpaceX und Blue Origin.",
       "sources": [
+        {
+          "title": "@johhnyWalkerAZ auf X (03.12., 21:33)",
+          "url": "https://x.com/johhnyWalkerAZ/status/2128588503739158565"
+        },
         {
           "title": "@Gykiwi03 auf X (03.12., 20:42)",
           "url": "https://x.com/Gykiwi03/status/2128575685136695646"
-        },
-        {
-          "title": "@TorreGiorgio94 auf X (03.12., 20:27)",
-          "url": "https://x.com/TorreGiorgio94/status/2128571925903340027"
         },
         {
           "title": "@ICannot_Enough auf X (03.12., 20:54)",
           "url": "https://x.com/ICannot_Enough/status/2128578717504917531"
         }
       ],
-      "updatedAt": "2026-12-03T20:08:38Z"
+      "updatedAt": "2026-12-03T20:38:27Z"
     }
   }
 }
