@@ -1,101 +1,89 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-02T14:30:00+01:00",
-  "nextRun": "2026-12-03T07:00:00+01:00",
+  "updatedAt": "2026-12-03T07:15:00+01:00",
+  "nextRun": "2026-12-03T07:55:00+01:00",
   "long": [
     {
-      "name": "GitLab",
-      "ticker": "GTLB",
+      "name": "Netskope",
+      "ticker": "NTSK",
       "country": "US",
       "exchange": "Nasdaq",
-      "priceEur": 55.23,
-      "hint": "Vorbörslich rund +26 % nach Zahlen über den Erwartungen und erhöhter Jahresprognose",
+      "priceEur": 29.28,
+      "hint": "Nachbörslich rund +12 % nach Zahlen über den Erwartungen und starkem Ausblick",
       "bullets": [
-        "Vorbörslich lag die Aktie um 14:25 bei rund 59,99 $ nach 47,57 $ Schluss, umgerechnet etwa 55,23 €.",
-        "Der Umsatz im dritten Quartal stieg um 20,2 % auf 293,6 Mio. $, der Gewinn je Aktie lag mit 0,24 $ über den erwarteten 0,20 $.",
-        "GitLab hat die Jahresprognose erneut angehoben und im Quartal rund 3,1 Mio. eigene Aktien zurückgekauft."
+        "Nachbörslich lag die Aktie bei rund 31,68 $ nach 28,32 $ Schluss, umgerechnet etwa 29,28 €.",
+        "Der Verlust je Aktie lag mit 0,01 $ unter den erwarteten 0,03 $, der Umsatz bei 233,3 Mio. $.",
+        "Für das vierte Quartal nennt Netskope 244 bis 246 Mio. $ Umsatz, erwartet waren rund 240,3 Mio. $."
       ],
       "sources": [
         {
-          "title": "Benzinga: GitLab vorbörslich über 30 % höher (02.12.)",
-          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63780271/why-gitlab-shares-are-trading-higher-by-over-30-here-are-20-stocks-moving-premarket"
+          "title": "Investing.com: After-Hours Movers SNOW, NTSK, CRM, AI, FIVE, AEO (02.12.)",
+          "url": "https://www.investing.com/news/stock-market-news/afterhours-movers-snow-ntsk-crm-ai-five-aeo-wmb-blbd-432SI-5062659"
         },
         {
-          "title": "StockTitan: Stock Market Today, 1.12.2026",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"
+          "title": "ChartMill: After-Hours Market Movers 2.12.2026",
+          "url": "https://www.chartmill.com/news/TLYS/Chartmill-59420-After-Hours-Market-Movers-Dec-2-2026-Session"
         },
         {
-          "title": "Investing.com: After-Hours Movers GTLB, MDB, OKTA, NTAP, MRVL, CRDO",
-          "url": "https://www.investing.com/news/stock-market-news/afterhours-movers-gtlb-mdb-okta-ntap-mrvl-crdo-432SI-5059685"
-        },
-        {
-          "title": "Yahoo Finance: GTLB vorbörslich (02.12., 14:25)",
-          "url": "https://finance.yahoo.com/quote/GTLB/"
-        },
-        {
-          "title": "Yahoo Finance: EUR/USD 1,0862 (02.12., 14:25)",
+          "title": "Yahoo Finance: EUR/USD 1,0821 (03.12., früher Morgen)",
           "url": "https://finance.yahoo.com/quote/EURUSD%3DX/"
         }
       ]
     },
     {
-      "name": "Ooma",
-      "ticker": "OOMA",
+      "name": "American Outdoor Brands",
+      "ticker": "AOUT",
+      "country": "US",
+      "exchange": "Nasdaq",
+      "priceEur": 19.2,
+      "hint": "Nachts rund +14 % nach Zahlen über den Erwartungen und angehobener Prognose",
+      "bullets": [
+        "Im Nachthandel lag die Aktie bei rund 20,78 $ nach 18,14 $ Schluss, umgerechnet etwa 19,20 € und über dem 52-Wochen-Hoch.",
+        "Der bereinigte Gewinn je Aktie lag mit 0,51 $ klar über den erwarteten 0,37 $, der Umsatz mit 61,9 Mio. $ über 59 Mio. $.",
+        "Die Bruttomarge stieg um 6,6 Punkte auf 52,2 %, die Mitte der Jahresprognose wurde angehoben."
+      ],
+      "sources": [
+        {
+          "title": "Investing.com: Earnings Call American Outdoor Brands (02.12.)",
+          "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-american-outdoor-brands-tops-q2-2026-estimates-93CH-5062843"
+        },
+        {
+          "title": "SEC: American Outdoor Brands Ergebnisse Q2 GJ 2027",
+          "url": "https://www.sec.gov/Archives/edgar/data/1808997/000180899726000060/aout-20261202xexx991.htm"
+        },
+        {
+          "title": "Yahoo Finance: AOUT Nachthandel",
+          "url": "https://finance.yahoo.com/quote/AOUT/"
+        },
+        {
+          "title": "Yahoo Finance: EUR/USD 1,0821 (03.12., früher Morgen)",
+          "url": "https://finance.yahoo.com/quote/EURUSD%3DX/"
+        }
+      ]
+    },
+    {
+      "name": "Snowflake",
+      "ticker": "SNOW",
       "country": "US",
       "exchange": "NYSE",
-      "priceEur": 18.62,
-      "hint": "Vorbörslich rund +12 % nach Rekord-Ebitda und 27 % Umsatzplus",
+      "priceEur": 296.28,
+      "hint": "Nachbörslich rund +7 bis 9 % nach Umsatzplus und angehobener Jahresprognose",
       "bullets": [
-        "Vorbörslich lag die Aktie um 14:10 bei rund 20,22 $ nach 18,06 $ Schluss, umgerechnet etwa 18,62 €.",
-        "Der Quartalsumsatz stieg um 27 % auf 86,1 Mio. $, das bereinigte Ebitda erreichte mit 12,6 Mio. $ einen Rekord.",
-        "Der Dienst AirDial wuchs um 75 %, dazu kommen Telus als Kunde und StarDial für Starlink-Nutzer."
+        "Nachbörslich lag die Aktie bei rund 320,60 $ nach 298,75 $ Schluss, umgerechnet etwa 296,28 €.",
+        "Der Umsatz lag mit 1,74 Mrd. $ deutlich über den erwarteten 1,65 Mrd. $, der Gewinn je Aktie mit 0,57 $ knapp darunter.",
+        "Die Jahresprognose für den Produktumsatz steigt auf 6,232 Mrd. $, für das vierte Quartal sind 40 bis 41 % Wachstum geplant."
       ],
       "sources": [
         {
-          "title": "Ooma: Ergebnisse drittes Quartal Geschäftsjahr 2027 (SEC, 01.12.)",
-          "url": "https://www.sec.gov/Archives/edgar/data/1327688/000132768826000023/ooma-ex99_1.htm"
+          "title": "Investing.com: After-Hours Movers SNOW, NTSK, CRM, AI, FIVE, AEO (02.12.)",
+          "url": "https://www.investing.com/news/stock-market-news/afterhours-movers-snow-ntsk-crm-ai-five-aeo-wmb-blbd-432SI-5062659"
         },
         {
-          "title": "StockTitan: Stock Market Today, 1.12.2026",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"
+          "title": "MarketWatch: Snowflake nach Prognose höher",
+          "url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983"
         },
         {
-          "title": "Yahoo Finance: OOMA vorbörslich (02.12., 14:25)",
-          "url": "https://finance.yahoo.com/quote/OOMA/"
-        },
-        {
-          "title": "Yahoo Finance: EUR/USD 1,0862 (02.12., 14:25)",
-          "url": "https://finance.yahoo.com/quote/EURUSD%3DX/"
-        }
-      ]
-    },
-    {
-      "name": "Cerence AI",
-      "ticker": "CRNC",
-      "country": "US",
-      "exchange": "Nasdaq",
-      "priceEur": 7.41,
-      "hint": "Vorbörslich rund +12 % nach Jahreszahlen und Ausblick auf 2027",
-      "bullets": [
-        "Vorbörslich lag die Aktie gegen 14:00 bei rund 8,05 $ nach 7,16 $ Schluss, umgerechnet etwa 7,41 €.",
-        "Der Jahresumsatz stieg um 24 % auf 312 Mio. $, der freie Cashflow um 80 % auf 84,5 Mio. $.",
-        "Für 2027 nennt Cerence 310 bis 330 Mio. $ Umsatz und Gewinn, der Ausblick für das erste Quartal liegt aber unter den Schätzungen."
-      ],
-      "sources": [
-        {
-          "title": "Cerence AI: Ergebnisse Geschäftsjahr 2026 (01.12.)",
-          "url": "https://investors.cerence.com/news-events/press-releases/detail/388/cerence-ais-fy26-revenue-grows-24-and-operating-cash-flow-climbs-43-fy27-guides-continued-revenue-growth-gaap-profitability-and-net-cash"
-        },
-        {
-          "title": "StockTitan: Stock Market Today, 1.12.2026",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"
-        },
-        {
-          "title": "Yahoo Finance: CRNC vorbörslich (02.12., 14:25)",
-          "url": "https://finance.yahoo.com/quote/CRNC/"
-        },
-        {
-          "title": "Yahoo Finance: EUR/USD 1,0862 (02.12., 14:25)",
+          "title": "Yahoo Finance: EUR/USD 1,0821 (03.12., früher Morgen)",
           "url": "https://finance.yahoo.com/quote/EURUSD%3DX/"
         }
       ]
@@ -103,102 +91,78 @@
   ],
   "short": [
     {
-      "name": "MongoDB",
-      "ticker": "MDB",
+      "name": "C3.ai",
+      "ticker": "AI",
       "country": "US",
-      "exchange": "Nasdaq",
-      "priceEur": 273.43,
-      "hint": "Vorbörslich rund −12 % trotz Zahlen über den Erwartungen",
+      "exchange": "NYSE",
+      "priceEur": 8.28,
+      "hint": "Nachbörslich rund −18 % nach schwachem Ausblick und gestrichener Jahresprognose",
       "bullets": [
-        "Vorbörslich lag die Aktie um 14:25 bei rund 297,00 $ nach 336,00 $ Schluss, umgerechnet etwa 273,43 €.",
-        "Umsatz mit 781,7 Mio. $ und Gewinn je Aktie mit 1,68 $ lagen über den Erwartungen, die Jahresprognose wurde angehoben.",
-        "Nach dem starken Lauf vor den Zahlen reichte das dem Markt nicht; dazu kündigte MongoDB den Kauf von Firebolt an."
+        "Nachbörslich lag die Aktie bei rund 8,96 $ nach 10,97 $ Schluss, umgerechnet etwa 8,28 €.",
+        "Für das dritte Quartal nennt C3.ai 47 bis 57 Mio. $ Umsatz, erwartet waren rund 57,1 Mio. $.",
+        "Die Jahresprognose für den Umsatz wurde zurückgezogen, dazu läuft ein Umbau im Vertrieb."
       ],
       "sources": [
         {
-          "title": "Benzinga: MongoDB vorbörslich −11 %, Kauf von Firebolt (02.12.)",
-          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63780271/why-gitlab-shares-are-trading-higher-by-over-30-here-are-20-stocks-moving-premarket"
+          "title": "Investing.com: After-Hours Movers SNOW, NTSK, CRM, AI, FIVE, AEO (02.12.)",
+          "url": "https://www.investing.com/news/stock-market-news/afterhours-movers-snow-ntsk-crm-ai-five-aeo-wmb-blbd-432SI-5062659"
         },
         {
-          "title": "MarketWatch: Stocks to Watch – Okta, Marvell, MongoDB",
-          "url": "https://www.marketwatch.com/story/stocks-to-watch-okta-marvell-mongodb-0baf0848"
+          "title": "ChartMill: After-Hours Market Movers 2.12.2026",
+          "url": "https://www.chartmill.com/news/TLYS/Chartmill-59420-After-Hours-Market-Movers-Dec-2-2026-Session"
         },
         {
-          "title": "Investing.com: After-Hours Movers GTLB, MDB, OKTA, NTAP, MRVL, CRDO",
-          "url": "https://www.investing.com/news/stock-market-news/afterhours-movers-gtlb-mdb-okta-ntap-mrvl-crdo-432SI-5059685"
-        },
-        {
-          "title": "Yahoo Finance: MDB vorbörslich (02.12., 14:25)",
-          "url": "https://finance.yahoo.com/quote/MDB/"
-        },
-        {
-          "title": "Yahoo Finance: EUR/USD 1,0862 (02.12., 14:25)",
+          "title": "Yahoo Finance: EUR/USD 1,0821 (03.12., früher Morgen)",
           "url": "https://finance.yahoo.com/quote/EURUSD%3DX/"
         }
       ]
     },
     {
-      "name": "Credo Technology",
-      "ticker": "CRDO",
+      "name": "Salesforce",
+      "ticker": "CRM",
       "country": "US",
-      "exchange": "Nasdaq",
-      "priceEur": 99.2,
-      "hint": "Vorbörslich rund −8 % wegen schwächerer Margenprognose",
+      "exchange": "NYSE",
+      "priceEur": 158.76,
+      "hint": "Nachbörslich rund −10 % trotz Gewinn über den Erwartungen",
       "bullets": [
-        "Vorbörslich lag die Aktie um 14:25 bei rund 107,75 $ nach 117,02 $ Schluss, umgerechnet etwa 99,20 €.",
-        "Der Umsatz verdoppelte sich zwar auf 540,2 Mio. $, doch die Bruttomarge soll im nächsten Quartal auf 65 bis 67 % sinken.",
-        "Grund sind laut Management die anfangs niedrigeren Margen der neuen ZeroFlap-Optik."
+        "Nachbörslich lag die Aktie bei rund 171,79 $ nach 192,37 $ Schluss, umgerechnet etwa 158,76 €.",
+        "Der bereinigte Gewinn je Aktie lag mit 4,14 $ klar über den erwarteten 3,45 $, der Umsatz bei 11,6 Mrd. $.",
+        "Die Umsatzprognose für das Jahr liegt nur im Rahmen der Schätzungen, der Markt vermisst mehr Wachstum."
       ],
       "sources": [
         {
-          "title": "Investing.com: Why is Credo Technology stock sliding today?",
-          "url": "https://www.investing.com/news/stock-market-news/why-is-credo-technology-stock-sliding-today-93CH-5059719"
+          "title": "Investing.com: After-Hours Movers SNOW, NTSK, CRM, AI, FIVE, AEO (02.12.)",
+          "url": "https://www.investing.com/news/stock-market-news/afterhours-movers-snow-ntsk-crm-ai-five-aeo-wmb-blbd-432SI-5062659"
         },
         {
-          "title": "StockTitan: Stock Market Today, 1.12.2026",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"
-        },
-        {
-          "title": "Yahoo Finance: CRDO vorbörslich (02.12., 14:25)",
-          "url": "https://finance.yahoo.com/quote/CRDO/"
-        },
-        {
-          "title": "Yahoo Finance: EUR/USD 1,0862 (02.12., 14:25)",
+          "title": "Yahoo Finance: EUR/USD 1,0821 (03.12., früher Morgen)",
           "url": "https://finance.yahoo.com/quote/EURUSD%3DX/"
         }
       ]
     },
     {
-      "name": "Astera Labs",
-      "ticker": "ALAB",
+      "name": "American Eagle Outfitters",
+      "ticker": "AEO",
       "country": "US",
-      "exchange": "Nasdaq",
-      "priceEur": 193.59,
-      "hint": "Vorbörslich rund −7 % nach Marvell-Aussage zu UALink und Verkäufen von Aufsichtsräten",
+      "exchange": "NYSE",
+      "priceEur": 17.38,
+      "hint": "Nachbörslich rund −10 bis −14 % nach schwächerer Flächenumsatz- und Margenaussicht",
       "bullets": [
-        "Vorbörslich lag die Aktie um 14:25 bei rund 210,28 $ nach 226,33 $ Schluss, umgerechnet etwa 193,59 €.",
-        "Marvell-Chef Murphy sagte, große Kunden setzten bei Scale-up-Netzwerken auf Ethernet und für eigene UALink-Switches gebe es keinen Markt mehr, ein Zukunftsfeld von Astera.",
-        "Dazu haben drei Aufsichtsräte am selben Tag Aktienverkäufe über zusammen rund 80 Mio. $ angemeldet."
+        "Nachbörslich lag die Aktie bei rund 18,81 $ nach 21,01 $ Schluss, umgerechnet etwa 17,38 €.",
+        "Die Umsätze auf vergleichbarer Fläche wuchsen um 5 %, erwartet waren laut StreetAccount 6,5 %.",
+        "Für das vierte Quartal plant das Unternehmen eine gleichbleibende Bruttomarge, also mehr Rabattdruck im Weihnachtsgeschäft."
       ],
       "sources": [
         {
-          "title": "CNBC: Größte Kursbewegungen vorbörslich (02.12., 07:50 ET)",
+          "title": "CNBC: Stocks moving the most (02.12.)",
           "url": "https://www.cnbc.com/2026/12/02/stocks-moving-the-most-today-live-updates.html"
         },
         {
-          "title": "Tiger Brokers: Astera Labs vorbörslich −11,6 %, geplante Verkäufe von Aufsichtsräten (02.12.)",
-          "url": "https://www.itiger.com/news/1109024190"
+          "title": "Investing.com: After-Hours Movers SNOW, NTSK, CRM, AI, FIVE, AEO (02.12.)",
+          "url": "https://www.investing.com/news/stock-market-news/afterhours-movers-snow-ntsk-crm-ai-five-aeo-wmb-blbd-432SI-5062659"
         },
         {
-          "title": "AktienCheck: Astera Labs vorbörslicher Nasdaq-100-Verlierer (02.12.)",
-          "url": "https://aktiencheck.de/artikel/astera-labs-aktie-nasdaq100-verlierer-vorboerse-2026-12-02"
-        },
-        {
-          "title": "Yahoo Finance: ALAB vorbörslich (02.12., 14:25)",
-          "url": "https://finance.yahoo.com/quote/ALAB/"
-        },
-        {
-          "title": "Yahoo Finance: EUR/USD 1,0862 (02.12., 14:25)",
+          "title": "Yahoo Finance: EUR/USD 1,0821 (03.12., früher Morgen)",
           "url": "https://finance.yahoo.com/quote/EURUSD%3DX/"
         }
       ]
