@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-03T07:15:00+01:00",
-  "nextRun": "2026-12-03T07:55:00+01:00",
+  "updatedAt": "2026-12-03T07:45:00+01:00",
+  "nextRun": "2026-12-03T14:00:00+01:00",
   "long": [
     {
       "name": "Netskope",
       "ticker": "NTSK",
       "country": "US",
       "exchange": "Nasdaq",
-      "priceEur": 29.28,
+      "priceEur": 29.27,
       "hint": "Nachbörslich rund +12 % nach Zahlen über den Erwartungen und starkem Ausblick",
       "bullets": [
         "Nachbörslich lag die Aktie bei rund 31,68 $ nach 28,32 $ Schluss, umgerechnet etwa 29,28 €.",
@@ -35,10 +35,10 @@
       "ticker": "AOUT",
       "country": "US",
       "exchange": "Nasdaq",
-      "priceEur": 19.2,
-      "hint": "Nachts rund +14 % nach Zahlen über den Erwartungen und angehobener Prognose",
+      "priceEur": 18.13,
+      "hint": "Im Nachthandel rund +8 % nach Zahlen über den Erwartungen und angehobener Prognose, Gewinn von 07:15 teils abgegeben",
       "bullets": [
-        "Im Nachthandel lag die Aktie bei rund 20,78 $ nach 18,14 $ Schluss, umgerechnet etwa 19,20 € und über dem 52-Wochen-Hoch.",
+        "Im Nachthandel lag die Aktie um 07:36 bei rund 19,63 $ nach 18,14 $ Schluss (+8,2 %), umgerechnet etwa 18,13 €.",
         "Der bereinigte Gewinn je Aktie lag mit 0,51 $ klar über den erwarteten 0,37 $, der Umsatz mit 61,9 Mio. $ über 59 Mio. $.",
         "Die Bruttomarge stieg um 6,6 Punkte auf 52,2 %, die Mitte der Jahresprognose wurde angehoben."
       ],
@@ -66,7 +66,7 @@
       "ticker": "SNOW",
       "country": "US",
       "exchange": "NYSE",
-      "priceEur": 296.28,
+      "priceEur": 296.17,
       "hint": "Nachbörslich rund +7 bis 9 % nach Umsatzplus und angehobener Jahresprognose",
       "bullets": [
         "Nachbörslich lag die Aktie bei rund 320,60 $ nach 298,75 $ Schluss, umgerechnet etwa 296,28 €.",
@@ -122,7 +122,7 @@
       "ticker": "CRM",
       "country": "US",
       "exchange": "NYSE",
-      "priceEur": 158.76,
+      "priceEur": 158.7,
       "hint": "Nachbörslich rund −10 % trotz Gewinn über den Erwartungen",
       "bullets": [
         "Nachbörslich lag die Aktie bei rund 171,79 $ nach 192,37 $ Schluss, umgerechnet etwa 158,76 €.",
@@ -170,12 +170,12 @@
   ],
   "example": false,
   "disclaimer": "Keine Anlageberatung. Hebel kann Totalverlust bedeuten. Vergangenheit, keine Vorhersage.",
-  "asOf": "2026-12-02T06:00:00+01:00",
+  "asOf": "2026-12-03T07:36:00+01:00",
   "fx": {
     "pair": "EURUSD",
-    "rate": 1.0839,
+    "rate": 1.0825,
     "meaning": "USD je 1 EUR. Umrechnung: Preis_EUR = Preis_USD / rate.",
-    "asOf": "2026-12-02T22:12:33+01:00",
+    "asOf": "2026-12-03T07:36:00+01:00",
     "source": {
       "title": "Yahoo Finance EURUSD=X",
       "url": "https://finance.yahoo.com/quote/EURUSD=X"
