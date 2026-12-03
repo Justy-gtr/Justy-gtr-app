@@ -1,70 +1,70 @@
 {
   "example": false,
   "schema": 1,
-  "updatedAt": "2026-12-03T13:38:34Z",
+  "updatedAt": "2026-12-03T14:04:57Z",
   "symbols": {
     "SPCX": {
       "mood": "gemischt",
-      "score": 15,
+      "score": 10,
       "postsCount": 20,
-      "reason": "Der OpenAI-Deal kommt gut an. Neu sind Sorgen, dass SpaceX-Aktionäre bei der Tesla-Fusion zu viel zahlen. Vorbörslich gut 1 % im Minus.",
+      "reason": "Viele fragen, ob die Fusion eine versteckte Rettung für Tesla ist. Fans setzen weiter auf Starship, Starlink und KI im All.",
       "sources": [
+        {
+          "title": "@alanrosca auf X (03.12., 14:49)",
+          "url": "https://x.com/alanrosca/status/2128486727354610064"
+        },
+        {
+          "title": "@mikethepenman auf X (03.12., 15:01)",
+          "url": "https://x.com/mikethepenman/status/2128489690147983526"
+        },
         {
           "title": "@PennyboisTrades auf X (03.12., 14:00)",
           "url": "https://x.com/PennyboisTrades/status/2128474333236625463"
-        },
-        {
-          "title": "@MarkhamGary auf X (03.12., 14:25)",
-          "url": "https://x.com/MarkhamGary/status/2128480761305313339"
-        },
-        {
-          "title": "@veeru790 auf X (03.12., 14:20)",
-          "url": "https://x.com/veeru790/status/2128479569808159221"
         }
       ],
-      "updatedAt": "2026-12-03T13:38:34Z"
+      "updatedAt": "2026-12-03T14:04:57Z"
     },
     "TSLA": {
       "mood": "gemischt",
-      "score": 5,
+      "score": 15,
       "postsCount": 20,
-      "reason": "Alle warten auf die Hauptversammlung um 22 Uhr. Vorbörslich rund 2 % im Minus, Ross Gerber warnt, der hohe Kurs erschwere die Fusion.",
+      "reason": "Vor der Hauptversammlung um 22 Uhr hoffen viele auf Fusions-Schwung. StoneX nennt 475 $ als Kursziel, sieht aber hohe Hürden für die Zustimmung.",
       "sources": [
         {
-          "title": "@alialagheband auf X (03.12., 14:34)",
-          "url": "https://x.com/alialagheband/status/2128483118466158785"
+          "title": "@Drewalphatrades auf X (03.12., 14:43)",
+          "url": "https://x.com/Drewalphatrades/status/2128485196609749347"
         },
         {
-          "title": "@weijgenberger auf X (03.12., 14:02)",
-          "url": "https://x.com/weijgenberger/status/2128474888058888700"
+          "title": "@HotcoinGlobal auf X (03.12., 15:00)",
+          "url": "https://x.com/HotcoinGlobal/status/2128489672552657345"
         },
         {
-          "title": "@mzlynnainit auf X (03.12., 14:08)",
-          "url": "https://x.com/mzlynnainit/status/2128476458637025694"
+          "title": "@S_NewsRoomCOM auf X (03.12., 14:44)",
+          "url": "https://x.com/S_NewsRoomCOM/status/2128485408824525277"
         }
       ],
-      "updatedAt": "2026-12-03T13:38:34Z"
+      "updatedAt": "2026-12-03T14:04:57Z"
     },
     "RKLB": {
       "mood": "gut",
-      "score": 20,
-      "postsCount": 25,
-      "reason": "Ruhiger Tag ohne große News. Fans feiern Solartechnik von Rocket Lab an der ISS und den Auftragsbestand, Chartfans warten auf einen Ausbruch.",
+      "score": 15,
+      "postsCount": 20,
+      "reason": "Lange Startverträge wie der Synspective-Deal bis 2031 werden gelobt. Charttrader sehen den Kurs aber noch unter einem wichtigen Widerstand.",
       "sources": [
+        {
+          "title": "@nikogeorge auf X (03.12., 14:54)",
+          "url": "https://x.com/nikogeorge/status/2128487976040903111"
+        },
+        {
+          "title": "@HKIStrategies auf X (03.12., 14:45)",
+          "url": "https://x.com/HKIStrategies/status/2128485655336329624"
+        },
         {
           "title": "@LuxPuruss auf X (03.12., 12:08)",
           "url": "https://x.com/LuxPuruss/status/2128446212781342779"
-        },
-        {
-          "title": "@yourherofraser auf X (03.12., 12:32)",
-          "url": "https://x.com/yourherofraser/status/2128452402210545686"
-        },
-        {
-          "title": "@setups_stream auf X (03.12., 12:26)",
-          "url": "https://x.com/setups_stream/status/2128450813643354116"
         }
       ],
-      "updatedAt": "2026-12-03T13:38:34Z"
+      "updatedAt": "2026-12-03T14:04:57Z"
     }
   }
 }
