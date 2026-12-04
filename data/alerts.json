@@ -692,6 +692,36 @@
           "url": "https://finance.yahoo.com/quote/MRVL"
         }
       ]
+    },
+    {
+      "id": "MRVL-2026-12-04",
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "changePct": 7.44,
+      "priceEur": 150.52,
+      "thresholdPct": 2,
+      "direction": "up",
+      "timestamp": "2026-12-04T00:48:05.283Z",
+      "notified": false,
+      "example": false,
+      "sources": [
+        {
+          "title": "Alpaca Markets IEX MRVL",
+          "url": "https://data.alpaca.markets/v2/stocks/MRVL/snapshot?feed=iex"
+        },
+        {
+          "title": "Yahoo Finance 9MW.DE",
+          "url": "https://finance.yahoo.com/quote/9MW.DE"
+        },
+        {
+          "title": "Yahoo Finance EURUSD=X",
+          "url": "https://finance.yahoo.com/quote/EURUSD=X"
+        },
+        {
+          "title": "Yahoo Finance MRVL",
+          "url": "https://finance.yahoo.com/quote/MRVL"
+        }
+      ]
     }
   ]
 }
