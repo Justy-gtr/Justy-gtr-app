@@ -4,96 +4,6 @@
   "notes": "Bewegung von mindestens 2 Prozent am Tag in Euro. notified setzt der Assistent auf true, wenn er Bescheid gegeben hat.",
   "alerts": [
     {
-      "id": "SPCX-2026-11-20",
-      "symbol": "SPCX",
-      "name": "SpaceX",
-      "changePct": -6.27,
-      "priceEur": 117.78,
-      "thresholdPct": 2,
-      "direction": "down",
-      "timestamp": "2026-11-20T06:52:28.185Z",
-      "notified": false,
-      "example": false,
-      "sources": [
-        {
-          "title": "Alpaca Markets IEX SPCX",
-          "url": "https://data.alpaca.markets/v2/stocks/SPCX/snapshot?feed=iex"
-        },
-        {
-          "title": "Yahoo Finance SPX.SG",
-          "url": "https://finance.yahoo.com/quote/SPX.SG"
-        },
-        {
-          "title": "Yahoo Finance EURUSD=X",
-          "url": "https://finance.yahoo.com/quote/EURUSD=X"
-        },
-        {
-          "title": "Yahoo Finance SPCX",
-          "url": "https://finance.yahoo.com/quote/SPCX"
-        }
-      ]
-    },
-    {
-      "id": "TSLA-2026-11-20",
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "changePct": -6.06,
-      "priceEur": 321.15,
-      "thresholdPct": 2,
-      "direction": "down",
-      "timestamp": "2026-11-20T06:52:28.185Z",
-      "notified": false,
-      "example": false,
-      "sources": [
-        {
-          "title": "Alpaca Markets IEX TSLA",
-          "url": "https://data.alpaca.markets/v2/stocks/TSLA/snapshot?feed=iex"
-        },
-        {
-          "title": "Yahoo Finance TL0.SG",
-          "url": "https://finance.yahoo.com/quote/TL0.SG"
-        },
-        {
-          "title": "Yahoo Finance EURUSD=X",
-          "url": "https://finance.yahoo.com/quote/EURUSD=X"
-        },
-        {
-          "title": "Yahoo Finance TSLA",
-          "url": "https://finance.yahoo.com/quote/TSLA"
-        }
-      ]
-    },
-    {
-      "id": "RKLB-2026-11-20",
-      "symbol": "RKLB",
-      "name": "Rocket Lab",
-      "changePct": -11.44,
-      "priceEur": 41.8,
-      "thresholdPct": 2,
-      "direction": "down",
-      "timestamp": "2026-11-20T06:52:28.185Z",
-      "notified": false,
-      "example": false,
-      "sources": [
-        {
-          "title": "Alpaca Markets IEX RKLB",
-          "url": "https://data.alpaca.markets/v2/stocks/RKLB/snapshot?feed=iex"
-        },
-        {
-          "title": "Yahoo Finance 6RJ0.F",
-          "url": "https://finance.yahoo.com/quote/6RJ0.F"
-        },
-        {
-          "title": "Yahoo Finance EURUSD=X",
-          "url": "https://finance.yahoo.com/quote/EURUSD=X"
-        },
-        {
-          "title": "Yahoo Finance RKLB",
-          "url": "https://finance.yahoo.com/quote/RKLB"
-        }
-      ]
-    },
-    {
       "id": "SPCX-2026-11-23",
       "symbol": "SPCX",
       "name": "SpaceX",
@@ -697,10 +607,10 @@
       "id": "MRVL-2026-12-04",
       "symbol": "MRVL",
       "name": "Marvell Technology",
-      "changePct": 7.44,
-      "priceEur": 150.52,
+      "changePct": -5.34,
+      "priceEur": 141.5,
       "thresholdPct": 2,
-      "direction": "up",
+      "direction": "down",
       "timestamp": "2026-12-04T00:48:05.283Z",
       "notified": false,
       "example": false,
@@ -710,8 +620,8 @@
           "url": "https://data.alpaca.markets/v2/stocks/MRVL/snapshot?feed=iex"
         },
         {
-          "title": "Yahoo Finance 9MW.DE",
-          "url": "https://finance.yahoo.com/quote/9MW.DE"
+          "title": "Yahoo Finance 9MW.F",
+          "url": "https://finance.yahoo.com/quote/9MW.F"
         },
         {
           "title": "Yahoo Finance EURUSD=X",
@@ -720,6 +630,66 @@
         {
           "title": "Yahoo Finance MRVL",
           "url": "https://finance.yahoo.com/quote/MRVL"
+        }
+      ]
+    },
+    {
+      "id": "SPCX-2026-12-04",
+      "symbol": "SPCX",
+      "name": "SpaceX",
+      "changePct": -2.44,
+      "priceEur": 125.76,
+      "thresholdPct": 2,
+      "direction": "down",
+      "timestamp": "2026-12-04T10:51:57.918Z",
+      "notified": false,
+      "example": false,
+      "sources": [
+        {
+          "title": "Alpaca Markets IEX SPCX",
+          "url": "https://data.alpaca.markets/v2/stocks/SPCX/snapshot?feed=iex"
+        },
+        {
+          "title": "Yahoo Finance SPX.DE",
+          "url": "https://finance.yahoo.com/quote/SPX.DE"
+        },
+        {
+          "title": "Yahoo Finance EURUSD=X",
+          "url": "https://finance.yahoo.com/quote/EURUSD=X"
+        },
+        {
+          "title": "Yahoo Finance SPCX",
+          "url": "https://finance.yahoo.com/quote/SPCX"
+        }
+      ]
+    },
+    {
+      "id": "RKLB-2026-12-04",
+      "symbol": "RKLB",
+      "name": "Rocket Lab",
+      "changePct": -5.41,
+      "priceEur": 54.2,
+      "thresholdPct": 2,
+      "direction": "down",
+      "timestamp": "2026-12-04T10:51:57.918Z",
+      "notified": false,
+      "example": false,
+      "sources": [
+        {
+          "title": "Alpaca Markets IEX RKLB",
+          "url": "https://data.alpaca.markets/v2/stocks/RKLB/snapshot?feed=iex"
+        },
+        {
+          "title": "Yahoo Finance 6RJ0.F",
+          "url": "https://finance.yahoo.com/quote/6RJ0.F"
+        },
+        {
+          "title": "Yahoo Finance EURUSD=X",
+          "url": "https://finance.yahoo.com/quote/EURUSD=X"
+        },
+        {
+          "title": "Yahoo Finance RKLB",
+          "url": "https://finance.yahoo.com/quote/RKLB"
         }
       ]
     }
