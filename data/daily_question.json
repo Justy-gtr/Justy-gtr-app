@@ -1,29 +1,56 @@
 {
   "example": false,
   "current": {
-    "id": "2026-12-03-rklb",
-    "date": "2026-12-03",
-    "question": "Schließt RKLB am Donnerstag, 3. Dezember, an der Nasdaq höher als am Mittwoch (58,56 $)?",
+    "id": "2026-12-04-rklb",
+    "date": "2026-12-04",
+    "question": "Schließt RKLB am Freitag, 4. Dezember, an der Nasdaq höher als am Donnerstag (60,13 $)?",
     "karlAnswer": "nein",
-    "karlReason": "Knapp „nein“, etwa 55 zu 45. RKLB schloss am Mittwoch 0,6 % höher bei 58,56 $, rutschte nachbörslich aber auf rund 57,61 $ ab, etwa 1,6 % unter dem Schluss (Yahoo). Nach rund 25 % Plus seit dem 25.11. und dem Aktienverkauf von Finanzchef Spice fehlt ein frischer Anlass (Investing.com). Dafür spricht: Asien legt kräftig zu, der Nasdaq-100-Future liegt rund 0,4 % im Plus (AP). Karl lag mit „nein“ dreimal in Folge daneben.",
+    "karlReason": "„Nein“, etwa 60 zu 40. RKLB ist fünf Tage in Folge gestiegen, zusammen rund 27 %, und schloss am Donnerstag bei 60,13 $ (Trefis). Über Nacht fiel der Nasdaq-100-Future rund 2,6 %, weil das WSJ berichtet, OpenAI liege fast 20 % unter seinem Umsatzziel fürs Quartal (Investing.com); um 14:30 Uhr kommen dazu die US-Arbeitsmarktdaten. Dafür spricht: Rocket Lab hängt kaum an OpenAI, nachbörslich lag die Aktie bis 02:00 Uhr mit 60,27 $ sogar leicht im Plus (Yahoo). Karl lag mit „nein“ viermal in Folge daneben.",
     "outcome": null,
-    "resolvesAt": "2026-12-03T22:15:00+01:00",
+    "resolvesAt": "2026-12-04T22:15:00+01:00",
     "sources": [
       {
-        "title": "Yahoo Finance: RKLB Kurs mit Vor- und Nachbörse (Schluss Mi 02.12. 58,56 $)",
+        "title": "Yahoo Finance: RKLB Kurs mit Vor- und Nachbörse (Schluss Do 03.12. 60,13 $)",
         "url": "https://finance.yahoo.com/quote/RKLB/"
       },
       {
-        "title": "Investing.com: Rocket-Lab-Finanzchef Spice verkauft Aktien für 8,09 Mio. $ (02.12.)",
-        "url": "https://www.investing.com/news/insider-trading-news/rocket-lab-cfo-adam-spice-sells-809m-in-company-stock-93CH-5062570"
+        "title": "Trefis: RKLB fünf Tage in Folge im Plus, +27 %",
+        "url": "https://www.trefis.com/stock/rklb/articles/630855/rocket-lab-stock-5-straight-green-days-up-27/2026-12-03"
       },
       {
-        "title": "AP: Asiatische Börsen uneinheitlich, Nvidia-Untersuchung weitet sich aus (03.12.)",
-        "url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-rates-17c2269d42045d58402e51f85057f3de"
+        "title": "Investing.com: Nasdaq-Futures −2,6 % nach OpenAI-Bericht (04.12.)",
+        "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-flat-amid-cybersecurity-rate-hike-risks-payrolls-awaited-5065957"
       }
     ]
   },
   "history": [
+    {
+      "id": "2026-12-03-rklb",
+      "date": "2026-12-03",
+      "question": "Schließt RKLB am Donnerstag, 3. Dezember, an der Nasdaq höher als am Mittwoch (58,56 $)?",
+      "karlAnswer": "nein",
+      "karlReason": "Knapp „nein“, etwa 55 zu 45. RKLB schloss am Mittwoch 0,6 % höher bei 58,56 $, rutschte nachbörslich aber auf rund 57,61 $ ab, etwa 1,6 % unter dem Schluss (Yahoo). Nach rund 25 % Plus seit dem 25.11. und dem Aktienverkauf von Finanzchef Spice fehlt ein frischer Anlass (Investing.com). Dafür spricht: Asien legt kräftig zu, der Nasdaq-100-Future liegt rund 0,4 % im Plus (AP). Karl lag mit „nein“ dreimal in Folge daneben.",
+      "outcome": "ja",
+      "resolvesAt": "2026-12-03T22:15:00+01:00",
+      "sources": [
+        {
+          "title": "Yahoo Finance: RKLB Kurs mit Vor- und Nachbörse (Schluss Mi 02.12. 58,56 $)",
+          "url": "https://finance.yahoo.com/quote/RKLB/"
+        },
+        {
+          "title": "Investing.com: Rocket-Lab-Finanzchef Spice verkauft Aktien für 8,09 Mio. $ (02.12.)",
+          "url": "https://www.investing.com/news/insider-trading-news/rocket-lab-cfo-adam-spice-sells-809m-in-company-stock-93CH-5062570"
+        },
+        {
+          "title": "AP: Asiatische Börsen uneinheitlich, Nvidia-Untersuchung weitet sich aus (03.12.)",
+          "url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-rates-17c2269d42045d58402e51f85057f3de"
+        },
+        {
+          "title": "Trefis: RKLB fünf Tage in Folge im Plus, Schluss Do 03.12. 60,13 $ (+2,68 %)",
+          "url": "https://www.trefis.com/stock/rklb/articles/630855/rocket-lab-stock-5-straight-green-days-up-27/2026-12-03"
+        }
+      ]
+    },
     {
       "id": "2026-12-02-rklb",
       "date": "2026-12-02",
