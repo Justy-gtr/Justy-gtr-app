@@ -1,50 +1,73 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-03T14:30:00+01:00",
-  "nextRun": "2026-12-04T07:00:00+01:00",
+  "updatedAt": "2026-12-04T07:20:00+01:00",
+  "nextRun": "2026-12-04T07:55:00+01:00",
   "long": [
     {
-      "name": "Netskope",
-      "ticker": "NTSK",
+      "name": "SentinelOne",
+      "ticker": "S",
       "country": "US",
-      "exchange": "Nasdaq",
-      "priceEur": 29.57,
-      "hint": "Vorbörslich rund +13 bis +18 % nach Zahlen über den Erwartungen und angehobenem Ausblick",
+      "exchange": "NYSE",
+      "priceEur": 27.97,
+      "hint": "Nachbörslich rund +14 % nach Zahlen über den Erwartungen und angehobenem Ausblick",
       "bullets": [
-        "Vorbörslich lag die Aktie um 14:24 bei rund 32,00 $ nach 28,32 $ Schluss, etwa 29,57 €.",
-        "Der Umsatz lag mit 233,35 Mio. $ über den erwarteten 228,28 Mio. $, der Ausblick fürs Geschäftsjahr wurde angehoben.",
-        "Dazu kommt Rückenwind für Cybersecurity-Werte nach der NSA-Warnung zur Verschlüsselung."
+        "Nachbörslich lag die Aktie zuletzt bei 30,25 $ nach 26,58 $ Schluss, etwa 27,97 €.",
+        "Q3-Gewinn je Aktie 0,11 $ statt erwarteter 0,09 $, Umsatz 315 Mio. $ (+22 %).",
+        "Der Jahresausblick wurde angehoben, dazu kommt ein Rückkaufprogramm über 300 Mio. $."
       ],
       "sources": [
         {
-          "title": "Benzinga: 20 Aktien vorbörslich in Bewegung (03.12.)",
-          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63820400/why-netskope-shares-are-trading-higher-by-over-18-here-are-20-stocks-moving-premarket"
+          "title": "Investing.com: Warum SentinelOne nachbörslich steigt (03.12.)",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-sentinelone-stock-surging-today-93CH-5065748"
         },
         {
-          "title": "GuruFocus: Warum Netskope vorbörslich steigt (03.12.)",
-          "url": "https://www.gurufocus.com/news/9237332/why-is-netskope-ntsk-stock-up-in-premarket-trading-today-q3-beat-and-raised-outlook"
+          "title": "Yahoo Finance: S nachbörslich (03.12., 19:59 ET)",
+          "url": "https://finance.yahoo.com/quote/S/"
         },
         {
-          "title": "Yahoo Finance: NTSK vorbörslich (03.12., 14:24)",
-          "url": "https://finance.yahoo.com/quote/NTSK/"
-        },
-        {
-          "title": "Yahoo Finance: EUR/USD 1,082 (03.12., 14:24)",
+          "title": "Yahoo Finance: EUR/USD 1,0815 (04.12., 07:13)",
           "url": "https://finance.yahoo.com/quote/EURUSD%3DX/"
         }
       ]
     },
     {
-      "name": "Cloudflare",
-      "ticker": "NET",
+      "name": "ChargePoint",
+      "ticker": "CHPT",
       "country": "US",
       "exchange": "NYSE",
-      "priceEur": 335.21,
-      "hint": "Vorbörslich rund +9 bis +11 % nach NSA-Warnung und Aussagen von Chef Prince",
+      "priceEur": 8.97,
+      "hint": "Nachbörslich rund +15 % nach erstem positivem bereinigtem EBITDA",
       "bullets": [
-        "Vorbörslich lag die Aktie um 14:24 bei rund 362,70 $, etwa 335,21 €.",
-        "Die NSA ruft zur sofortigen Umstellung auf Post-Quanten-Verschlüsselung auf, Cybersecurity-Werte ziehen breit an.",
-        "Chef Matthew Prince schrieb, Cloudflare sei über etwas „Großes“ informiert worden, das RSA und elliptische Kurven betreffe."
+        "Nachbörslich lag die Aktie zuletzt bei 9,70 $ nach 8,44 $ Schluss, etwa 8,97 €.",
+        "Umsatz 120,7 Mio. $ statt erwarteter 109,3 Mio. $, Verlust je Aktie kleiner als befürchtet.",
+        "Erstmals in der Firmengeschichte ein positives bereinigtes EBITDA (1,3 Mio. $)."
+      ],
+      "sources": [
+        {
+          "title": "Investing.com: ChargePoint übertrifft Q3-Schätzungen (03.12.)",
+          "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-chargepoint-tops-q3-2026-estimates-stock-jumps-after-hours-93CH-5065683"
+        },
+        {
+          "title": "Yahoo Finance: CHPT nachbörslich (03.12., 19:59 ET)",
+          "url": "https://finance.yahoo.com/quote/CHPT/"
+        },
+        {
+          "title": "Yahoo Finance: EUR/USD 1,0815 (04.12., 07:13)",
+          "url": "https://finance.yahoo.com/quote/EURUSD%3DX/"
+        }
+      ]
+    },
+    {
+      "name": "PagerDuty",
+      "ticker": "PD",
+      "country": "US",
+      "exchange": "NYSE",
+      "priceEur": 15.21,
+      "hint": "Nachbörslich rund +12 % nach angehobener Jahresprognose",
+      "bullets": [
+        "Nachbörslich lag die Aktie zuletzt bei 16,45 $ nach 14,69 $ Schluss, etwa 15,21 €.",
+        "Q3 lag bei Umsatz und Gewinn über den Erwartungen.",
+        "Neue Jahresprognose: 1,42–1,44 $ je Aktie statt erwarteter 1,36 $, Marge auf etwa 27 % angehoben."
       ],
       "sources": [
         {
@@ -52,50 +75,11 @@
           "url": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html"
         },
         {
-          "title": "CoinDesk: Bitcoin auf Zweijahrestief nach NSA- und Cloudflare-Warnungen (03.12.)",
-          "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears"
+          "title": "Yahoo Finance: PD nachbörslich (03.12., 19:59 ET)",
+          "url": "https://finance.yahoo.com/quote/PD/"
         },
         {
-          "title": "Yahoo Finance: NET vorbörslich (03.12., 14:24)",
-          "url": "https://finance.yahoo.com/quote/NET/"
-        },
-        {
-          "title": "Yahoo Finance: EUR/USD 1,082 (03.12., 14:24)",
-          "url": "https://finance.yahoo.com/quote/EURUSD%3DX/"
-        }
-      ]
-    },
-    {
-      "name": "D-Wave Quantum",
-      "ticker": "QBTS",
-      "country": "US",
-      "exchange": "NYSE",
-      "priceEur": 9.4,
-      "hint": "Vorbörslich rund +9 bis +10 % mit der Quanten-Rally nach der Verschlüsselungswarnung",
-      "bullets": [
-        "Vorbörslich lag die Aktie um 14:24 bei rund 10,17 $, etwa 9,40 €.",
-        "Quantenwerte wie Rigetti, IonQ und IBM steigen nach der gemeinsamen Warnung von NSA, CISA und Weißem Haus.",
-        "TipRanks führte D-Wave vorbörslich mit rund +10 % bei 21 Mio. gehandelten Aktien."
-      ],
-      "sources": [
-        {
-          "title": "CNBC: Größte Bewegungen am Donnerstag (03.12.)",
-          "url": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html"
-        },
-        {
-          "title": "Investing.com: Vorbörsliche Bewegungen – Snowflake, Five Below hoch; C3.ai, American Eagle tief (03.12.)",
-          "url": "https://www.investing.com/news/stock-market-news/premarket-movers-snowflake-five-below-jump-c3ai--american-eagle-fall-5064242"
-        },
-        {
-          "title": "TipRanks: Vorbörsliche Gewinner (03.12.)",
-          "url": "https://www.tipranks.com/markets/pre-market/gainers"
-        },
-        {
-          "title": "Yahoo Finance: QBTS vorbörslich (03.12., 14:24)",
-          "url": "https://finance.yahoo.com/quote/QBTS/"
-        },
-        {
-          "title": "Yahoo Finance: EUR/USD 1,082 (03.12., 14:24)",
+          "title": "Yahoo Finance: EUR/USD 1,0815 (04.12., 07:13)",
           "url": "https://finance.yahoo.com/quote/EURUSD%3DX/"
         }
       ]
@@ -103,98 +87,86 @@
   ],
   "short": [
     {
-      "name": "Strategy",
-      "ticker": "MSTR",
-      "country": "US",
-      "exchange": "Nasdaq",
-      "priceEur": 64.21,
-      "hint": "Vorbörslich rund −15 bis −19 %, Bitcoin auf Zweijahrestief",
-      "bullets": [
-        "Vorbörslich lag die Aktie um 14:24 bei rund 69,48 $, etwa 64,21 €.",
-        "Bitcoin fiel um über 10 % auf rund 53.000 $, den tiefsten Stand seit August 2024.",
-        "Auslöser ist die Sorge, KI könne die Kryptografie hinter Bitcoin angreifen; 1,8 Mrd. $ Hebelpositionen wurden aufgelöst."
-      ],
-      "sources": [
-        {
-          "title": "Investing.com: Vorbörsliche Bewegungen – Snowflake, Five Below hoch; C3.ai, American Eagle tief (03.12.)",
-          "url": "https://www.investing.com/news/stock-market-news/premarket-movers-snowflake-five-below-jump-c3ai--american-eagle-fall-5064242"
-        },
-        {
-          "title": "CoinDesk: Bitcoin auf Zweijahrestief nach NSA- und Cloudflare-Warnungen (03.12.)",
-          "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears"
-        },
-        {
-          "title": "Yahoo Finance: MSTR vorbörslich (03.12., 14:24)",
-          "url": "https://finance.yahoo.com/quote/MSTR/"
-        },
-        {
-          "title": "Yahoo Finance: EUR/USD 1,082 (03.12., 14:24)",
-          "url": "https://finance.yahoo.com/quote/EURUSD%3DX/"
-        }
-      ]
-    },
-    {
-      "name": "Coinbase",
-      "ticker": "COIN",
-      "country": "US",
-      "exchange": "Nasdaq",
-      "priceEur": 87.6,
-      "hint": "Vorbörslich rund −13 bis −15 % mit dem Kryptoeinbruch",
-      "bullets": [
-        "Vorbörslich lag die Aktie um 14:24 bei rund 94,78 $, etwa 87,60 €.",
-        "Krypto-Werte fallen breit, Circle verlor vorbörslich rund 11,5 %.",
-        "Coinbase sagt, die Gefahr sei nicht unmittelbar, der Zeitplan aber ungewiss."
-      ],
-      "sources": [
-        {
-          "title": "Investing.com: Vorbörsliche Bewegungen – Snowflake, Five Below hoch; C3.ai, American Eagle tief (03.12.)",
-          "url": "https://www.investing.com/news/stock-market-news/premarket-movers-snowflake-five-below-jump-c3ai--american-eagle-fall-5064242"
-        },
-        {
-          "title": "CNBC: Größte Bewegungen am Donnerstag (03.12.)",
-          "url": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html"
-        },
-        {
-          "title": "CoinDesk: Bitcoin auf Zweijahrestief nach NSA- und Cloudflare-Warnungen (03.12.)",
-          "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears"
-        },
-        {
-          "title": "Yahoo Finance: COIN vorbörslich (03.12., 14:24)",
-          "url": "https://finance.yahoo.com/quote/COIN/"
-        },
-        {
-          "title": "Yahoo Finance: EUR/USD 1,082 (03.12., 14:24)",
-          "url": "https://finance.yahoo.com/quote/EURUSD%3DX/"
-        }
-      ]
-    },
-    {
-      "name": "C3.ai",
-      "ticker": "AI",
+      "name": "Guidewire Software",
+      "ticker": "GWRE",
       "country": "US",
       "exchange": "NYSE",
-      "priceEur": 8.22,
-      "hint": "Vorbörslich rund −17 bis −19 % nach Rückzug der Jahresprognose",
+      "priceEur": 123.43,
+      "hint": "Nachbörslich rund −12 bis −15 % nach gesenktem Umsatzausblick",
       "bullets": [
-        "Vorbörslich lag die Aktie um 14:22 bei rund 8,89 $, etwa 8,22 €.",
-        "C3.ai hat die Prognose fürs Geschäftsjahr 2027 zurückgezogen und nennt den Umbau auf C3 Code.",
-        "Für das dritte Quartal nennt die Firma 47 bis 57 Mio. $ Umsatz, erwartet waren rund 57 Mio. $."
+        "Nachbörslich lag die Aktie zuletzt bei 133,49 $ nach 151,10 $ Schluss, etwa 123,43 €.",
+        "Der Umsatzausblick fürs Geschäftsjahr 2027 wurde auf 1,698–1,718 Mrd. $ gesenkt.",
+        "Auch die Q2-Prognose von 403–409 Mio. $ liegt unter den erwarteten 418,6 Mio. $."
       ],
       "sources": [
-        {
-          "title": "Investing.com: Vorbörsliche Bewegungen – Snowflake, Five Below hoch; C3.ai, American Eagle tief (03.12.)",
-          "url": "https://www.investing.com/news/stock-market-news/premarket-movers-snowflake-five-below-jump-c3ai--american-eagle-fall-5064242"
-        },
         {
           "title": "CNBC: Größte Bewegungen am Donnerstag (03.12.)",
           "url": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html"
         },
         {
-          "title": "Yahoo Finance: AI vorbörslich (03.12., 14:24)",
-          "url": "https://finance.yahoo.com/quote/AI/"
+          "title": "Yahoo Finance: GWRE nachbörslich (03.12., 19:59 ET)",
+          "url": "https://finance.yahoo.com/quote/GWRE/"
         },
         {
-          "title": "Yahoo Finance: EUR/USD 1,082 (03.12., 14:24)",
+          "title": "Yahoo Finance: EUR/USD 1,0815 (04.12., 07:13)",
+          "url": "https://finance.yahoo.com/quote/EURUSD%3DX/"
+        }
+      ]
+    },
+    {
+      "name": "UiPath",
+      "ticker": "PATH",
+      "country": "US",
+      "exchange": "NYSE",
+      "priceEur": 9.23,
+      "hint": "Nachbörslich rund −9 bis −13 % nach schwachem Q4-Ausblick",
+      "bullets": [
+        "Nachbörslich lag die Aktie zuletzt bei 9,98 $ nach 11,41 $ Schluss, etwa 9,23 €.",
+        "Q4-Umsatzprognose 502–507 Mio. $, erwartet waren 520,6 Mio. $.",
+        "Dazu drücken Nasdaq-Futures mit rund −1,8 % nach dem OpenAI-Umsatzbericht auf Software-Werte."
+      ],
+      "sources": [
+        {
+          "title": "Investing.com: Nachbörsliche Bewegungen S, DOCU, PATH, VEEV, GWRE (03.12.)",
+          "url": "https://www.investing.com/news/stock-market-news/afterhours-movers-s-docu-path-veev-gwre-iot-ulta-432SI-5065558"
+        },
+        {
+          "title": "Investing.com: Asien schwächer nach OpenAI-Umsatzlücke (04.12.)",
+          "url": "https://ph.investing.com/news/stock-market-news/asian-stocks-slide-as-openai-revenue-shortfall-rekindles-ai-spending-fears-2734936"
+        },
+        {
+          "title": "Yahoo Finance: PATH nachbörslich (03.12., 19:59 ET)",
+          "url": "https://finance.yahoo.com/quote/PATH/"
+        },
+        {
+          "title": "Yahoo Finance: EUR/USD 1,0815 (04.12., 07:13)",
+          "url": "https://finance.yahoo.com/quote/EURUSD%3DX/"
+        }
+      ]
+    },
+    {
+      "name": "Torrid",
+      "ticker": "CURV",
+      "country": "US",
+      "exchange": "NYSE",
+      "priceEur": 1.59,
+      "hint": "Nachbörslich rund −25 % nach Umsatzverfehlung und gesenkter Jahresprognose",
+      "bullets": [
+        "Nachbörslich lag die Aktie zuletzt bei 1,72 $ nach 2,30 $ Schluss, etwa 1,59 €.",
+        "Q3-Umsatz fiel um 6,6 % auf 219,7 Mio. $ und lag unter der eigenen Prognose.",
+        "Die Jahresprognose wurde auf 926–931 Mio. $ gesenkt, vorher 940–960 Mio. $."
+      ],
+      "sources": [
+        {
+          "title": "MarketWatch: Torrid fällt nach gesenktem Jahresausblick (03.12.)",
+          "url": "https://www.marketwatch.com/story/torrid-holdings-shares-fall-on-lower-full-year-outlook-3a95b552"
+        },
+        {
+          "title": "Yahoo Finance: CURV nachbörslich (03.12., 19:59 ET)",
+          "url": "https://finance.yahoo.com/quote/CURV/"
+        },
+        {
+          "title": "Yahoo Finance: EUR/USD 1,0815 (04.12., 07:13)",
           "url": "https://finance.yahoo.com/quote/EURUSD%3DX/"
         }
       ]
