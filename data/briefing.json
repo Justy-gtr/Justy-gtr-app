@@ -1,66 +1,54 @@
 {
   "example": false,
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "title": "Morgen-Briefing",
   "greeting": "Guten Morgen, Justy.",
-  "summary": "Software-Zahlen teilen den Markt: Salesforce fiel nachbörslich rund 11 % wegen eines schwächeren Umsatzausblicks, Snowflake stieg rund 8 % nach 45 % Produktumsatzplus. Nasdaq-100-Futures liegen rund 0,2 % im Plus, Dow-Futures etwa 0,5 % im Minus. Asien steigt kräftig: Kospi +3,1 %, Nikkei +1,6 %. SpaceX schloss am Mittwoch bei 139,87 $ (+1,7 %, rund 129,21 €), Tesla bei 424,59 $ (rund 392,23 €) (Bloomberg via Swissinfo, AP, Yahoo Finance).",
+  "summary": "Ein WSJ-Bericht, wonach OpenAI Ende November nur rund 50 Mrd. $ Jahresumsatz erreichte und damit fast 20 % unter dem eigenen Q4-Ziel liegt, drückt die KI-Werte: Nasdaq-100-Futures rund −2 %, S&P-500-Futures etwa −1 %, Nikkei −2,1 %, Kospi −3,3 %. Bitcoin fiel auf rund 51.600 $, Gold um 1,6 % auf etwa 3.670 $. Heute um 14:30 Uhr kommt der US-Arbeitsmarktbericht, der letzte große Datenpunkt vor der Fed-Sitzung am 9. Dezember (Investing.com, investingLive, Reuters).",
   "bullets": [
-    "Tesla: Heute um 22:00 Uhr deutscher Zeit ist die Hauptversammlung in Austin, die Fusion mit SpaceX steht nicht auf der Tagesordnung. Laut The Information hat Tesla den Fahrzeugchip AI4.5 wegen Problemen mit der Speicherbandbreite gestrichen (CNA, Tesla-Einladung bei der SEC).",
-    "SpaceX/Tesla: Die Fusion wird über unabhängige Ausschüsse geprüft, Bedingungen sind weiter offen. BofA rechnet mit rund 20 % Aufschlag für Tesla-Aktionäre. Das gemeinsame Chipprojekt Terafab verzögert sich, die erste ASML-EUV-Anlage kommt erst Anfang 2027 (CNBC, Electrek, Yahoo Finance).",
-    "Rocket Lab schloss am Mittwoch bei 58,56 $ (+0,6 %, rund 54,10 €) und liegt im Nachthandel bei rund 57,61 $ (Yahoo Finance).",
-    "Nvidia fiel am Mittwoch um 3,2 % auf 151,72 $, nachdem Abgeordnete Widersprüche zwischen Chefjurist Tim Teter und Jensen Huang sahen. Heute spricht Huang vor dem Bankenausschuss des Senats (Reuters via Investing.com).",
-    "Öl: Brent steigt den dritten Tag auf rund 95,47 $, weil sich die Zusammenstöße zwischen den USA und Iran an der Straße von Hormus verschärfen. Der Yen ist mit rund 161 je Dollar so schwach wie seit Juli nicht mehr (Bloomberg via Swissinfo, CNBC TV18).",
-    "Heute: Dollar General legt vor US-Börsenstart Zahlen vor, dazu ISM Dienste. Freitag folgt der US-Arbeitsmarktbericht, die Fed entscheidet am 9. Dezember (AskMelon, Swissinfo)."
+    "Tesla-Hauptversammlung: Musk, Denholm und Straubel wurden wiedergewählt, Vergütungsvotum und Prüfer bestätigt. Denholm sagte, mit SpaceX gebe es Fortschritte, aber noch keine Einigung und keine Garantie dafür (CNBC, The Verge).",
+    "Musk auf der Hauptversammlung: Keine bekannten Verletzungen im Robotaxi-Dienst, unbeaufsichtigtes FSD soll nächstes Jahr landesweit funktionieren, Cybercab-Verkäufe sollen 2027 hochlaufen, Optimus-Auslieferungen an Kunden in etwa einem Jahr (Axios).",
+    "Kurse zuletzt: SpaceX 138,82 $ (rund 128,90 €), Tesla 424,72 $ (rund 393,60 €), Rocket Lab 60,13 $ (rund 57,30 €, +4,8 %) (Yahoo Finance).",
+    "SpaceX: Starship-Flug 16 steht in einer Flugsicherungs-Planung mit frühestens 16. Dezember, SpaceX hat noch kein Datum bestätigt. Die Küstenwache hat die Pazifik-Zone für den Wiedereintritt veröffentlicht (TeslaNorth, Nerra Network).",
+    "SoftBank schwankte heute so stark wie seit März 2000 nicht mehr: erst +15 %, dann bis −10,3 %. Für die Fed ist eine Zinserhöhung im Dezember eingepreist (Reuters Morning Bid).",
+    "Nachbörslich Donnerstag: SentinelOne +14 %, ChargePoint +13 %, PagerDuty +11 %; Torrid −24 %, UiPath −13 %, Guidewire −12 %, Veeva −9 % (TipRanks/The Fly)."
   ],
   "audioUrl": null,
   "sources": [
     {
-      "title": "Bloomberg via Swissinfo: Asian Stocks Rise as Korea Leads, Oil Advances (03.12.)",
-      "url": "https://www.swissinfo.ch/eng/asian-stocks-rise-as-korea-leads%2c-oil-advances%3a-markets-wrap/92478783"
+      "title": "Investing.com: Asian stocks slide as OpenAI revenue shortfall rekindles AI spending fears (04.12.)",
+      "url": "https://www.investing.com/news/stock-market-news/asian-stocks-slide-as-openai-revenue-shortfall-rekindles-ai-spending-fears-5066099"
     },
     {
-      "title": "AP: Asian stocks are mixed as the Nvidia inquiry widens (03.12.)",
-      "url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-rates-17c2269d42045d58402e51f85057f3de"
+      "title": "investingLive: Asia-Pacific session wrap (04.12.)",
+      "url": "https://investinglive.com/news/investinglive-asia-pacific-session-wrap-dip-buyers-lose-their-grip-ahead-of-us-non-farm-payrolls/"
     },
     {
-      "title": "The Company Chronicle: The Nightcap, 02.12.2026",
-      "url": "https://thecompanychronicle.com/story/the-nightcap-december-2-2026"
+      "title": "Reuters via Investing.com: Morning Bid, from AI jitters to crypto nerves (04.12.)",
+      "url": "https://www.investing.com/news/economy-news/morning-bid-from-ai-jitters-to-crypto-nerves-5066181"
     },
     {
-      "title": "Reuters via Investing.com: Salesforce shares slide on weaker-than-expected revenue forecast",
-      "url": "https://www.investing.com/news/stock-market-news/salesforce-shares-slide-on-weakerthanexpected-revenue-forecast-5062856"
+      "title": "CNBC: Tesla Chair Denholm says company hasn't reached agreement with SpaceX (03.12.)",
+      "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html"
     },
     {
-      "title": "Reuters via Investing.com: Morning Bid, Nvidia slides (03.12.)",
-      "url": "https://www.investing.com/news/economy-news/morning-bid-nvidia-slides-as-jensen-twists-and-teter-totters-5063304"
+      "title": "The Verge: Tesla shareholders avoid SpaceX merger talks (03.12.)",
+      "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence"
     },
     {
-      "title": "CNA: Tesla scraps AI4.5 chip (03.12.)",
-      "url": "https://www.channelnewsasia.com/business/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-information-reports-6600756"
+      "title": "Axios: Elon Musk, no injuries so far in Tesla robotaxis (03.12.)",
+      "url": "https://www.axios.com/2026/12/03/elon-musk-tesla-annual-meeting"
     },
     {
-      "title": "Electrek: Terafab is already slipping (02.12.)",
-      "url": "https://electrek.co/2026/12/02/tesla-spacex-terafab-merger-delay-asml-intel/"
+      "title": "TeslaNorth: Starship Flight 16 mit Ziel 16. Dezember (03.12.)",
+      "url": "https://teslanorth.com/2026/12/03/starship-flight-16-december-16-target/"
     },
     {
-      "title": "Yahoo Finance: BofA sieht 20 % Aufschlag",
-      "url": "https://finance.yahoo.com/technology/articles/tesla-reportedly-axes-car-chip-031409793.html"
+      "title": "Nerra Network: SpaceX Daily (03.12.)",
+      "url": "https://nerranetwork.com/spacex-summaries.html"
     },
     {
-      "title": "CNBC: Tesla-SpaceX merger talks",
-      "url": "https://www.cnbc.com/2026/11/30/tesla-spacex-merger-investors.html"
-    },
-    {
-      "title": "Tesla: Einladung Hauptversammlung 03.12.2026 (SEC)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116718/tm2626016d2_ars.pdf"
-    },
-    {
-      "title": "CNBC TV18: Asian markets 03.12.",
-      "url": "https://www.cnbctv18.com/market/asian-markets-share-price-kospi-nikkei-nvidia-chip-stocks-ai-selloff-us-jobs-report-rbi-policy-20046935.htm"
-    },
-    {
-      "title": "AskMelon: Termine 03.12.",
-      "url": "https://askmelon.com/premarket-research"
+      "title": "TipRanks/The Fly: Closing Bell Movers (03.12.)",
+      "url": "https://www.tipranks.com/news/the-fly/closing-bell-movers-veeva-down-8-sentinelone-up-14-on-earnings-thefly-news"
     },
     {
       "title": "Yahoo Finance: SPCX",
