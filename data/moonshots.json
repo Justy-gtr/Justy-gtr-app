@@ -177,9 +177,9 @@
   "asOf": "2026-12-04T06:00:00+01:00",
   "fx": {
     "pair": "EURUSD",
-    "rate": 1.0831,
+    "rate": 1.0864,
     "meaning": "USD je 1 EUR. Umrechnung: Preis_EUR = Preis_USD / rate.",
-    "asOf": "2026-12-04T22:51:31+01:00",
+    "asOf": "2026-12-07T14:03:08+01:00",
     "source": {
       "title": "Yahoo Finance EURUSD=X",
       "url": "https://finance.yahoo.com/quote/EURUSD=X"
@@ -334,7 +334,7 @@
         }
       ],
       "priceUsd": 138.66,
-      "priceEur": 128.02,
+      "priceEur": 128.23,
       "previousCloseUsd": 150.5,
       "changePct": -7.87,
       "eurMethod": "usd_div_eurusd",
@@ -362,7 +362,7 @@
         143.96,
         139.73,
         138.85,
-        128.02
+        128.23
       ],
       "asOf": "2026-12-04T06:00:00+01:00",
       "marketSource": {
@@ -519,7 +519,7 @@
         }
       ],
       "priceUsd": 232.45,
-      "priceEur": 214.62,
+      "priceEur": 214.97,
       "previousCloseUsd": 229.18,
       "changePct": 1.43,
       "eurMethod": "usd_div_eurusd",
@@ -547,7 +547,7 @@
         221.25,
         221.29,
         211.36,
-        214.62
+        214.97
       ],
       "asOf": "2026-12-04T06:00:00+01:00",
       "marketSource": {
@@ -704,7 +704,7 @@
         }
       ],
       "priceUsd": 151.85,
-      "priceEur": 140.2,
+      "priceEur": 140.43,
       "previousCloseUsd": 161.45,
       "changePct": -5.95,
       "eurMethod": "usd_div_eurusd",
@@ -732,7 +732,7 @@
         141.2,
         141.75,
         148.88,
-        140.2
+        140.43
       ],
       "asOf": "2026-12-04T06:00:00+01:00",
       "marketSource": {
@@ -743,16 +743,14 @@
     }
   ],
   "nearTerm": {
-    "pickedOn": "2026-12-04",
-    "window": 5,
-    "expanded": true,
-    "from": "2026-12-03",
+    "pickedOn": "2026-12-07",
+    "window": 3,
+    "expanded": false,
+    "from": "2026-12-07",
     "to": "2026-12-10",
     "includesToday": true,
-    "note": "In den nächsten 3 Handelstagen lagen zu wenig Termine. Fenster bis 5 Handelstage, 10. Dezember 2026.",
+    "note": "Fenster: heute und die nächsten 3 Handelstage, bis 10. Dezember 2026.",
     "tradingDays": [
-      "2026-12-03",
-      "2026-12-04",
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
@@ -771,162 +769,13 @@
     ],
     "candidates": [
       {
-        "id": "avgo-2026-12-09",
-        "symbol": "AVGO",
-        "name": "Broadcom",
-        "usdSymbol": "AVGO",
-        "daysAway": 4,
-        "for": [
-          "Der Termin liegt in 4 Handelstagen.",
-          "In 8 früheren Quartalen lag die Bewegung am Folgetag 3 Mal bei mindestens +5 %."
-        ],
-        "against": [
-          "In denselben 8 Quartalen lag die Bewegung am Folgetag 3 Mal bei mindestens −5 %.",
-          "Das sind frühere Termine. Keine Vorhersage."
-        ],
-        "catalyst": {
-          "label": "Zahlen",
-          "date": "2026-12-09",
-          "time": null,
-          "timezone": "Europe/Berlin",
-          "session": "amc",
-          "detail": "Nasdaq: nachbörslich. Die Uhr ist der US-Schluss in Berliner Zeit."
-        },
-        "pastCatalysts": {
-          "kind": "earnings_after_close",
-          "dates": [
-            "2024-12-12",
-            "2025-03-06",
-            "2025-06-05",
-            "2025-09-04",
-            "2025-12-11",
-            "2026-03-04",
-            "2026-06-03",
-            "2026-09-02"
-          ]
-        },
-        "history": {
-          "catalystLabel": "Am Folgetag",
-          "note": "Schluss am Zahlentag bis zum nächsten Handelstag.",
-          "from": "2024-10-25",
-          "to": "2026-12-04",
-          "catalyst": {
-            "n": 8,
-            "up": 3,
-            "down": 3,
-            "showPct": true
-          },
-          "moves": [
-            {
-              "date": "2024-12-12",
-              "base": "2024-12-12",
-              "reaction": "2024-12-13",
-              "pct": 24.43
-            },
-            {
-              "date": "2025-03-06",
-              "base": "2025-03-06",
-              "reaction": "2025-03-07",
-              "pct": 8.64
-            },
-            {
-              "date": "2025-06-05",
-              "base": "2025-06-05",
-              "reaction": "2025-06-06",
-              "pct": -5
-            },
-            {
-              "date": "2025-09-04",
-              "base": "2025-09-04",
-              "reaction": "2025-09-05",
-              "pct": 9.41
-            },
-            {
-              "date": "2025-12-11",
-              "base": "2025-12-11",
-              "reaction": "2025-12-12",
-              "pct": -11.43
-            },
-            {
-              "date": "2026-03-04",
-              "base": "2026-03-04",
-              "reaction": "2026-03-05",
-              "pct": 4.8
-            },
-            {
-              "date": "2026-06-03",
-              "base": "2026-06-03",
-              "reaction": "2026-06-04",
-              "pct": -12.59
-            },
-            {
-              "date": "2026-09-02",
-              "base": "2026-09-02",
-              "reaction": "2026-09-03",
-              "pct": -2.74
-            }
-          ]
-        },
-        "sources": [
-          {
-            "title": "Nasdaq: Zahlentermine am 9. Dezember 2026",
-            "url": "https://www.nasdaq.com/market-activity/earnings"
-          },
-          {
-            "title": "Historische Zahlentermine AVGO",
-            "url": "https://www.historicalearnings.com/avgo.html"
-          },
-          {
-            "title": "Universum mit verbreiteten Knock-outs",
-            "url": "https://en.wikipedia.org/wiki/List_of_NASDAQ-100_companies"
-          }
-        ],
-        "priceUsd": 317.05,
-        "priceEur": 292.73,
-        "previousCloseUsd": 344.11,
-        "changePct": -7.86,
-        "eurMethod": "usd_div_eurusd",
-        "sparkline": [
-          288.82,
-          296.75,
-          290.42,
-          259.49,
-          261.56,
-          286.6,
-          295.82,
-          309.09,
-          328.39,
-          314.03,
-          302.41,
-          310.6,
-          322.07,
-          315.94,
-          277.5,
-          285.79,
-          276.02,
-          274.45,
-          284.67,
-          296.62,
-          314.12,
-          313.45,
-          317.3,
-          292.73
-        ],
-        "asOf": "2026-12-04T06:00:00+01:00",
-        "marketSource": {
-          "title": "Alpaca Markets IEX AVGO",
-          "url": "https://data.alpaca.markets/v2/stocks/AVGO/snapshot?feed=iex"
-        },
-        "source": "alpaca-iex"
-      },
-      {
         "id": "snps-2026-12-08",
         "symbol": "SNPS",
         "name": "Synopsys",
         "usdSymbol": "SNPS",
-        "daysAway": 3,
+        "daysAway": 1,
         "for": [
-          "Der Termin liegt in 3 Handelstagen.",
+          "Der Termin liegt am nächsten Handelstag.",
           "In 8 früheren Quartalen lag die Bewegung am Folgetag 1 Mal bei mindestens +5 %."
         ],
         "against": [
@@ -1031,7 +880,7 @@
           }
         ],
         "priceUsd": 406.39,
-        "priceEur": 375.22,
+        "priceEur": 375.83,
         "previousCloseUsd": 425.89,
         "changePct": -4.58,
         "eurMethod": "usd_div_eurusd",
@@ -1059,7 +908,7 @@
           400.55,
           393.56,
           392.79,
-          375.22
+          375.83
         ],
         "asOf": "2026-12-04T06:00:00+01:00",
         "marketSource": {
@@ -1069,13 +918,162 @@
         "source": "alpaca-iex"
       },
       {
+        "id": "avgo-2026-12-09",
+        "symbol": "AVGO",
+        "name": "Broadcom",
+        "usdSymbol": "AVGO",
+        "daysAway": 2,
+        "for": [
+          "Der Termin liegt in 2 Handelstagen.",
+          "In 8 früheren Quartalen lag die Bewegung am Folgetag 3 Mal bei mindestens +5 %."
+        ],
+        "against": [
+          "In denselben 8 Quartalen lag die Bewegung am Folgetag 3 Mal bei mindestens −5 %.",
+          "Das sind frühere Termine. Keine Vorhersage."
+        ],
+        "catalyst": {
+          "label": "Zahlen",
+          "date": "2026-12-09",
+          "time": null,
+          "timezone": "Europe/Berlin",
+          "session": "amc",
+          "detail": "Nasdaq: nachbörslich. Die Uhr ist der US-Schluss in Berliner Zeit."
+        },
+        "pastCatalysts": {
+          "kind": "earnings_after_close",
+          "dates": [
+            "2024-12-12",
+            "2025-03-06",
+            "2025-06-05",
+            "2025-09-04",
+            "2025-12-11",
+            "2026-03-04",
+            "2026-06-03",
+            "2026-09-02"
+          ]
+        },
+        "history": {
+          "catalystLabel": "Am Folgetag",
+          "note": "Schluss am Zahlentag bis zum nächsten Handelstag.",
+          "from": "2024-10-25",
+          "to": "2026-12-04",
+          "catalyst": {
+            "n": 8,
+            "up": 3,
+            "down": 3,
+            "showPct": true
+          },
+          "moves": [
+            {
+              "date": "2024-12-12",
+              "base": "2024-12-12",
+              "reaction": "2024-12-13",
+              "pct": 24.43
+            },
+            {
+              "date": "2025-03-06",
+              "base": "2025-03-06",
+              "reaction": "2025-03-07",
+              "pct": 8.64
+            },
+            {
+              "date": "2025-06-05",
+              "base": "2025-06-05",
+              "reaction": "2025-06-06",
+              "pct": -5
+            },
+            {
+              "date": "2025-09-04",
+              "base": "2025-09-04",
+              "reaction": "2025-09-05",
+              "pct": 9.41
+            },
+            {
+              "date": "2025-12-11",
+              "base": "2025-12-11",
+              "reaction": "2025-12-12",
+              "pct": -11.43
+            },
+            {
+              "date": "2026-03-04",
+              "base": "2026-03-04",
+              "reaction": "2026-03-05",
+              "pct": 4.8
+            },
+            {
+              "date": "2026-06-03",
+              "base": "2026-06-03",
+              "reaction": "2026-06-04",
+              "pct": -12.59
+            },
+            {
+              "date": "2026-09-02",
+              "base": "2026-09-02",
+              "reaction": "2026-09-03",
+              "pct": -2.74
+            }
+          ]
+        },
+        "sources": [
+          {
+            "title": "Nasdaq: Zahlentermine am 9. Dezember 2026",
+            "url": "https://www.nasdaq.com/market-activity/earnings"
+          },
+          {
+            "title": "Historische Zahlentermine AVGO",
+            "url": "https://www.historicalearnings.com/avgo.html"
+          },
+          {
+            "title": "Universum mit verbreiteten Knock-outs",
+            "url": "https://en.wikipedia.org/wiki/List_of_NASDAQ-100_companies"
+          }
+        ],
+        "priceUsd": 317.05,
+        "priceEur": 293.21,
+        "previousCloseUsd": 344.11,
+        "changePct": -7.86,
+        "eurMethod": "usd_div_eurusd",
+        "sparkline": [
+          288.82,
+          296.75,
+          290.42,
+          259.49,
+          261.56,
+          286.6,
+          295.82,
+          309.09,
+          328.39,
+          314.03,
+          302.41,
+          310.6,
+          322.07,
+          315.94,
+          277.5,
+          285.79,
+          276.02,
+          274.45,
+          284.67,
+          296.62,
+          314.12,
+          313.45,
+          317.3,
+          293.21
+        ],
+        "asOf": "2026-12-04T06:00:00+01:00",
+        "marketSource": {
+          "title": "Alpaca Markets IEX AVGO",
+          "url": "https://data.alpaca.markets/v2/stocks/AVGO/snapshot?feed=iex"
+        },
+        "source": "alpaca-iex"
+      },
+      {
         "id": "adbe-2026-12-09",
         "symbol": "ADBE",
         "name": "Adobe Inc.",
         "usdSymbol": "ADBE",
-        "daysAway": 4,
+        "daysAway": 2,
         "for": [
-          "Der Termin liegt in 4 Handelstagen.",
+          "Der Termin liegt in 2 Handelstagen.",
           "In 8 früheren Quartalen lag die Bewegung am Folgetag 0 Mal bei mindestens +5 %."
         ],
         "against": [
@@ -1180,7 +1178,7 @@
           }
         ],
         "priceUsd": 218.59,
-        "priceEur": 201.82,
+        "priceEur": 202.15,
         "previousCloseUsd": 217.85,
         "changePct": 0.34,
         "eurMethod": "usd_div_eurusd",
@@ -1208,7 +1206,7 @@
           205.04,
           205.19,
           200.86,
-          201.82
+          202.15
         ],
         "asOf": "2026-12-04T06:00:00+01:00",
         "marketSource": {
