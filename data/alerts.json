@@ -662,6 +662,66 @@
           "url": "https://finance.yahoo.com/quote/MRVL"
         }
       ]
+    },
+    {
+      "id": "RKLB-2026-12-09",
+      "symbol": "RKLB",
+      "name": "Rocket Lab",
+      "changePct": -6.67,
+      "priceEur": 50.4,
+      "thresholdPct": 2,
+      "direction": "down",
+      "timestamp": "2026-12-09T00:49:36.654Z",
+      "notified": false,
+      "example": false,
+      "sources": [
+        {
+          "title": "Alpaca Markets IEX RKLB",
+          "url": "https://data.alpaca.markets/v2/stocks/RKLB/snapshot?feed=iex"
+        },
+        {
+          "title": "Yahoo Finance 6RJ0.F",
+          "url": "https://finance.yahoo.com/quote/6RJ0.F"
+        },
+        {
+          "title": "Yahoo Finance EURUSD=X",
+          "url": "https://finance.yahoo.com/quote/EURUSD=X"
+        },
+        {
+          "title": "Yahoo Finance RKLB",
+          "url": "https://finance.yahoo.com/quote/RKLB"
+        }
+      ]
+    },
+    {
+      "id": "MRVL-2026-12-09",
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "changePct": -5.87,
+      "priceEur": 133.44,
+      "thresholdPct": 2,
+      "direction": "down",
+      "timestamp": "2026-12-09T00:49:36.654Z",
+      "notified": false,
+      "example": false,
+      "sources": [
+        {
+          "title": "Alpaca Markets IEX MRVL",
+          "url": "https://data.alpaca.markets/v2/stocks/MRVL/snapshot?feed=iex"
+        },
+        {
+          "title": "Yahoo Finance 9MW.DE",
+          "url": "https://finance.yahoo.com/quote/9MW.DE"
+        },
+        {
+          "title": "Yahoo Finance EURUSD=X",
+          "url": "https://finance.yahoo.com/quote/EURUSD=X"
+        },
+        {
+          "title": "Yahoo Finance MRVL",
+          "url": "https://finance.yahoo.com/quote/MRVL"
+        }
+      ]
     }
   ]
 }
