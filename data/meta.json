@@ -1,16 +1,16 @@
 {
   "dataMode": "live",
-  "lastUpdated": "2026-12-09T16:20:55.921Z",
-  "pricesUpdated": "2026-12-09T16:20:55.921Z",
+  "lastUpdated": "2026-12-10T06:21:36.039Z",
+  "pricesUpdated": "2026-12-10T06:21:36.039Z",
   "timezone": "Europe/Berlin",
   "owner": "Justy",
   "researchVoice": "Karl",
   "disclaimer": "Keine Anlageberatung. Nur Recherche und Bildung.",
   "fx": {
     "pair": "EURUSD",
-    "rate": 1.0881,
+    "rate": 1.0885,
     "meaning": "USD je 1 EUR. Umrechnung: Preis_EUR = Preis_USD / rate.",
-    "asOf": "2026-12-09T16:20:55.921Z",
+    "asOf": "2026-12-10T06:21:36.039Z",
     "source": {
       "title": "Yahoo Finance EURUSD=X",
       "url": "https://finance.yahoo.com/quote/EURUSD=X"
@@ -24,7 +24,7 @@
       "venue": "Xetra",
       "symbol": "SPX.DE",
       "intradayMethod": "direct_eur_plus_us",
-      "overnight": null,
+      "overnight": "nachhandel",
       "source": "alpaca-iex",
       "error": null
     },
@@ -35,7 +35,7 @@
       "venue": "Xetra",
       "symbol": "TL0.DE",
       "intradayMethod": "direct_eur_plus_us",
-      "overnight": null,
+      "overnight": "nachhandel",
       "source": "alpaca-iex",
       "error": null
     },
@@ -43,10 +43,10 @@
       "ok": true,
       "stale": false,
       "method": "direct_eur",
-      "venue": "Stuttgart",
-      "symbol": "6RJ0.SG",
+      "venue": "Frankfurt",
+      "symbol": "6RJ0.F",
       "intradayMethod": "direct_eur_plus_us",
-      "overnight": null,
+      "overnight": "nachhandel",
       "source": "alpaca-iex",
       "error": null
     },
@@ -57,7 +57,7 @@
       "venue": "Xetra",
       "symbol": "9MW.DE",
       "intradayMethod": "direct_eur_plus_us",
-      "overnight": null,
+      "overnight": "nachhandel",
       "source": "alpaca-iex",
       "error": null
     }
