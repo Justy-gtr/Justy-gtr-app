@@ -174,12 +174,12 @@
   ],
   "example": false,
   "disclaimer": "Keine Anlageberatung. Hebel kann Totalverlust bedeuten. Vergangenheit, keine Vorhersage.",
-  "asOf": "2026-12-11T15:42:10+01:00",
+  "asOf": "2026-12-11T20:18:29+01:00",
   "fx": {
     "pair": "EURUSD",
-    "rate": 1.0805,
+    "rate": 1.0782,
     "meaning": "USD je 1 EUR. Umrechnung: Preis_EUR = Preis_USD / rate.",
-    "asOf": "2026-12-11T15:41:09+01:00",
+    "asOf": "2026-12-11T20:18:11+01:00",
     "source": {
       "title": "Yahoo Finance EURUSD=X",
       "url": "https://finance.yahoo.com/quote/EURUSD=X"
@@ -333,10 +333,10 @@
           "url": "https://support.traderepublic.com/de-de/87"
         }
       ],
-      "priceUsd": 124.7,
-      "priceEur": 115.41,
+      "priceUsd": 128.03,
+      "priceEur": 118.75,
       "previousCloseUsd": 125.44,
-      "changePct": -0.59,
+      "changePct": 2.06,
       "eurMethod": "usd_div_eurusd",
       "sparkline": [
         160.28,
@@ -362,9 +362,9 @@
         119.45,
         122.23,
         115.29,
-        115.41
+        118.75
       ],
-      "asOf": "2026-12-11T15:42:10+01:00",
+      "asOf": "2026-12-11T20:18:29+01:00",
       "marketSource": {
         "title": "Alpaca Markets IEX NVDA",
         "url": "https://data.alpaca.markets/v2/stocks/NVDA/snapshot?feed=iex"
@@ -518,10 +518,10 @@
           "url": "https://support.traderepublic.com/de-de/87"
         }
       ],
-      "priceUsd": 226.75,
-      "priceEur": 209.86,
+      "priceUsd": 231.62,
+      "priceEur": 214.83,
       "previousCloseUsd": 225.81,
-      "changePct": 0.42,
+      "changePct": 2.57,
       "eurMethod": "usd_div_eurusd",
       "sparkline": [
         186.05,
@@ -547,9 +547,9 @@
         218.22,
         221.34,
         207.31,
-        209.86
+        214.83
       ],
-      "asOf": "2026-12-11T15:35:59+01:00",
+      "asOf": "2026-12-11T20:16:38+01:00",
       "marketSource": {
         "title": "Alpaca Markets IEX TTWO",
         "url": "https://data.alpaca.markets/v2/stocks/TTWO/snapshot?feed=iex"
@@ -703,10 +703,10 @@
           "url": "https://support.traderepublic.com/de-de/87"
         }
       ],
-      "priceUsd": 143.29,
-      "priceEur": 132.61,
+      "priceUsd": 147.79,
+      "priceEur": 137.08,
       "previousCloseUsd": 145.18,
-      "changePct": -1.3,
+      "changePct": 1.8,
       "eurMethod": "usd_div_eurusd",
       "sparkline": [
         138.69,
@@ -732,9 +732,9 @@
         135.02,
         141.62,
         133.28,
-        132.61
+        137.08
       ],
-      "asOf": "2026-12-11T15:41:42+01:00",
+      "asOf": "2026-12-11T20:18:12+01:00",
       "marketSource": {
         "title": "Alpaca Markets IEX MRVL",
         "url": "https://data.alpaca.markets/v2/stocks/MRVL/snapshot?feed=iex"
@@ -758,7 +758,7 @@
       "2026-12-16",
       "2026-12-17"
     ],
-    "asOf": "2026-12-11T15:42:08+01:00",
+    "asOf": "2026-12-11T20:18:38+01:00",
     "sources": [
       {
         "title": "Nasdaq: Zahlentermine",
@@ -881,10 +881,10 @@
             "url": "https://en.wikipedia.org/wiki/List_of_NASDAQ-100_companies"
           }
         ],
-        "priceUsd": 1065.2,
-        "priceEur": 985.84,
+        "priceUsd": 1061.31,
+        "priceEur": 984.37,
         "previousCloseUsd": 1066.93,
-        "changePct": -0.16,
+        "changePct": -0.53,
         "eurMethod": "usd_div_eurusd",
         "sparkline": [
           956.45,
@@ -910,9 +910,9 @@
           998.82,
           995.07,
           978.99,
-          985.84
+          984.37
         ],
-        "asOf": "2026-12-11T15:41:24+01:00",
+        "asOf": "2026-12-11T20:17:03+01:00",
         "marketSource": {
           "title": "Alpaca Markets IEX COST",
           "url": "https://data.alpaca.markets/v2/stocks/COST/snapshot?feed=iex"
@@ -1030,10 +1030,10 @@
             "url": "https://en.wikipedia.org/wiki/List_of_NASDAQ-100_companies"
           }
         ],
-        "priceUsd": 727.23,
-        "priceEur": 673.05,
+        "priceUsd": 758.23,
+        "priceEur": 703.26,
         "previousCloseUsd": 709.96,
-        "changePct": 2.43,
+        "changePct": 6.8,
         "eurMethod": "usd_div_eurusd",
         "sparkline": [
           657.69,
@@ -1059,9 +1059,9 @@
           611.83,
           680.18,
           651.64,
-          673.05
+          703.26
         ],
-        "asOf": "2026-12-11T15:42:08+01:00",
+        "asOf": "2026-12-11T20:18:38+01:00",
         "marketSource": {
           "title": "Alpaca Markets IEX MU",
           "url": "https://data.alpaca.markets/v2/stocks/MU/snapshot?feed=iex"
@@ -1179,10 +1179,10 @@
             "url": "https://en.wikipedia.org/wiki/List_of_NASDAQ-100_companies"
           }
         ],
-        "priceUsd": 220.27,
-        "priceEur": 203.86,
+        "priceUsd": 223.93,
+        "priceEur": 207.7,
         "previousCloseUsd": 220.42,
-        "changePct": -0.07,
+        "changePct": 1.59,
         "eurMethod": "usd_div_eurusd",
         "sparkline": [
           200.19,
@@ -1208,9 +1208,9 @@
           203.97,
           206.17,
           202.26,
-          203.86
+          207.7
         ],
-        "asOf": "2026-12-11T15:31:24+01:00",
+        "asOf": "2026-12-11T20:18:32+01:00",
         "marketSource": {
           "title": "Alpaca Markets IEX CTAS",
           "url": "https://data.alpaca.markets/v2/stocks/CTAS/snapshot?feed=iex"
