@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "example": false,
-  "asOf": "2026-12-10T23:19:35.453Z",
+  "asOf": "2026-12-11T11:16:13.461Z",
   "timezone": "Europe/Berlin",
   "everyMin": 15,
   "window": "Mo–Fr 14:00–22:00",
@@ -9,24 +9,24 @@
   "symbols": {
     "SPCX": {
       "hour": {
-        "hour": 0,
-        "n": 0,
-        "up": 0,
-        "down": 0,
-        "share": null,
-        "avgUp": null,
-        "avgDown": null
+        "hour": 12,
+        "n": 5,
+        "up": 2,
+        "down": 3,
+        "share": 40,
+        "avgUp": 2.9,
+        "avgDown": -0.24
       },
       "ranges": {
         "5 Min": {
-          "patternId": "doppeltop",
+          "patternId": "doppelboden",
           "lines": [
             {
-              "kind": "resistance",
+              "kind": "support",
               "i0": 0,
-              "i1": 48,
-              "eur0": 129.46,
-              "eur1": 129.46,
+              "i1": 37,
+              "eur0": 125.5,
+              "eur1": 125.5,
               "marker": "2×",
               "n": 2,
               "bounce": 2
@@ -34,17 +34,37 @@
           ]
         },
         "15 Min": {
-          "patternId": "unklar",
+          "patternId": "kopf-schulter",
           "lines": [
             {
-              "kind": "support",
-              "i0": 0,
-              "i1": 67,
-              "eur0": 128.48,
-              "eur1": 128.48,
+              "kind": "pattern",
+              "i0": 21,
+              "i1": 27,
+              "eur0": 128.2,
+              "eur1": 132.64,
               "marker": "2×",
-              "n": 2,
-              "bounce": 1
+              "n": null,
+              "bounce": null
+            },
+            {
+              "kind": "pattern",
+              "i0": 27,
+              "i1": 42,
+              "eur0": 132.64,
+              "eur1": 126.48,
+              "marker": "2×",
+              "n": null,
+              "bounce": null
+            },
+            {
+              "kind": "pattern",
+              "i0": 22,
+              "i1": 41,
+              "eur0": 126.98,
+              "eur1": 125.34,
+              "marker": "2×",
+              "n": null,
+              "bounce": null
             }
           ]
         },
@@ -53,8 +73,8 @@
           "lines": [
             {
               "kind": "pattern",
-              "i0": 6,
-              "i1": 33,
+              "i0": 5,
+              "i1": 32,
               "eur0": 124,
               "eur1": 104.3,
               "marker": "2×",
@@ -63,8 +83,8 @@
             },
             {
               "kind": "pattern",
-              "i0": 33,
-              "i1": 57,
+              "i0": 32,
+              "i1": 56,
               "eur0": 104.3,
               "eur1": 117.16,
               "marker": "2×",
@@ -73,8 +93,8 @@
             },
             {
               "kind": "pattern",
-              "i0": 20,
-              "i1": 50,
+              "i0": 19,
+              "i1": 49,
               "eur0": 134.1,
               "eur1": 130.12,
               "marker": "2×",
@@ -84,14 +104,14 @@
           ]
         },
         "1T": {
-          "patternId": "doppeltop",
+          "patternId": "doppelboden",
           "lines": [
             {
-              "kind": "resistance",
+              "kind": "support",
               "i0": 0,
-              "i1": 48,
-              "eur0": 129.46,
-              "eur1": 129.46,
+              "i1": 37,
+              "eur0": 125.5,
+              "eur1": 125.5,
               "marker": "2×",
               "n": 2,
               "bounce": 2
@@ -103,8 +123,8 @@
           "lines": [
             {
               "kind": "pattern",
-              "i0": 22,
-              "i1": 28,
+              "i0": 13,
+              "i1": 19,
               "eur0": 126.58,
               "eur1": 124.52,
               "marker": "2×",
@@ -113,8 +133,8 @@
             },
             {
               "kind": "pattern",
-              "i0": 28,
-              "i1": 68,
+              "i0": 19,
+              "i1": 59,
               "eur0": 124.52,
               "eur1": 126.98,
               "marker": "2×",
@@ -123,8 +143,8 @@
             },
             {
               "kind": "pattern",
-              "i0": 24,
-              "i1": 66,
+              "i0": 15,
+              "i1": 57,
               "eur0": 130.04,
               "eur1": 128.04,
               "marker": "2×",
@@ -134,8 +154,19 @@
           ]
         },
         "1W": {
-          "patternId": "unklar",
-          "lines": []
+          "patternId": "steigend",
+          "lines": [
+            {
+              "kind": "trend",
+              "i0": 0,
+              "i1": 39,
+              "eur0": 118.9283658536585,
+              "eur1": 128.4586341463415,
+              "marker": "fest",
+              "n": null,
+              "bounce": null
+            }
+          ]
         },
         "1M": {
           "patternId": "inverse-kopf-schulter",
@@ -281,52 +312,51 @@
     },
     "TSLA": {
       "hour": {
-        "hour": 0,
-        "n": 0,
-        "up": 0,
-        "down": 0,
-        "share": null,
-        "avgUp": null,
-        "avgDown": null
+        "hour": 12,
+        "n": 5,
+        "up": 1,
+        "down": 2,
+        "share": 20,
+        "avgUp": 0.19,
+        "avgDown": -4.02
       },
       "ranges": {
         "5 Min": {
-          "patternId": "fallend",
-          "lines": [
-            {
-              "kind": "trend",
-              "i0": 0,
-              "i1": 63,
-              "eur0": 326.6163365384615,
-              "eur1": 321.0905384615385,
-              "marker": "fest",
-              "n": null,
-              "bounce": null
-            }
-          ]
+          "patternId": "unklar",
+          "lines": []
         },
         "15 Min": {
-          "patternId": "doppelboden",
+          "patternId": "kopf-schulter",
           "lines": [
             {
-              "kind": "support",
-              "i0": 0,
-              "i1": 67,
-              "eur0": 321.4,
-              "eur1": 321.4,
-              "marker": "fest",
-              "n": 5,
-              "bounce": 5
+              "kind": "pattern",
+              "i0": 13,
+              "i1": 26,
+              "eur0": 325.1,
+              "eur1": 335.5,
+              "marker": "2×",
+              "n": null,
+              "bounce": null
             },
             {
-              "kind": "resistance",
-              "i0": 0,
-              "i1": 67,
-              "eur0": 323.3,
-              "eur1": 323.3,
+              "kind": "pattern",
+              "i0": 26,
+              "i1": 46,
+              "eur0": 335.5,
+              "eur1": 320.75,
               "marker": "2×",
-              "n": 2,
-              "bounce": 2
+              "n": null,
+              "bounce": null
+            },
+            {
+              "kind": "pattern",
+              "i0": 24,
+              "i1": 41,
+              "eur0": 321.95,
+              "eur1": 314,
+              "marker": "2×",
+              "n": null,
+              "bounce": null
             }
           ]
         },
@@ -335,17 +365,17 @@
           "lines": [
             {
               "kind": "pattern",
-              "i0": 48,
-              "i1": 60,
-              "eur0": 389.7,
-              "eur1": 327.7,
+              "i0": 54,
+              "i1": 64,
+              "eur0": 382.2,
+              "eur1": 323.9,
               "marker": "2×",
               "n": null,
               "bounce": null
             },
             {
               "kind": "pattern",
-              "i0": 60,
+              "i0": 64,
               "i1": 67,
               "eur0": 335.5,
               "eur1": 335.5,
@@ -355,10 +385,10 @@
             },
             {
               "kind": "pattern",
-              "i0": 60,
+              "i0": 64,
               "i1": 67,
-              "eur0": 321.85,
-              "eur1": 321.85,
+              "eur0": 313.9,
+              "eur1": 313.9,
               "marker": "2×",
               "n": null,
               "bounce": null
@@ -366,19 +396,8 @@
           ]
         },
         "1T": {
-          "patternId": "fallend",
-          "lines": [
-            {
-              "kind": "trend",
-              "i0": 0,
-              "i1": 63,
-              "eur0": 326.6163365384615,
-              "eur1": 321.0905384615385,
-              "marker": "fest",
-              "n": null,
-              "bounce": null
-            }
-          ]
+          "patternId": "unklar",
+          "lines": []
         },
         "1 Std": {
           "patternId": "fallend",
@@ -386,9 +405,9 @@
             {
               "kind": "trend",
               "i0": 0,
-              "i1": 72,
-              "eur0": 401.6050721954831,
-              "eur1": 317.8675305442429,
+              "i1": 66,
+              "eur0": 399.9149692712908,
+              "eur1": 309.5327919227393,
               "marker": "fest",
               "n": null,
               "bounce": null
@@ -396,7 +415,7 @@
             {
               "kind": "resistance",
               "i0": 0,
-              "i1": 72,
+              "i1": 66,
               "eur0": 330.9,
               "eur1": 330.9,
               "marker": "fest",
@@ -411,19 +430,19 @@
             {
               "kind": "resistance",
               "i0": 0,
-              "i1": 45,
+              "i1": 39,
               "eur0": 330.9,
               "eur1": 330.9,
               "marker": "fest",
               "n": 3,
-              "bounce": 2
+              "bounce": 3
             },
             {
               "kind": "trend",
               "i0": 0,
-              "i1": 45,
-              "eur0": 378.1089269195193,
-              "eur1": 310.1628122109155,
+              "i1": 39,
+              "eur0": 351.3299390243902,
+              "eur1": 314.68256097560976,
               "marker": "fest",
               "n": null,
               "bounce": null
@@ -435,18 +454,18 @@
           "lines": [
             {
               "kind": "pattern",
-              "i0": 52,
-              "i1": 64,
-              "eur0": 389.7,
-              "eur1": 327.7,
+              "i0": 59,
+              "i1": 69,
+              "eur0": 382.2,
+              "eur1": 323.9,
               "marker": "2×",
               "n": null,
               "bounce": null
             },
             {
               "kind": "pattern",
-              "i0": 64,
-              "i1": 71,
+              "i0": 69,
+              "i1": 72,
               "eur0": 335.5,
               "eur1": 335.5,
               "marker": "2×",
@@ -455,10 +474,10 @@
             },
             {
               "kind": "pattern",
-              "i0": 64,
-              "i1": 71,
-              "eur0": 321.85,
-              "eur1": 321.85,
+              "i0": 69,
+              "i1": 72,
+              "eur0": 313.9,
+              "eur1": 313.9,
               "marker": "2×",
               "n": null,
               "bounce": null
@@ -470,8 +489,8 @@
           "lines": [
             {
               "kind": "pattern",
-              "i0": 8,
-              "i1": 16,
+              "i0": 7,
+              "i1": 15,
               "eur0": 361.6,
               "eur1": 383,
               "marker": "2×",
@@ -480,8 +499,8 @@
             },
             {
               "kind": "pattern",
-              "i0": 16,
-              "i1": 118,
+              "i0": 15,
+              "i1": 117,
               "eur0": 383,
               "eur1": 360.65,
               "marker": "2×",
@@ -490,8 +509,8 @@
             },
             {
               "kind": "pattern",
-              "i0": 12,
-              "i1": 36,
+              "i0": 11,
+              "i1": 35,
               "eur0": 322.9,
               "eur1": 261,
               "marker": "2×",
@@ -505,8 +524,8 @@
           "lines": [
             {
               "kind": "pattern",
-              "i0": 130,
-              "i1": 138,
+              "i0": 129,
+              "i1": 137,
               "eur0": 361.6,
               "eur1": 383,
               "marker": "2×",
@@ -515,8 +534,8 @@
             },
             {
               "kind": "pattern",
-              "i0": 138,
-              "i1": 240,
+              "i0": 137,
+              "i1": 239,
               "eur0": 383,
               "eur1": 360.65,
               "marker": "2×",
@@ -525,8 +544,8 @@
             },
             {
               "kind": "pattern",
-              "i0": 134,
-              "i1": 158,
+              "i0": 133,
+              "i1": 157,
               "eur0": 322.9,
               "eur1": 261,
               "marker": "2×",
@@ -536,27 +555,37 @@
           ]
         },
         "Max": {
-          "patternId": "doppeltop",
+          "patternId": "inverse-kopf-schulter",
           "lines": [
             {
-              "kind": "resistance",
-              "i0": 0,
-              "i1": 515,
-              "eur0": 327.17,
-              "eur1": 327.17,
-              "marker": "fest",
-              "n": 19,
-              "bounce": 12
+              "kind": "pattern",
+              "i0": 461,
+              "i1": 479,
+              "eur0": 316.85,
+              "eur1": 303.5,
+              "marker": "2×",
+              "n": null,
+              "bounce": null
             },
             {
-              "kind": "support",
-              "i0": 0,
-              "i1": 515,
-              "eur0": 320,
-              "eur1": 320,
-              "marker": "fest",
-              "n": 14,
-              "bounce": 10
+              "kind": "pattern",
+              "i0": 479,
+              "i1": 509,
+              "eur0": 303.5,
+              "eur1": 321.85,
+              "marker": "2×",
+              "n": null,
+              "bounce": null
+            },
+            {
+              "kind": "pattern",
+              "i0": 473,
+              "i1": 503,
+              "eur0": 370.1,
+              "eur1": 394.6,
+              "marker": "2×",
+              "n": null,
+              "bounce": null
             }
           ]
         }
@@ -564,93 +593,72 @@
     },
     "RKLB": {
       "hour": {
-        "hour": 0,
-        "n": 0,
+        "hour": 12,
+        "n": 1,
         "up": 0,
         "down": 0,
-        "share": null,
+        "share": 0,
         "avgUp": null,
         "avgDown": null
       },
       "ranges": {
         "5 Min": {
-          "patternId": "fallend",
-          "lines": [
-            {
-              "kind": "trend",
-              "i0": 0,
-              "i1": 24,
-              "eur0": 53.72039999999995,
-              "eur1": 52.246800000000036,
-              "marker": "fest",
-              "n": null,
-              "bounce": null
-            },
-            {
-              "kind": "support",
-              "i0": 0,
-              "i1": 24,
-              "eur0": 52.1,
-              "eur1": 52.1,
-              "marker": "2×",
-              "n": 2,
-              "bounce": 2
-            }
-          ]
-        },
-        "15 Min": {
-          "patternId": "kopf-schulter",
-          "lines": [
-            {
-              "kind": "pattern",
-              "i0": 9,
-              "i1": 34,
-              "eur0": 53,
-              "eur1": 54.9,
-              "marker": "2×",
-              "n": null,
-              "bounce": null
-            },
-            {
-              "kind": "pattern",
-              "i0": 34,
-              "i1": 52,
-              "eur0": 54.9,
-              "eur1": 52.6,
-              "marker": "2×",
-              "n": null,
-              "bounce": null
-            },
-            {
-              "kind": "pattern",
-              "i0": 11,
-              "i1": 48,
-              "eur0": 52.2,
-              "eur1": 52.1,
-              "marker": "2×",
-              "n": null,
-              "bounce": null
-            }
-          ]
-        },
-        "4 Std": {
           "patternId": "flagge",
           "lines": [
             {
               "kind": "pattern",
-              "i0": 56,
-              "i1": 64,
-              "eur0": 57.3,
-              "eur1": 51.4,
+              "i0": 7,
+              "i1": 19,
+              "eur0": 50.7,
+              "eur1": 52.31,
               "marker": "2×",
               "n": null,
               "bounce": null
             },
             {
               "kind": "pattern",
-              "i0": 64,
-              "i1": 67,
-              "eur0": 52.8,
+              "i0": 19,
+              "i1": 24,
+              "eur0": 52.32,
+              "eur1": 52.32,
+              "marker": "2×",
+              "n": null,
+              "bounce": null
+            },
+            {
+              "kind": "pattern",
+              "i0": 19,
+              "i1": 24,
+              "eur0": 52.16,
+              "eur1": 52.16,
+              "marker": "2×",
+              "n": null,
+              "bounce": null
+            }
+          ]
+        },
+        "15 Min": {
+          "patternId": "unklar",
+          "lines": []
+        },
+        "4 Std": {
+          "patternId": "kopf-schulter",
+          "lines": [
+            {
+              "kind": "pattern",
+              "i0": 21,
+              "i1": 55,
+              "eur0": 50.4,
+              "eur1": 57.3,
+              "marker": "2×",
+              "n": null,
+              "bounce": null
+            },
+            {
+              "kind": "pattern",
+              "i0": 55,
+              "i1": 64,
+              "eur0": 57.3,
               "eur1": 52.8,
               "marker": "2×",
               "n": null,
@@ -658,10 +666,10 @@
             },
             {
               "kind": "pattern",
-              "i0": 64,
-              "i1": 67,
-              "eur0": 51.4,
-              "eur1": 51.4,
+              "i0": 35,
+              "i1": 60,
+              "eur0": 38.95,
+              "eur1": 50.1,
               "marker": "2×",
               "n": null,
               "bounce": null
@@ -669,119 +677,77 @@
           ]
         },
         "1T": {
-          "patternId": "fallend",
-          "lines": [
-            {
-              "kind": "trend",
-              "i0": 0,
-              "i1": 24,
-              "eur0": 53.72039999999995,
-              "eur1": 52.246800000000036,
-              "marker": "fest",
-              "n": null,
-              "bounce": null
-            },
-            {
-              "kind": "support",
-              "i0": 0,
-              "i1": 24,
-              "eur0": 52.1,
-              "eur1": 52.1,
-              "marker": "2×",
-              "n": 2,
-              "bounce": 2
-            }
-          ]
-        },
-        "1 Std": {
-          "patternId": "dreieck",
-          "lines": [
-            {
-              "kind": "pattern",
-              "i0": 7,
-              "i1": 30,
-              "eur0": 54.7,
-              "eur1": 52.8,
-              "marker": "2×",
-              "n": null,
-              "bounce": null
-            },
-            {
-              "kind": "pattern",
-              "i0": 9,
-              "i1": 28,
-              "eur0": 50.8,
-              "eur1": 50.4,
-              "marker": "2×",
-              "n": null,
-              "bounce": null
-            }
-          ]
-        },
-        "1W": {
           "patternId": "flagge",
           "lines": [
             {
               "kind": "pattern",
-              "i0": 8,
-              "i1": 15,
-              "eur0": 50.1,
-              "eur1": 52.8,
+              "i0": 7,
+              "i1": 19,
+              "eur0": 50.7,
+              "eur1": 52.31,
               "marker": "2×",
               "n": null,
               "bounce": null
             },
             {
               "kind": "pattern",
-              "i0": 15,
-              "i1": 18,
-              "eur0": 52.8,
-              "eur1": 52.8,
+              "i0": 19,
+              "i1": 24,
+              "eur0": 52.32,
+              "eur1": 52.32,
               "marker": "2×",
               "n": null,
               "bounce": null
             },
             {
               "kind": "pattern",
-              "i0": 15,
-              "i1": 18,
-              "eur0": 52.2,
-              "eur1": 52.2,
+              "i0": 19,
+              "i1": 24,
+              "eur0": 52.16,
+              "eur1": 52.16,
               "marker": "2×",
               "n": null,
               "bounce": null
             }
           ]
+        },
+        "1 Std": {
+          "patternId": "unklar",
+          "lines": []
+        },
+        "1W": {
+          "patternId": "unklar",
+          "lines": []
         },
         "1M": {
           "patternId": "kopf-schulter",
           "lines": [
             {
               "kind": "pattern",
-              "i0": 3,
-              "i1": 12,
-              "eur0": 53.9,
-              "eur1": 62.3,
+              "i0": 33,
+              "i1": 67,
+              "eur0": 50.4,
+              "eur1": 57.3,
               "marker": "2×",
               "n": null,
               "bounce": null
             },
             {
               "kind": "pattern",
-              "i0": 12,
-              "i1": 61,
-              "eur0": 62.3,
-              "eur1": 54.7,
+              "i0": 67,
+              "i1": 76,
+              "eur0": 57.3,
+              "eur1": 52.8,
               "marker": "2×",
               "n": null,
               "bounce": null
             },
             {
               "kind": "pattern",
-              "i0": 6,
-              "i1": 48,
-              "eur0": 47.65,
-              "eur1": 38.95,
+              "i0": 47,
+              "i1": 72,
+              "eur0": 38.95,
+              "eur1": 50.1,
               "marker": "2×",
               "n": null,
               "bounce": null
@@ -793,8 +759,8 @@
           "lines": [
             {
               "kind": "pattern",
-              "i0": 30,
-              "i1": 43,
+              "i0": 29,
+              "i1": 42,
               "eur0": 64.9,
               "eur1": 75,
               "marker": "2×",
@@ -803,8 +769,8 @@
             },
             {
               "kind": "pattern",
-              "i0": 43,
-              "i1": 110,
+              "i0": 42,
+              "i1": 109,
               "eur0": 75,
               "eur1": 62.3,
               "marker": "2×",
@@ -813,8 +779,8 @@
             },
             {
               "kind": "pattern",
-              "i0": 35,
-              "i1": 106,
+              "i0": 34,
+              "i1": 105,
               "eur0": 50.4,
               "eur1": 39.25,
               "marker": "2×",
@@ -828,8 +794,8 @@
           "lines": [
             {
               "kind": "pattern",
-              "i0": 152,
-              "i1": 165,
+              "i0": 151,
+              "i1": 164,
               "eur0": 64.9,
               "eur1": 75,
               "marker": "2×",
@@ -838,8 +804,8 @@
             },
             {
               "kind": "pattern",
-              "i0": 165,
-              "i1": 187,
+              "i0": 164,
+              "i1": 186,
               "eur0": 75,
               "eur1": 60,
               "marker": "2×",
@@ -848,8 +814,8 @@
             },
             {
               "kind": "pattern",
-              "i0": 157,
-              "i1": 182,
+              "i0": 156,
+              "i1": 181,
               "eur0": 50.4,
               "eur1": 52.5,
               "marker": "2×",
@@ -863,8 +829,8 @@
           "lines": [
             {
               "kind": "pattern",
-              "i0": 312,
-              "i1": 330,
+              "i0": 311,
+              "i1": 329,
               "eur0": 60,
               "eur1": 68.8,
               "marker": "2×",
@@ -873,8 +839,8 @@
             },
             {
               "kind": "pattern",
-              "i0": 330,
-              "i1": 384,
+              "i0": 329,
+              "i1": 383,
               "eur0": 68.8,
               "eur1": 57.3,
               "marker": "2×",
@@ -883,8 +849,8 @@
             },
             {
               "kind": "pattern",
-              "i0": 316,
-              "i1": 378,
+              "i0": 315,
+              "i1": 377,
               "eur0": 53.2,
               "eur1": 38.95,
               "marker": "2×",
@@ -897,59 +863,79 @@
     },
     "MRVL": {
       "hour": {
-        "hour": 0,
-        "n": 0,
-        "up": 0,
-        "down": 0,
-        "share": null,
-        "avgUp": null,
-        "avgDown": null
+        "hour": 12,
+        "n": 5,
+        "up": 3,
+        "down": 2,
+        "share": 60,
+        "avgUp": 0.69,
+        "avgDown": -0.22
       },
       "ranges": {
         "5 Min": {
-          "patternId": "fallend",
+          "patternId": "flagge",
           "lines": [
             {
-              "kind": "trend",
-              "i0": 0,
-              "i1": 36,
-              "eur0": 142.2037268847794,
-              "eur1": 135.8611379800854,
-              "marker": "fest",
+              "kind": "pattern",
+              "i0": 15,
+              "i1": 27,
+              "eur0": 130.6,
+              "eur1": 134.93,
+              "marker": "2×",
+              "n": null,
+              "bounce": null
+            },
+            {
+              "kind": "pattern",
+              "i0": 27,
+              "i1": 30,
+              "eur0": 135.19,
+              "eur1": 135.19,
+              "marker": "2×",
+              "n": null,
+              "bounce": null
+            },
+            {
+              "kind": "pattern",
+              "i0": 27,
+              "i1": 30,
+              "eur0": 134.82,
+              "eur1": 134.82,
+              "marker": "2×",
               "n": null,
               "bounce": null
             }
           ]
         },
         "15 Min": {
-          "patternId": "kopf-schulter",
+          "patternId": "flagge",
           "lines": [
             {
               "kind": "pattern",
-              "i0": 37,
-              "i1": 43,
-              "eur0": 140.14,
-              "eur1": 144.86,
+              "i0": 34,
+              "i1": 42,
+              "eur0": 130.04,
+              "eur1": 134.98,
               "marker": "2×",
               "n": null,
               "bounce": null
             },
             {
               "kind": "pattern",
-              "i0": 43,
-              "i1": 62,
-              "eur0": 144.86,
-              "eur1": 137.94,
+              "i0": 42,
+              "i1": 46,
+              "eur0": 135.76,
+              "eur1": 135.76,
               "marker": "2×",
               "n": null,
               "bounce": null
             },
             {
               "kind": "pattern",
-              "i0": 39,
-              "i1": 58,
-              "eur0": 138.5,
-              "eur1": 136.16,
+              "i0": 42,
+              "i1": 46,
+              "eur0": 134.48,
+              "eur1": 134.48,
               "marker": "2×",
               "n": null,
               "bounce": null
@@ -961,8 +947,8 @@
           "lines": [
             {
               "kind": "pattern",
-              "i0": 27,
-              "i1": 52,
+              "i0": 26,
+              "i1": 51,
               "eur0": 136.96,
               "eur1": 153,
               "marker": "2×",
@@ -971,8 +957,8 @@
             },
             {
               "kind": "pattern",
-              "i0": 52,
-              "i1": 59,
+              "i0": 51,
+              "i1": 58,
               "eur0": 153,
               "eur1": 140.32,
               "marker": "2×",
@@ -981,8 +967,8 @@
             },
             {
               "kind": "pattern",
-              "i0": 34,
-              "i1": 57,
+              "i0": 33,
+              "i1": 56,
               "eur0": 108.72,
               "eur1": 128,
               "marker": "2×",
@@ -992,15 +978,35 @@
           ]
         },
         "1T": {
-          "patternId": "fallend",
+          "patternId": "flagge",
           "lines": [
             {
-              "kind": "trend",
-              "i0": 0,
-              "i1": 36,
-              "eur0": 142.2037268847794,
-              "eur1": 135.8611379800854,
-              "marker": "fest",
+              "kind": "pattern",
+              "i0": 15,
+              "i1": 27,
+              "eur0": 130.6,
+              "eur1": 134.93,
+              "marker": "2×",
+              "n": null,
+              "bounce": null
+            },
+            {
+              "kind": "pattern",
+              "i0": 27,
+              "i1": 30,
+              "eur0": 135.19,
+              "eur1": 135.19,
+              "marker": "2×",
+              "n": null,
+              "bounce": null
+            },
+            {
+              "kind": "pattern",
+              "i0": 27,
+              "i1": 30,
+              "eur0": 134.82,
+              "eur1": 134.82,
+              "marker": "2×",
               "n": null,
               "bounce": null
             }
@@ -1011,9 +1017,9 @@
           "lines": [
             {
               "kind": "pattern",
-              "i0": 6,
-              "i1": 26,
-              "eur0": 140.48,
+              "i0": 9,
+              "i1": 17,
+              "eur0": 146.42,
               "eur1": 153,
               "marker": "2×",
               "n": null,
@@ -1021,19 +1027,19 @@
             },
             {
               "kind": "pattern",
-              "i0": 26,
-              "i1": 46,
+              "i0": 17,
+              "i1": 59,
               "eur0": 153,
-              "eur1": 140.32,
+              "eur1": 145,
               "marker": "2×",
               "n": null,
               "bounce": null
             },
             {
               "kind": "pattern",
-              "i0": 11,
-              "i1": 42,
-              "eur0": 129.4,
+              "i0": 13,
+              "i1": 33,
+              "eur0": 138.72,
               "eur1": 128,
               "marker": "2×",
               "n": null,
@@ -1042,24 +1048,24 @@
           ]
         },
         "1W": {
-          "patternId": "band",
+          "patternId": "doppelboden",
           "lines": [
-            {
-              "kind": "support",
-              "i0": 0,
-              "i1": 44,
-              "eur0": 138,
-              "eur1": 138,
-              "marker": "fest",
-              "n": 4,
-              "bounce": 4
-            },
             {
               "kind": "resistance",
               "i0": 0,
-              "i1": 44,
-              "eur0": 141.68,
-              "eur1": 141.68,
+              "i1": 38,
+              "eur0": 139.22,
+              "eur1": 139.22,
+              "marker": "fest",
+              "n": 4,
+              "bounce": 3
+            },
+            {
+              "kind": "support",
+              "i0": 0,
+              "i1": 38,
+              "eur0": 131.78,
+              "eur1": 131.78,
               "marker": "fest",
               "n": 3,
               "bounce": 2
@@ -1106,8 +1112,8 @@
           "lines": [
             {
               "kind": "pattern",
-              "i0": 31,
-              "i1": 84,
+              "i0": 30,
+              "i1": 83,
               "eur0": 190.36,
               "eur1": 267.35,
               "marker": "2×",
@@ -1116,8 +1122,8 @@
             },
             {
               "kind": "pattern",
-              "i0": 84,
-              "i1": 110,
+              "i0": 83,
+              "i1": 109,
               "eur0": 267.35,
               "eur1": 156.42,
               "marker": "2×",
@@ -1126,8 +1132,8 @@
             },
             {
               "kind": "pattern",
-              "i0": 36,
-              "i1": 106,
+              "i0": 35,
+              "i1": 105,
               "eur0": 140.16,
               "eur1": 121.6,
               "marker": "2×",
@@ -1141,8 +1147,8 @@
           "lines": [
             {
               "kind": "pattern",
-              "i0": 153,
-              "i1": 206,
+              "i0": 152,
+              "i1": 205,
               "eur0": 190.36,
               "eur1": 267.35,
               "marker": "2×",
@@ -1151,8 +1157,8 @@
             },
             {
               "kind": "pattern",
-              "i0": 206,
-              "i1": 232,
+              "i0": 205,
+              "i1": 231,
               "eur0": 267.35,
               "eur1": 156.42,
               "marker": "2×",
@@ -1161,8 +1167,8 @@
             },
             {
               "kind": "pattern",
-              "i0": 158,
-              "i1": 228,
+              "i0": 157,
+              "i1": 227,
               "eur0": 140.16,
               "eur1": 121.6,
               "marker": "2×",
@@ -1176,8 +1182,8 @@
           "lines": [
             {
               "kind": "pattern",
-              "i0": 327,
-              "i1": 345,
+              "i0": 325,
+              "i1": 343,
               "eur0": 215.3,
               "eur1": 267.35,
               "marker": "2×",
@@ -1186,8 +1192,8 @@
             },
             {
               "kind": "pattern",
-              "i0": 345,
-              "i1": 363,
+              "i0": 343,
+              "i1": 361,
               "eur0": 267.35,
               "eur1": 225.9,
               "marker": "2×",
@@ -1196,8 +1202,8 @@
             },
             {
               "kind": "pattern",
-              "i0": 328,
-              "i1": 357,
+              "i0": 326,
+              "i1": 355,
               "eur0": 185.88,
               "eur1": 197.78,
               "marker": "2×",
