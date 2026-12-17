@@ -547,8 +547,8 @@
       "id": "SPCX-2026-12-17",
       "symbol": "SPCX",
       "name": "SpaceX",
-      "changePct": 2.9,
-      "priceEur": 139.78,
+      "changePct": 3.28,
+      "priceEur": 140.3,
       "thresholdPct": 2,
       "direction": "up",
       "timestamp": "2026-12-17T09:35:05.255Z",
@@ -577,8 +577,8 @@
       "id": "MRVL-2026-12-17",
       "symbol": "MRVL",
       "name": "Marvell Technology",
-      "changePct": 7.74,
-      "priceEur": 154.5,
+      "changePct": 11.88,
+      "priceEur": 160.44,
       "thresholdPct": 2,
       "direction": "up",
       "timestamp": "2026-12-17T09:35:05.255Z",
@@ -600,6 +600,66 @@
         {
           "title": "Yahoo Finance MRVL",
           "url": "https://finance.yahoo.com/quote/MRVL"
+        }
+      ]
+    },
+    {
+      "id": "TSLA-2026-12-17",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "changePct": 3.98,
+      "priceEur": 351.75,
+      "thresholdPct": 2,
+      "direction": "up",
+      "timestamp": "2026-12-17T16:03:15.315Z",
+      "notified": false,
+      "example": false,
+      "sources": [
+        {
+          "title": "Alpaca Markets IEX TSLA",
+          "url": "https://data.alpaca.markets/v2/stocks/TSLA/snapshot?feed=iex"
+        },
+        {
+          "title": "Yahoo Finance TL0.DE",
+          "url": "https://finance.yahoo.com/quote/TL0.DE"
+        },
+        {
+          "title": "Yahoo Finance EURUSD=X",
+          "url": "https://finance.yahoo.com/quote/EURUSD=X"
+        },
+        {
+          "title": "Yahoo Finance TSLA",
+          "url": "https://finance.yahoo.com/quote/TSLA"
+        }
+      ]
+    },
+    {
+      "id": "RKLB-2026-12-17",
+      "symbol": "RKLB",
+      "name": "Rocket Lab",
+      "changePct": 2.55,
+      "priceEur": 52.2,
+      "thresholdPct": 2,
+      "direction": "up",
+      "timestamp": "2026-12-17T16:03:15.315Z",
+      "notified": false,
+      "example": false,
+      "sources": [
+        {
+          "title": "Alpaca Markets IEX RKLB",
+          "url": "https://data.alpaca.markets/v2/stocks/RKLB/snapshot?feed=iex"
+        },
+        {
+          "title": "Yahoo Finance 6RJ0.SG",
+          "url": "https://finance.yahoo.com/quote/6RJ0.SG"
+        },
+        {
+          "title": "Yahoo Finance EURUSD=X",
+          "url": "https://finance.yahoo.com/quote/EURUSD=X"
+        },
+        {
+          "title": "Yahoo Finance RKLB",
+          "url": "https://finance.yahoo.com/quote/RKLB"
         }
       ]
     }
