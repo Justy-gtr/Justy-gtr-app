@@ -177,9 +177,9 @@
   "asOf": "2026-12-16T06:00:00+01:00",
   "fx": {
     "pair": "EURUSD",
-    "rate": 1.0676,
+    "rate": 1.0679,
     "meaning": "USD je 1 EUR. Umrechnung: Preis_EUR = Preis_USD / rate.",
-    "asOf": "2026-12-17T01:00:43+01:00",
+    "asOf": "2026-12-17T06:29:44+01:00",
     "source": {
       "title": "Yahoo Finance EURUSD=X",
       "url": "https://finance.yahoo.com/quote/EURUSD=X"
@@ -334,7 +334,7 @@
         }
       ],
       "priceUsd": 123.06,
-      "priceEur": 114.55,
+      "priceEur": 114.37,
       "previousCloseUsd": 119.22,
       "changePct": 3.22,
       "eurMethod": "usd_div_eurusd",
@@ -362,7 +362,7 @@
         118.5,
         114.62,
         110.97,
-        114.55
+        114.37
       ],
       "asOf": "2026-12-16T06:00:00+01:00",
       "marketSource": {
@@ -519,7 +519,7 @@
         }
       ],
       "priceUsd": 201.48,
-      "priceEur": 187.54,
+      "priceEur": 187.26,
       "previousCloseUsd": 207.63,
       "changePct": -2.96,
       "eurMethod": "usd_div_eurusd",
@@ -547,7 +547,7 @@
         215.54,
         194.86,
         193.31,
-        187.54
+        187.26
       ],
       "asOf": "2026-12-16T06:00:00+01:00",
       "marketSource": {
@@ -704,7 +704,7 @@
         }
       ],
       "priceUsd": 159.1,
-      "priceEur": 148.09,
+      "priceEur": 147.87,
       "previousCloseUsd": 149.28,
       "changePct": 6.58,
       "eurMethod": "usd_div_eurusd",
@@ -732,7 +732,7 @@
         138.32,
         136.77,
         138.84,
-        148.09
+        147.87
       ],
       "asOf": "2026-12-16T06:00:00+01:00",
       "marketSource": {
@@ -882,7 +882,7 @@
           }
         ],
         "priceUsd": 801.03,
-        "priceEur": 745.61,
+        "priceEur": 744.48,
         "previousCloseUsd": 743.51,
         "changePct": 7.74,
         "eurMethod": "usd_div_eurusd",
@@ -910,7 +910,7 @@
           703.17,
           685.82,
           691.84,
-          745.61
+          744.48
         ],
         "asOf": "2026-12-16T06:00:00+01:00",
         "marketSource": {
@@ -1031,7 +1031,7 @@
           }
         ],
         "priceUsd": 217.44,
-        "priceEur": 202.4,
+        "priceEur": 202.09,
         "previousCloseUsd": 216.58,
         "changePct": 0.4,
         "eurMethod": "usd_div_eurusd",
@@ -1059,7 +1059,7 @@
           207.3,
           204.51,
           201.55,
-          202.4
+          202.09
         ],
         "asOf": "2026-12-16T06:00:00+01:00",
         "marketSource": {
@@ -1180,7 +1180,7 @@
           }
         ],
         "priceUsd": 107.12,
-        "priceEur": 99.71,
+        "priceEur": 99.56,
         "previousCloseUsd": 106.36,
         "changePct": 0.71,
         "eurMethod": "usd_div_eurusd",
@@ -1208,7 +1208,7 @@
           102.79,
           101.33,
           99.02,
-          99.71
+          99.56
         ],
         "asOf": "2026-12-16T06:00:00+01:00",
         "marketSource": {
