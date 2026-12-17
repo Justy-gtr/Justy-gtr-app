@@ -547,8 +547,8 @@
       "id": "SPCX-2026-12-17",
       "symbol": "SPCX",
       "name": "SpaceX",
-      "changePct": 3.28,
-      "priceEur": 140.3,
+      "changePct": 2.02,
+      "priceEur": 141.42,
       "thresholdPct": 2,
       "direction": "up",
       "timestamp": "2026-12-17T09:35:05.255Z",
@@ -560,8 +560,8 @@
           "url": "https://data.alpaca.markets/v2/stocks/SPCX/snapshot?feed=iex"
         },
         {
-          "title": "Yahoo Finance SPX.DE",
-          "url": "https://finance.yahoo.com/quote/SPX.DE"
+          "title": "Yahoo Finance SPX.SG",
+          "url": "https://finance.yahoo.com/quote/SPX.SG"
         },
         {
           "title": "Yahoo Finance EURUSD=X",
@@ -574,41 +574,11 @@
       ]
     },
     {
-      "id": "MRVL-2026-12-17",
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "changePct": 11.88,
-      "priceEur": 160.44,
-      "thresholdPct": 2,
-      "direction": "up",
-      "timestamp": "2026-12-17T09:35:05.255Z",
-      "notified": false,
-      "example": false,
-      "sources": [
-        {
-          "title": "Alpaca Markets IEX MRVL",
-          "url": "https://data.alpaca.markets/v2/stocks/MRVL/snapshot?feed=iex"
-        },
-        {
-          "title": "Yahoo Finance 9MW.DE",
-          "url": "https://finance.yahoo.com/quote/9MW.DE"
-        },
-        {
-          "title": "Yahoo Finance EURUSD=X",
-          "url": "https://finance.yahoo.com/quote/EURUSD=X"
-        },
-        {
-          "title": "Yahoo Finance MRVL",
-          "url": "https://finance.yahoo.com/quote/MRVL"
-        }
-      ]
-    },
-    {
       "id": "TSLA-2026-12-17",
       "symbol": "TSLA",
       "name": "Tesla",
-      "changePct": 3.98,
-      "priceEur": 351.75,
+      "changePct": 2.47,
+      "priceEur": 350.7,
       "thresholdPct": 2,
       "direction": "up",
       "timestamp": "2026-12-17T16:03:15.315Z",
@@ -620,8 +590,8 @@
           "url": "https://data.alpaca.markets/v2/stocks/TSLA/snapshot?feed=iex"
         },
         {
-          "title": "Yahoo Finance TL0.DE",
-          "url": "https://finance.yahoo.com/quote/TL0.DE"
+          "title": "Yahoo Finance TL0.SG",
+          "url": "https://finance.yahoo.com/quote/TL0.SG"
         },
         {
           "title": "Yahoo Finance EURUSD=X",
@@ -637,8 +607,8 @@
       "id": "RKLB-2026-12-17",
       "symbol": "RKLB",
       "name": "Rocket Lab",
-      "changePct": 2.55,
-      "priceEur": 52.2,
+      "changePct": 2.95,
+      "priceEur": 52.4,
       "thresholdPct": 2,
       "direction": "up",
       "timestamp": "2026-12-17T16:03:15.315Z",
