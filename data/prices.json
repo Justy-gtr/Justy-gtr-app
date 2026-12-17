@@ -1,11 +1,11 @@
 {
-  "asOf": "2026-12-16T18:05:05.636Z",
+  "asOf": "2026-12-17T00:00:31.054Z",
   "example": false,
   "fx": {
     "pair": "EURUSD",
-    "rate": 1.0668,
+    "rate": 1.0675,
     "meaning": "USD je 1 EUR. Umrechnung: Preis_EUR = Preis_USD / rate.",
-    "asOf": "2026-12-16T18:05:05.636Z",
+    "asOf": "2026-12-17T00:00:31.054Z",
     "source": {
       "title": "Yahoo Finance EURUSD=X",
       "url": "https://finance.yahoo.com/quote/EURUSD=X"
@@ -21,52 +21,52 @@
       "example": false,
       "narrativeExample": false,
       "stale": false,
-      "priceEur": 137.76,
-      "priceUsd": 147.06,
-      "previousCloseEur": 138.58,
-      "changeEur": -0.82,
-      "changePct": -0.59,
-      "dayHighEur": 141.18,
-      "dayLowEur": 135.2,
+      "priceEur": 135.84,
+      "priceUsd": 147.13,
+      "previousCloseEur": 136.44,
+      "changeEur": -0.6,
+      "changePct": -0.44,
+      "dayHighEur": 141.46,
+      "dayLowEur": 135.12,
       "eurMethod": "direct_eur",
-      "eurVenue": "Stuttgart",
-      "eurSymbol": "SPX.SG",
+      "eurVenue": "Xetra",
+      "eurSymbol": "SPX.DE",
       "usdSymbol": "SPCX",
-      "intradayMethod": "direct_eur_plus_us",
-      "fxRate": 1.0668,
+      "intradayMethod": "direct_eur",
+      "fxRate": 1.0675,
       "sparkline": [
         139.3,
-        139.4,
         139.6,
-        140,
-        139.92,
-        140.14,
-        140.2,
-        140.4,
+        139.6,
+        140.02,
         140.14,
         140.12,
-        140.74,
-        141,
-        141.28,
-        141.22,
-        140.56,
-        140.68,
-        140.82,
-        139.68,
+        140.16,
+        140.28,
+        140.32,
         140.14,
-        138.64,
-        139.46,
-        140.26,
-        139.2,
-        137.5,
-        135.7,
-        136,
-        136.2,
-        136.34,
+        140.72,
+        141.02,
+        141.2,
+        140.78,
+        140.52,
+        140.9,
+        140.06,
+        140.5,
+        139.24,
+        138.82,
+        140.06,
+        139.82,
+        137.92,
+        136.3,
+        135.5,
+        136.22,
+        136.48,
         137.26,
-        137.75,
-        137.66,
-        137.88
+        138.68,
+        139.14,
+        138.6,
+        138.34
       ],
       "history": {
         "intraday": [
@@ -971,11 +971,6 @@
             "session": "regular"
           },
           {
-            "t": "2026-12-16T17:06:21.000Z",
-            "eur": 135.68,
-            "session": "regular"
-          },
-          {
             "t": "2026-12-16T17:18:00.000Z",
             "eur": 136.9,
             "session": "regular"
@@ -1001,98 +996,123 @@
             "session": "regular"
           },
           {
-            "t": "2026-12-16T17:49:25.000Z",
+            "t": "2026-12-16T17:49:00.000Z",
             "eur": 137.76,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:50:00.000Z",
-            "eur": 137.79,
-            "usd": 146.99,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:51:00.000Z",
-            "eur": 137.75,
-            "usd": 146.95,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:52:00.000Z",
-            "eur": 137.8,
-            "usd": 147,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:53:00.000Z",
-            "eur": 137.68,
-            "usd": 146.87,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:54:00.000Z",
-            "eur": 137.65,
-            "usd": 146.84,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:55:00.000Z",
-            "eur": 137.68,
-            "usd": 146.87,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:56:00.000Z",
-            "eur": 137.62,
-            "usd": 146.81,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:57:00.000Z",
-            "eur": 137.67,
-            "usd": 146.86,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:58:00.000Z",
-            "eur": 137.66,
-            "usd": 146.85,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:59:00.000Z",
-            "eur": 137.71,
-            "usd": 146.91,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T18:00:00.000Z",
-            "eur": 137.77,
-            "usd": 146.97,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T18:01:00.000Z",
-            "eur": 137.76,
-            "usd": 146.97,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T18:02:00.000Z",
-            "eur": 137.68,
-            "usd": 146.87,
             "session": "regular"
           },
           {
             "t": "2026-12-16T18:03:00.000Z",
-            "eur": 137.8,
-            "usd": 147,
+            "eur": 137.62,
             "session": "regular"
           },
           {
-            "t": "2026-12-16T18:04:00.000Z",
-            "eur": 137.88,
-            "usd": 147.09,
+            "t": "2026-12-16T18:17:00.000Z",
+            "eur": 138.14,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T18:31:00.000Z",
+            "eur": 138.68,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T18:32:00.000Z",
+            "eur": 138.46,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T18:37:00.000Z",
+            "eur": 138.7,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T18:48:00.000Z",
+            "eur": 139.52,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T19:02:00.000Z",
+            "eur": 139.6,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T19:15:00.000Z",
+            "eur": 139.56,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T19:17:00.000Z",
+            "eur": 139.18,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T19:19:00.000Z",
+            "eur": 139.14,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T19:26:00.000Z",
+            "eur": 138.86,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T19:31:00.000Z",
+            "eur": 138.76,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T19:49:00.000Z",
+            "eur": 138.9,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:03:00.000Z",
+            "eur": 138.62,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:11:00.000Z",
+            "eur": 138.48,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:17:00.000Z",
+            "eur": 138.6,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:32:00.000Z",
+            "eur": 139.3,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:34:00.000Z",
+            "eur": 139.6,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:44:00.000Z",
+            "eur": 139.06,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:46:00.000Z",
+            "eur": 138.9,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:51:00.000Z",
+            "eur": 138.48,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:56:00.000Z",
+            "eur": 138.62,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:59:00.000Z",
+            "eur": 138.34,
             "session": "regular"
           }
         ],
@@ -3463,7 +3483,7 @@
             "open": 135.84,
             "high": 135.84,
             "low": 135.84,
-            "session": "post"
+            "session": "regular"
           }
         ],
         "4H": [
@@ -5386,13 +5406,6 @@
             "open": 136.58,
             "high": 139.26,
             "low": 135.5
-          },
-          {
-            "t": "2026-12-16T08:00:00.000Z",
-            "eur": 135.84,
-            "open": 139.86,
-            "high": 141.46,
-            "low": 135.12
           }
         ],
         "6M": [
@@ -5976,13 +5989,6 @@
             "open": 136.58,
             "high": 139.26,
             "low": 135.5
-          },
-          {
-            "t": "2026-12-16T08:00:00.000Z",
-            "eur": 135.84,
-            "open": 139.86,
-            "high": 141.46,
-            "low": 135.12
           }
         ],
         "1Y": [
@@ -6566,13 +6572,6 @@
             "open": 136.58,
             "high": 139.26,
             "low": 135.5
-          },
-          {
-            "t": "2026-12-16T08:00:00.000Z",
-            "eur": 135.84,
-            "open": 139.86,
-            "high": 141.46,
-            "low": 135.12
           }
         ],
         "5Y": [
@@ -6753,8 +6752,8 @@
           "url": "https://data.alpaca.markets/v2/stocks/SPCX/snapshot?feed=iex"
         },
         {
-          "title": "Yahoo Finance SPX.SG",
-          "url": "https://finance.yahoo.com/quote/SPX.SG"
+          "title": "Yahoo Finance SPX.DE",
+          "url": "https://finance.yahoo.com/quote/SPX.DE"
         },
         {
           "title": "Yahoo Finance EURUSD=X",
@@ -6766,11 +6765,11 @@
         }
       ],
       "fetchError": null,
-      "overnightPhase": "us",
-      "overnightEur": 137.85,
-      "overnightHighEur": 141.54,
-      "overnightLowEur": 135.3,
-      "overnightAsOf": "2026-12-16T18:05:02.000Z",
+      "overnightPhase": "nachhandel",
+      "overnightEur": 139.49,
+      "overnightHighEur": 139.49,
+      "overnightLowEur": 139.49,
+      "overnightAsOf": "2026-12-15T21:03:00.000Z",
       "source": "alpaca-iex"
     },
     {
@@ -6782,52 +6781,52 @@
       "example": false,
       "narrativeExample": false,
       "stale": false,
-      "priceEur": 339,
-      "priceUsd": 362.03,
-      "previousCloseEur": 340.75,
-      "changeEur": -1.75,
-      "changePct": -0.51,
-      "dayHighEur": 349,
-      "dayLowEur": 337.05,
+      "priceEur": 338.3,
+      "priceUsd": 363.5,
+      "previousCloseEur": 337.9,
+      "changeEur": 0.4,
+      "changePct": 0.12,
+      "dayHighEur": 348.55,
+      "dayLowEur": 336.15,
       "eurMethod": "direct_eur",
-      "eurVenue": "Stuttgart",
-      "eurSymbol": "TL0.SG",
+      "eurVenue": "Xetra",
+      "eurSymbol": "TL0.DE",
       "usdSymbol": "TSLA",
       "intradayMethod": "direct_eur_plus_us",
-      "fxRate": 1.0668,
+      "fxRate": 1.0675,
       "sparkline": [
         347.1,
-        346.4,
-        346.3,
-        347.6,
-        348.1,
+        346.15,
+        346.65,
         348,
-        346.25,
-        347,
+        348.15,
+        346.7,
+        346.8,
         346.45,
         346.6,
         347.1,
         346.6,
-        346.9,
+        346.75,
         346.4,
-        346.8,
-        345.85,
-        347.1,
+        346.25,
+        346.6,
+        347.55,
         347.35,
-        340.5,
-        342.1,
-        339.4,
+        343.6,
+        339.25,
         341.8,
         339.7,
-        336.4,
-        338.4,
-        338.3,
-        340.45,
-        339.35,
-        339.55,
-        339.36,
-        338.9,
-        339.52
+        336.15,
+        337.85,
+        338.1,
+        340.4,
+        339.3,
+        340.55,
+        345.55,
+        343.7,
+        344.5,
+        342.3,
+        340.37
       ],
       "history": {
         "intraday": [
@@ -7767,153 +7766,243 @@
             "session": "regular"
           },
           {
-            "t": "2026-12-16T17:40:05.000Z",
+            "t": "2026-12-16T17:40:00.000Z",
             "eur": 339,
             "session": "regular"
           },
           {
-            "t": "2026-12-16T17:41:00.000Z",
-            "eur": 339.01,
-            "usd": 361.65,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:42:00.000Z",
-            "eur": 339.11,
-            "usd": 361.76,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:43:00.000Z",
-            "eur": 339.18,
-            "usd": 361.83,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:44:00.000Z",
-            "eur": 339.55,
-            "usd": 362.22,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:45:00.000Z",
-            "eur": 339.76,
-            "usd": 362.45,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:46:00.000Z",
-            "eur": 339.62,
-            "usd": 362.3,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:47:00.000Z",
-            "eur": 339.86,
-            "usd": 362.56,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:48:00.000Z",
-            "eur": 339.59,
-            "usd": 362.27,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:49:00.000Z",
-            "eur": 339.41,
-            "usd": 362.08,
-            "session": "regular"
-          },
-          {
             "t": "2026-12-16T17:50:00.000Z",
-            "eur": 339.36,
-            "usd": 362.02,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:51:00.000Z",
-            "eur": 339.28,
-            "usd": 361.94,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:52:00.000Z",
-            "eur": 339.21,
-            "usd": 361.86,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:53:00.000Z",
-            "eur": 339.44,
-            "usd": 362.11,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:54:00.000Z",
-            "eur": 339.28,
-            "usd": 361.94,
+            "eur": 339.3,
             "session": "regular"
           },
           {
             "t": "2026-12-16T17:55:00.000Z",
-            "eur": 339.12,
-            "usd": 361.77,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:56:00.000Z",
-            "eur": 338.99,
-            "usd": 361.63,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:57:00.000Z",
-            "eur": 338.9,
-            "usd": 361.53,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:58:00.000Z",
-            "eur": 338.97,
-            "usd": 361.61,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:59:00.000Z",
-            "eur": 339.4,
-            "usd": 362.06,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T18:00:00.000Z",
-            "eur": 339.34,
-            "usd": 362.01,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T18:01:00.000Z",
-            "eur": 339.32,
-            "usd": 361.98,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T18:02:00.000Z",
-            "eur": 339.37,
-            "usd": 362.03,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T18:03:00.000Z",
-            "eur": 339.45,
-            "usd": 362.12,
+            "eur": 339.3,
             "session": "regular"
           },
           {
             "t": "2026-12-16T18:04:00.000Z",
-            "eur": 339.52,
-            "usd": 362.19,
+            "eur": 339.7,
             "session": "regular"
+          },
+          {
+            "t": "2026-12-16T18:05:00.000Z",
+            "eur": 339.55,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T18:10:00.000Z",
+            "eur": 339.8,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T18:18:00.000Z",
+            "eur": 339.75,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T18:20:00.000Z",
+            "eur": 339.7,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T18:23:00.000Z",
+            "eur": 340.55,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T18:25:00.000Z",
+            "eur": 340.5,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T18:33:00.000Z",
+            "eur": 341.1,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T18:35:00.000Z",
+            "eur": 340.75,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T18:40:00.000Z",
+            "eur": 342.5,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T18:50:00.000Z",
+            "eur": 344.9,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T18:55:00.000Z",
+            "eur": 344.6,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T19:03:00.000Z",
+            "eur": 345.35,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T19:10:00.000Z",
+            "eur": 345.55,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T19:11:00.000Z",
+            "eur": 346.25,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T19:18:00.000Z",
+            "eur": 344.8,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T19:20:00.000Z",
+            "eur": 344.7,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T19:25:00.000Z",
+            "eur": 344.8,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T19:32:00.000Z",
+            "eur": 344.15,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T19:35:00.000Z",
+            "eur": 344.05,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T19:40:00.000Z",
+            "eur": 343.7,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T19:50:00.000Z",
+            "eur": 344.1,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T19:55:00.000Z",
+            "eur": 343.7,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T19:56:00.000Z",
+            "eur": 343.35,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:04:00.000Z",
+            "eur": 345.25,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:05:00.000Z",
+            "eur": 345.4,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:10:00.000Z",
+            "eur": 344.75,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:14:00.000Z",
+            "eur": 344.1,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:18:00.000Z",
+            "eur": 344.5,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:19:00.000Z",
+            "eur": 344.5,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:20:00.000Z",
+            "eur": 344.35,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:25:00.000Z",
+            "eur": 344.2,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:33:00.000Z",
+            "eur": 343.1,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:35:00.000Z",
+            "eur": 343.4,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:40:00.000Z",
+            "eur": 342.75,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:47:00.000Z",
+            "eur": 342.3,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:50:00.000Z",
+            "eur": 342.3,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:55:00.000Z",
+            "eur": 343.05,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:56:00.000Z",
+            "eur": 342.65,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:58:00.000Z",
+            "eur": 342.25,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:59:00.000Z",
+            "eur": 338.35,
+            "usd": 363.5,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T21:41:00.000Z",
+            "eur": 339.75,
+            "usd": 365,
+            "session": "post"
+          },
+          {
+            "t": "2026-12-16T21:48:00.000Z",
+            "eur": 340.2,
+            "usd": 365.48,
+            "session": "post"
+          },
+          {
+            "t": "2026-12-16T21:53:00.000Z",
+            "eur": 340.37,
+            "usd": 365.67,
+            "session": "post"
           }
         ],
         "5m": [
@@ -10430,7 +10519,7 @@
             "open": 338.3,
             "high": 338.3,
             "low": 338.3,
-            "session": "post"
+            "session": "regular"
           }
         ],
         "4H": [
@@ -15853,13 +15942,6 @@
             "open": 340.55,
             "high": 352.25,
             "low": 339
-          },
-          {
-            "t": "2026-12-16T08:00:00.000Z",
-            "eur": 338.3,
-            "open": 346.3,
-            "high": 348.55,
-            "low": 336.15
           }
         ],
         "6M": [
@@ -16779,13 +16861,6 @@
             "open": 340.55,
             "high": 352.25,
             "low": 339
-          },
-          {
-            "t": "2026-12-16T08:00:00.000Z",
-            "eur": 338.3,
-            "open": 346.3,
-            "high": 348.55,
-            "low": 336.15
           }
         ],
         "1Y": [
@@ -18559,13 +18634,6 @@
             "open": 340.55,
             "high": 352.25,
             "low": 339
-          },
-          {
-            "t": "2026-12-16T08:00:00.000Z",
-            "eur": 338.3,
-            "open": 346.3,
-            "high": 348.55,
-            "low": 336.15
           }
         ],
         "5Y": [
@@ -20450,8 +20518,8 @@
           "url": "https://data.alpaca.markets/v2/stocks/TSLA/snapshot?feed=iex"
         },
         {
-          "title": "Yahoo Finance TL0.SG",
-          "url": "https://finance.yahoo.com/quote/TL0.SG"
+          "title": "Yahoo Finance TL0.DE",
+          "url": "https://finance.yahoo.com/quote/TL0.DE"
         },
         {
           "title": "Yahoo Finance EURUSD=X",
@@ -20463,11 +20531,11 @@
         }
       ],
       "fetchError": null,
-      "overnightPhase": "us",
-      "overnightEur": 339.36,
-      "overnightHighEur": 348.18,
-      "overnightLowEur": 336.57,
-      "overnightAsOf": "2026-12-16T18:05:02.000Z",
+      "overnightPhase": "nachhandel",
+      "overnightEur": 342.55,
+      "overnightHighEur": 342.86,
+      "overnightLowEur": 341.92,
+      "overnightAsOf": "2026-12-16T21:53:00.000Z",
       "source": "alpaca-iex"
     },
     {
@@ -20479,62 +20547,57 @@
       "example": false,
       "narrativeExample": false,
       "stale": false,
-      "priceEur": 47.45,
-      "priceUsd": 50.83,
-      "previousCloseEur": 53,
-      "changeEur": -5.55,
-      "changePct": -10.47,
-      "dayHighEur": 53.7,
-      "dayLowEur": 47.45,
+      "priceEur": 49.5,
+      "priceUsd": 53.79,
+      "previousCloseEur": 53.7,
+      "changeEur": -4.2,
+      "changePct": -7.82,
+      "dayHighEur": 53.5,
+      "dayLowEur": 49.5,
       "eurMethod": "direct_eur",
-      "eurVenue": "Stuttgart",
-      "eurSymbol": "6RJ0.SG",
+      "eurVenue": "Frankfurt",
+      "eurSymbol": "6RJ0.F",
       "usdSymbol": "RKLB",
       "intradayMethod": "direct_eur_plus_us",
-      "fxRate": 1.0668,
+      "fxRate": 1.0675,
       "sparkline": [
         53.2,
         53.2,
         53.2,
         53.2,
-        53.4,
-        53.7,
+        53.6,
+        53.6,
+        53.5,
         53.7,
         53.6,
         53.3,
-        53,
+        53.1,
+        53.3,
         52.9,
-        53.4,
+        53.3,
         53.5,
         53.2,
-        53.4,
+        53.3,
+        50,
         50.5,
-        49.5,
+        48.6,
         47.9,
         48.4,
-        47.5,
-        47.52,
-        47.56,
-        47.46,
+        48.4,
+        47.45,
         47.65,
-        47.93,
-        47.83,
-        47.6,
-        47.58,
-        47.44,
-        47.46,
-        47.6,
-        47.68
+        48.1,
+        49.65,
+        50.5,
+        51.5,
+        50.8,
+        50.3,
+        50.06
       ],
       "history": {
         "intraday": [
           {
             "t": "2026-12-16T07:02:00.000Z",
-            "eur": 53.2,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T07:02:02.000Z",
             "eur": 53.2,
             "session": "regular"
           },
@@ -20744,11 +20807,6 @@
             "session": "regular"
           },
           {
-            "t": "2026-12-16T15:44:43.000Z",
-            "eur": 49.5,
-            "session": "regular"
-          },
-          {
             "t": "2026-12-16T15:46:00.000Z",
             "eur": 48.6,
             "session": "regular"
@@ -20794,188 +20852,96 @@
             "session": "regular"
           },
           {
-            "t": "2026-12-16T17:34:43.000Z",
-            "eur": 47.45,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:35:00.000Z",
-            "eur": 47.52,
-            "usd": 50.7,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:36:00.000Z",
-            "eur": 47.62,
-            "usd": 50.81,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:37:00.000Z",
-            "eur": 47.56,
-            "usd": 50.74,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:38:00.000Z",
-            "eur": 47.57,
-            "usd": 50.75,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:39:00.000Z",
-            "eur": 47.64,
-            "usd": 50.82,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:40:00.000Z",
-            "eur": 47.46,
-            "usd": 50.63,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:41:00.000Z",
-            "eur": 47.54,
-            "usd": 50.71,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:42:00.000Z",
-            "eur": 47.55,
-            "usd": 50.73,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:43:00.000Z",
-            "eur": 47.65,
-            "usd": 50.83,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:44:00.000Z",
-            "eur": 47.83,
-            "usd": 51.02,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:45:00.000Z",
-            "eur": 47.93,
-            "usd": 51.13,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:46:00.000Z",
-            "eur": 47.84,
-            "usd": 51.04,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:47:00.000Z",
-            "eur": 47.85,
-            "usd": 51.05,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:48:00.000Z",
-            "eur": 47.83,
-            "usd": 51.02,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:49:00.000Z",
-            "eur": 47.6,
-            "usd": 50.78,
-            "session": "regular"
-          },
-          {
             "t": "2026-12-16T17:50:00.000Z",
-            "eur": 47.54,
-            "usd": 50.71,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:51:00.000Z",
-            "eur": 47.6,
-            "usd": 50.78,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:52:00.000Z",
-            "eur": 47.55,
-            "usd": 50.73,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:53:00.000Z",
-            "eur": 47.58,
-            "usd": 50.76,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:54:00.000Z",
-            "eur": 47.56,
-            "usd": 50.74,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:55:00.000Z",
-            "eur": 47.52,
-            "usd": 50.69,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:56:00.000Z",
-            "eur": 47.44,
-            "usd": 50.61,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:57:00.000Z",
             "eur": 47.5,
-            "usd": 50.67,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:58:00.000Z",
-            "eur": 47.58,
-            "usd": 50.76,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:59:00.000Z",
-            "eur": 47.46,
-            "usd": 50.63,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T18:00:00.000Z",
-            "eur": 47.56,
-            "usd": 50.74,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T18:01:00.000Z",
-            "eur": 47.6,
-            "usd": 50.78,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T18:02:00.000Z",
-            "eur": 47.55,
-            "usd": 50.73,
             "session": "regular"
           },
           {
             "t": "2026-12-16T18:03:00.000Z",
-            "eur": 47.48,
-            "usd": 50.65,
+            "eur": 47.45,
             "session": "regular"
           },
           {
-            "t": "2026-12-16T18:04:00.000Z",
-            "eur": 47.68,
-            "usd": 50.86,
+            "t": "2026-12-16T18:18:00.000Z",
+            "eur": 47.65,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T18:24:00.000Z",
+            "eur": 47.85,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T18:33:00.000Z",
+            "eur": 48.1,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T18:49:00.000Z",
+            "eur": 49.5,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T19:02:00.000Z",
+            "eur": 49.65,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T19:18:00.000Z",
+            "eur": 50,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T19:32:00.000Z",
+            "eur": 50.5,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T19:49:00.000Z",
+            "eur": 51.4,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:04:00.000Z",
+            "eur": 51.5,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:17:00.000Z",
+            "eur": 51.1,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:33:00.000Z",
+            "eur": 51.2,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:47:00.000Z",
+            "eur": 50.8,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:56:00.000Z",
+            "eur": 50.9,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:57:00.000Z",
+            "eur": 50.3,
+            "usd": 54.04,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:58:00.000Z",
+            "eur": 50.16,
+            "usd": 53.89,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:59:00.000Z",
+            "eur": 50.06,
+            "usd": 53.79,
             "session": "regular"
           }
         ],
@@ -21108,13 +21074,6 @@
           },
           {
             "t": "2026-12-16T15:40:00.000Z",
-            "eur": 49.5,
-            "open": 49.5,
-            "high": 49.5,
-            "low": 49.5
-          },
-          {
-            "t": "2026-12-16T15:44:43.000Z",
             "eur": 49.5,
             "open": 49.5,
             "high": 49.5,
@@ -21428,14 +21387,6 @@
           },
           {
             "t": "2026-12-16T15:00:00.000Z",
-            "eur": 49.5,
-            "open": 49.5,
-            "high": 49.5,
-            "low": 49.5,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T15:44:43.000Z",
             "eur": 49.5,
             "open": 49.5,
             "high": 49.5,
@@ -27962,13 +27913,6 @@
             "open": 52.9,
             "high": 57.3,
             "low": 52.7
-          },
-          {
-            "t": "2026-12-16T07:00:00.000Z",
-            "eur": 49.5,
-            "open": 53.4,
-            "high": 53.5,
-            "low": 49.5
           }
         ],
         "6M": [
@@ -28888,13 +28832,6 @@
             "open": 52.9,
             "high": 57.3,
             "low": 52.7
-          },
-          {
-            "t": "2026-12-16T07:00:00.000Z",
-            "eur": 49.5,
-            "open": 53.4,
-            "high": 53.5,
-            "low": 49.5
           }
         ],
         "1Y": [
@@ -30668,13 +30605,6 @@
             "open": 52.9,
             "high": 57.3,
             "low": 52.7
-          },
-          {
-            "t": "2026-12-16T07:00:00.000Z",
-            "eur": 49.5,
-            "open": 53.4,
-            "high": 53.5,
-            "low": 49.5
           }
         ],
         "5Y": [
@@ -31719,8 +31649,8 @@
           "url": "https://data.alpaca.markets/v2/stocks/RKLB/snapshot?feed=iex"
         },
         {
-          "title": "Yahoo Finance 6RJ0.SG",
-          "url": "https://finance.yahoo.com/quote/6RJ0.SG"
+          "title": "Yahoo Finance 6RJ0.F",
+          "url": "https://finance.yahoo.com/quote/6RJ0.F"
         },
         {
           "title": "Yahoo Finance EURUSD=X",
@@ -31732,11 +31662,11 @@
         }
       ],
       "fetchError": null,
-      "overnightPhase": null,
-      "overnightEur": null,
-      "overnightHighEur": null,
-      "overnightLowEur": null,
-      "overnightAsOf": null,
+      "overnightPhase": "nachhandel",
+      "overnightEur": 52.62,
+      "overnightHighEur": 53.42,
+      "overnightLowEur": 52.62,
+      "overnightAsOf": "2026-12-15T21:52:00.000Z",
       "source": "alpaca-iex"
     },
     {
@@ -31745,58 +31675,58 @@
       "role": "Halbleiter",
       "venue": "Nasdaq",
       "currency": "EUR",
-      "priceEur": 145.4,
-      "priceUsd": 154.56,
-      "previousCloseEur": 139.74,
-      "changeEur": 5.66,
-      "changePct": 4.05,
-      "dayHighEur": 147.4,
-      "dayLowEur": 142,
-      "overnightPhase": "us",
-      "overnightEur": 144.88,
-      "overnightHighEur": 148.9,
-      "overnightLowEur": 142.33,
-      "overnightAsOf": "2026-12-16T18:04:55.000Z",
+      "priceEur": 143.4,
+      "priceUsd": 159.1,
+      "previousCloseEur": 144.02,
+      "changeEur": -0.62,
+      "changePct": -0.43,
+      "dayHighEur": 148.22,
+      "dayLowEur": 142.36,
+      "overnightPhase": "nachhandel",
+      "overnightEur": 140.4,
+      "overnightHighEur": 140.48,
+      "overnightLowEur": 140.4,
+      "overnightAsOf": "2026-12-15T21:47:00.000Z",
       "eurMethod": "direct_eur",
-      "eurVenue": "Stuttgart",
-      "eurSymbol": "9MW.SG",
+      "eurVenue": "Xetra",
+      "eurSymbol": "9MW.DE",
       "usdSymbol": "MRVL",
       "source": "alpaca-iex",
       "intradayMethod": "direct_eur_plus_us",
-      "fxRate": 1.0668,
+      "fxRate": 1.0675,
       "sparkline": [
         142.34,
         142.52,
-        142.74,
-        144.02,
+        143.18,
+        143.72,
         143.32,
-        142.8,
-        143.3,
-        143.7,
-        145.52,
-        146.14,
-        145.8,
-        146.5,
-        146.24,
-        146.24,
-        146.68,
-        146.48,
-        146.62,
-        147.6,
-        147.38,
-        144.7,
-        144.14,
+        142.86,
+        143.84,
         144.72,
-        145.64,
+        145.72,
+        145.4,
+        145.86,
+        146.34,
+        146.02,
+        146.52,
+        146.46,
+        146.68,
+        147.9,
+        147.36,
+        144.84,
+        143.8,
+        144.7,
+        146.04,
         145.52,
         144.88,
         142.56,
-        143.34,
-        143.34,
-        145.7,
-        145.13,
-        144.94,
-        144.88
+        143.36,
+        143.06,
+        144.68,
+        146.88,
+        148.02,
+        149.96,
+        148.1
       ],
       "history": {
         "intraday": [
@@ -32596,11 +32526,6 @@
             "session": "regular"
           },
           {
-            "t": "2026-12-16T16:32:35.000Z",
-            "eur": 143.38,
-            "session": "regular"
-          },
-          {
             "t": "2026-12-16T16:47:00.000Z",
             "eur": 145.7,
             "session": "regular"
@@ -32621,86 +32546,121 @@
             "session": "regular"
           },
           {
-            "t": "2026-12-16T17:48:19.000Z",
+            "t": "2026-12-16T17:48:00.000Z",
             "eur": 145.4,
             "session": "regular"
           },
           {
-            "t": "2026-12-16T17:49:00.000Z",
-            "eur": 145.3,
-            "usd": 155,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:51:00.000Z",
-            "eur": 145.13,
-            "usd": 154.82,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:52:00.000Z",
-            "eur": 145.35,
-            "usd": 155.06,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:53:00.000Z",
-            "eur": 145.24,
-            "usd": 154.94,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:54:00.000Z",
-            "eur": 145.2,
-            "usd": 154.9,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:56:00.000Z",
-            "eur": 145.1,
-            "usd": 154.79,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:57:00.000Z",
-            "eur": 144.94,
-            "usd": 154.62,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:58:00.000Z",
-            "eur": 145.1,
-            "usd": 154.79,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T17:59:00.000Z",
-            "eur": 145.18,
-            "usd": 154.88,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T18:00:00.000Z",
-            "eur": 145,
-            "usd": 154.68,
-            "session": "regular"
-          },
-          {
-            "t": "2026-12-16T18:01:00.000Z",
-            "eur": 144.71,
-            "usd": 154.38,
-            "session": "regular"
-          },
-          {
             "t": "2026-12-16T18:02:00.000Z",
-            "eur": 144.58,
-            "usd": 154.24,
+            "eur": 144.48,
             "session": "regular"
           },
           {
-            "t": "2026-12-16T18:04:00.000Z",
-            "eur": 144.88,
-            "usd": 154.56,
+            "t": "2026-12-16T18:17:00.000Z",
+            "eur": 144.98,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T18:32:00.000Z",
+            "eur": 145.74,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T18:44:00.000Z",
+            "eur": 146.88,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T18:47:00.000Z",
+            "eur": 147.32,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T18:51:00.000Z",
+            "eur": 148.26,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T18:52:00.000Z",
+            "eur": 148.26,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T19:01:00.000Z",
+            "eur": 148.12,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T19:17:00.000Z",
+            "eur": 148.16,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T19:31:00.000Z",
+            "eur": 148.02,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T19:47:00.000Z",
+            "eur": 147.8,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T19:57:00.000Z",
+            "eur": 148.42,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:02:00.000Z",
+            "eur": 149.16,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:17:00.000Z",
+            "eur": 150,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:19:00.000Z",
+            "eur": 149.86,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:32:00.000Z",
+            "eur": 149.96,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:36:00.000Z",
+            "eur": 150,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:46:00.000Z",
+            "eur": 150.38,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:56:00.000Z",
+            "eur": 150.42,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:57:00.000Z",
+            "eur": 149.13,
+            "usd": 160.21,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:58:00.000Z",
+            "eur": 148.95,
+            "usd": 160.03,
+            "session": "regular"
+          },
+          {
+            "t": "2026-12-16T20:59:00.000Z",
+            "eur": 148.1,
+            "usd": 159.1,
             "session": "regular"
           }
         ],
@@ -34741,7 +34701,7 @@
             "open": 143.4,
             "high": 143.4,
             "low": 143.4,
-            "session": "post"
+            "session": "regular"
           }
         ],
         "4H": [
@@ -40136,13 +40096,6 @@
             "open": 141.06,
             "high": 144.18,
             "low": 139.12
-          },
-          {
-            "t": "2026-12-16T08:00:00.000Z",
-            "eur": 143.4,
-            "open": 142.7,
-            "high": 148.22,
-            "low": 142.36
           }
         ],
         "6M": [
@@ -41062,13 +41015,6 @@
             "open": 141.06,
             "high": 144.18,
             "low": 139.12
-          },
-          {
-            "t": "2026-12-16T08:00:00.000Z",
-            "eur": 143.4,
-            "open": 142.7,
-            "high": 148.22,
-            "low": 142.36
           }
         ],
         "1Y": [
@@ -42842,13 +42788,6 @@
             "open": 141.06,
             "high": 144.18,
             "low": 139.12
-          },
-          {
-            "t": "2026-12-16T08:00:00.000Z",
-            "eur": 143.4,
-            "open": 142.7,
-            "high": 148.22,
-            "low": 142.36
           }
         ],
         "5Y": [
@@ -43949,8 +43888,8 @@
           "url": "https://data.alpaca.markets/v2/stocks/MRVL/snapshot?feed=iex"
         },
         {
-          "title": "Yahoo Finance 9MW.SG",
-          "url": "https://finance.yahoo.com/quote/9MW.SG"
+          "title": "Yahoo Finance 9MW.DE",
+          "url": "https://finance.yahoo.com/quote/9MW.DE"
         },
         {
           "title": "Yahoo Finance EURUSD=X",
