@@ -1,11 +1,11 @@
 {
-  "asOf": "2026-12-18T01:05:36.190Z",
+  "asOf": "2026-12-18T04:55:31.872Z",
   "example": false,
   "fx": {
     "pair": "EURUSD",
-    "rate": 1.0738,
+    "rate": 1.0732,
     "meaning": "USD je 1 EUR. Umrechnung: Preis_EUR = Preis_USD / rate.",
-    "asOf": "2026-12-18T01:05:36.190Z",
+    "asOf": "2026-12-18T04:55:31.872Z",
     "source": {
       "title": "Yahoo Finance EURUSD=X",
       "url": "https://finance.yahoo.com/quote/EURUSD=X"
@@ -33,7 +33,7 @@
       "eurSymbol": "SPX.DE",
       "usdSymbol": "SPCX",
       "intradayMethod": "direct_eur_plus_us",
-      "fxRate": 1.0738,
+      "fxRate": 1.0732,
       "sparkline": [
         138.9,
         138.7,
@@ -6815,7 +6815,7 @@
       "eurSymbol": "TL0.DE",
       "usdSymbol": "TSLA",
       "intradayMethod": "direct_eur_plus_us",
-      "fxRate": 1.0738,
+      "fxRate": 1.0732,
       "sparkline": [
         345.55,
         346.85,
@@ -20794,9 +20794,9 @@
       ],
       "fetchError": null,
       "overnightPhase": "nachhandel",
-      "overnightEur": 350.57,
-      "overnightHighEur": 350.57,
-      "overnightLowEur": 339.91,
+      "overnightEur": 350.76,
+      "overnightHighEur": 350.76,
+      "overnightLowEur": 340.1,
       "overnightAsOf": "2026-12-17T21:01:00.000Z",
       "source": "alpaca-iex"
     },
@@ -20821,7 +20821,7 @@
       "eurSymbol": "6RJ0.F",
       "usdSymbol": "RKLB",
       "intradayMethod": "direct_eur_plus_us",
-      "fxRate": 1.0738,
+      "fxRate": 1.0732,
       "sparkline": [
         51.9,
         51.2,
@@ -31997,7 +31997,7 @@
       "usdSymbol": "MRVL",
       "source": "alpaca-iex",
       "intradayMethod": "direct_eur_plus_us",
-      "fxRate": 1.0738,
+      "fxRate": 1.0732,
       "sparkline": [
         152.74,
         152.06,
