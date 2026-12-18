@@ -1,11 +1,11 @@
 {
-  "asOf": "2026-12-17T23:51:47.720Z",
+  "asOf": "2026-12-18T01:05:36.190Z",
   "example": false,
   "fx": {
     "pair": "EURUSD",
-    "rate": 1.0733,
+    "rate": 1.0738,
     "meaning": "USD je 1 EUR. Umrechnung: Preis_EUR = Preis_USD / rate.",
-    "asOf": "2026-12-17T23:51:47.720Z",
+    "asOf": "2026-12-18T01:05:36.190Z",
     "source": {
       "title": "Yahoo Finance EURUSD=X",
       "url": "https://finance.yahoo.com/quote/EURUSD=X"
@@ -33,7 +33,7 @@
       "eurSymbol": "SPX.DE",
       "usdSymbol": "SPCX",
       "intradayMethod": "direct_eur_plus_us",
-      "fxRate": 1.0733,
+      "fxRate": 1.0738,
       "sparkline": [
         138.9,
         138.7,
@@ -66,7 +66,7 @@
         140.78,
         141.66,
         141.26,
-        141.99
+        142.81
       ],
       "history": {
         "intraday": [
@@ -1112,7 +1112,7 @@
           },
           {
             "t": "2026-12-17T20:59:00.000Z",
-            "eur": 141.99,
+            "eur": 142.81,
             "usd": 152.4,
             "session": "regular"
           }
@@ -6815,7 +6815,7 @@
       "eurSymbol": "TL0.DE",
       "usdSymbol": "TSLA",
       "intradayMethod": "direct_eur_plus_us",
-      "fxRate": 1.0733,
+      "fxRate": 1.0738,
       "sparkline": [
         345.55,
         346.85,
@@ -6848,7 +6848,7 @@
         349.45,
         349,
         350.4,
-        350.73
+        352.75
       ],
       "history": {
         "intraday": [
@@ -8244,25 +8244,25 @@
           },
           {
             "t": "2026-12-17T20:57:00.000Z",
-            "eur": 349.94,
+            "eur": 351.95,
             "usd": 375.59,
             "session": "regular"
           },
           {
             "t": "2026-12-17T20:58:00.000Z",
-            "eur": 350.14,
+            "eur": 352.16,
             "usd": 375.81,
             "session": "regular"
           },
           {
             "t": "2026-12-17T20:59:00.000Z",
-            "eur": 350.19,
+            "eur": 352.2,
             "usd": 375.86,
             "session": "regular"
           },
           {
             "t": "2026-12-17T21:01:00.000Z",
-            "eur": 350.73,
+            "eur": 352.75,
             "usd": 376.44,
             "session": "post"
           }
@@ -20794,9 +20794,9 @@
       ],
       "fetchError": null,
       "overnightPhase": "nachhandel",
-      "overnightEur": 350.73,
-      "overnightHighEur": 350.73,
-      "overnightLowEur": 340.07,
+      "overnightEur": 350.57,
+      "overnightHighEur": 350.57,
+      "overnightLowEur": 339.91,
       "overnightAsOf": "2026-12-17T21:01:00.000Z",
       "source": "alpaca-iex"
     },
@@ -20821,7 +20821,7 @@
       "eurSymbol": "6RJ0.F",
       "usdSymbol": "RKLB",
       "intradayMethod": "direct_eur_plus_us",
-      "fxRate": 1.0733,
+      "fxRate": 1.0738,
       "sparkline": [
         51.9,
         51.2,
@@ -20853,8 +20853,8 @@
         52.1,
         52.5,
         52.7,
-        52.91,
-        52.87
+        53.22,
+        53.18
       ],
       "history": {
         "intraday": [
@@ -21210,25 +21210,25 @@
           },
           {
             "t": "2026-12-17T20:56:00.000Z",
-            "eur": 52.86,
+            "eur": 53.16,
             "usd": 56.73,
             "session": "regular"
           },
           {
             "t": "2026-12-17T20:57:00.000Z",
-            "eur": 52.91,
+            "eur": 53.22,
             "usd": 56.79,
             "session": "regular"
           },
           {
             "t": "2026-12-17T20:58:00.000Z",
-            "eur": 52.91,
+            "eur": 53.21,
             "usd": 56.79,
             "session": "regular"
           },
           {
             "t": "2026-12-17T20:59:00.000Z",
-            "eur": 52.87,
+            "eur": 53.18,
             "usd": 56.75,
             "session": "regular"
           }
@@ -31997,7 +31997,7 @@
       "usdSymbol": "MRVL",
       "source": "alpaca-iex",
       "intradayMethod": "direct_eur_plus_us",
-      "fxRate": 1.0733,
+      "fxRate": 1.0738,
       "sparkline": [
         152.74,
         152.06,
@@ -32030,7 +32030,7 @@
         162.68,
         162.06,
         163.6,
-        164.67
+        165.62
       ],
       "history": {
         "intraday": [
@@ -32901,19 +32901,19 @@
           },
           {
             "t": "2026-12-17T20:57:00.000Z",
-            "eur": 164.66,
+            "eur": 165.61,
             "usd": 176.73,
             "session": "regular"
           },
           {
             "t": "2026-12-17T20:58:00.000Z",
-            "eur": 164.59,
+            "eur": 165.54,
             "usd": 176.66,
             "session": "regular"
           },
           {
             "t": "2026-12-17T20:59:00.000Z",
-            "eur": 164.67,
+            "eur": 165.62,
             "usd": 176.74,
             "session": "regular"
           }
