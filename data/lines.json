@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "example": false,
-  "asOf": "2026-12-18T15:55:20.920Z",
+  "asOf": "2026-12-18T17:28:34.501Z",
   "timezone": "Europe/Berlin",
   "everyMin": 15,
   "window": "Mo–Fr 14:00–22:00",
@@ -9,13 +9,13 @@
   "symbols": {
     "SPCX": {
       "hour": {
-        "hour": 16,
-        "n": 5,
-        "up": 1,
-        "down": 3,
-        "share": 20,
-        "avgUp": 0.07,
-        "avgDown": -0.68
+        "hour": 18,
+        "n": 0,
+        "up": 0,
+        "down": 0,
+        "share": null,
+        "avgUp": null,
+        "avgDown": null
       },
       "ranges": {
         "5 Min": {
@@ -312,13 +312,13 @@
     },
     "TSLA": {
       "hour": {
-        "hour": 16,
-        "n": 5,
-        "up": 2,
-        "down": 2,
-        "share": 40,
-        "avgUp": 0.57,
-        "avgDown": -1.52
+        "hour": 18,
+        "n": 0,
+        "up": 0,
+        "down": 0,
+        "share": null,
+        "avgUp": null,
+        "avgDown": null
       },
       "ranges": {
         "5 Min": {
@@ -655,13 +655,13 @@
     },
     "RKLB": {
       "hour": {
-        "hour": 16,
-        "n": 4,
+        "hour": 18,
+        "n": 2,
         "up": 0,
-        "down": 0,
+        "down": 1,
         "share": 0,
         "avgUp": null,
-        "avgDown": null
+        "avgDown": -4.43
       },
       "ranges": {
         "5 Min": {
@@ -987,13 +987,13 @@
     },
     "MRVL": {
       "hour": {
-        "hour": 16,
-        "n": 5,
-        "up": 2,
-        "down": 1,
-        "share": 40,
-        "avgUp": 1.01,
-        "avgDown": -1.01
+        "hour": 18,
+        "n": 0,
+        "up": 0,
+        "down": 0,
+        "share": null,
+        "avgUp": null,
+        "avgDown": null
       },
       "ranges": {
         "5 Min": {
