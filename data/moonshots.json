@@ -174,12 +174,12 @@
   ],
   "example": false,
   "disclaimer": "Keine Anlageberatung. Hebel kann Totalverlust bedeuten. Vergangenheit, keine Vorhersage.",
-  "asOf": "2026-12-18T21:24:48+01:00",
+  "asOf": "2026-12-18T06:00:00+01:00",
   "fx": {
     "pair": "EURUSD",
-    "rate": 1.0685,
+    "rate": 1.0669,
     "meaning": "USD je 1 EUR. Umrechnung: Preis_EUR = Preis_USD / rate.",
-    "asOf": "2026-12-18T21:24:43+01:00",
+    "asOf": "2026-12-19T06:35:08+01:00",
     "source": {
       "title": "Yahoo Finance EURUSD=X",
       "url": "https://finance.yahoo.com/quote/EURUSD=X"
@@ -333,10 +333,10 @@
           "url": "https://support.traderepublic.com/de-de/87"
         }
       ],
-      "priceUsd": 139.85,
-      "priceEur": 130.89,
+      "priceUsd": 141.34,
+      "priceEur": 131.72,
       "previousCloseUsd": 137.79,
-      "changePct": 1.5,
+      "changePct": 2.58,
       "eurMethod": "usd_div_eurusd",
       "sparkline": [
         141.63,
@@ -362,9 +362,9 @@
         110.97,
         114.58,
         129.1,
-        130.89
+        131.72
       ],
-      "asOf": "2026-12-18T21:24:44+01:00",
+      "asOf": "2026-12-18T06:00:00+01:00",
       "marketSource": {
         "title": "Alpaca Markets IEX NVDA",
         "url": "https://data.alpaca.markets/v2/stocks/NVDA/snapshot?feed=iex"
@@ -512,10 +512,10 @@
           "url": "https://support.traderepublic.com/de-de/87"
         }
       ],
-      "priceUsd": 210.64,
-      "priceEur": 197.14,
+      "priceUsd": 210.11,
+      "priceEur": 195.8,
       "previousCloseUsd": 205.41,
-      "changePct": 2.55,
+      "changePct": 2.29,
       "eurMethod": "usd_div_eurusd",
       "sparkline": [
         193.63,
@@ -541,9 +541,9 @@
         193.31,
         187.35,
         192.56,
-        197.14
+        195.8
       ],
-      "asOf": "2026-12-18T21:24:47+01:00",
+      "asOf": "2026-12-18T06:00:00+01:00",
       "marketSource": {
         "title": "Alpaca Markets IEX TTWO",
         "url": "https://data.alpaca.markets/v2/stocks/TTWO/snapshot?feed=iex"
@@ -697,10 +697,10 @@
           "url": "https://support.traderepublic.com/de-de/87"
         }
       ],
-      "priceUsd": 173.01,
-      "priceEur": 161.92,
+      "priceUsd": 175.28,
+      "priceEur": 163.35,
       "previousCloseUsd": 176.74,
-      "changePct": -2.11,
+      "changePct": -0.83,
       "eurMethod": "usd_div_eurusd",
       "sparkline": [
         131.85,
@@ -726,9 +726,9 @@
         138.84,
         147.91,
         165.57,
-        161.92
+        163.35
       ],
-      "asOf": "2026-12-18T21:24:48+01:00",
+      "asOf": "2026-12-18T06:00:00+01:00",
       "marketSource": {
         "title": "Alpaca Markets IEX MRVL",
         "url": "https://data.alpaca.markets/v2/stocks/MRVL/snapshot?feed=iex"
