@@ -4,36 +4,6 @@
   "notes": "Bewegung von mindestens 2 Prozent am Tag in Euro. notified setzt der Assistent auf true, wenn er Bescheid gegeben hat.",
   "alerts": [
     {
-      "id": "MRVL-2026-12-08",
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "changePct": 2.85,
-      "priceEur": 137.1,
-      "thresholdPct": 2,
-      "direction": "up",
-      "timestamp": "2026-12-08T10:40:36.654Z",
-      "notified": false,
-      "example": false,
-      "sources": [
-        {
-          "title": "Alpaca Markets IEX MRVL",
-          "url": "https://data.alpaca.markets/v2/stocks/MRVL/snapshot?feed=iex"
-        },
-        {
-          "title": "Yahoo Finance 9MW.DE",
-          "url": "https://finance.yahoo.com/quote/9MW.DE"
-        },
-        {
-          "title": "Yahoo Finance EURUSD=X",
-          "url": "https://finance.yahoo.com/quote/EURUSD=X"
-        },
-        {
-          "title": "Yahoo Finance MRVL",
-          "url": "https://finance.yahoo.com/quote/MRVL"
-        }
-      ]
-    },
-    {
       "id": "MRVL-2026-12-09",
       "symbol": "MRVL",
       "name": "Marvell Technology",
@@ -487,8 +457,8 @@
       "id": "RKLB-2026-12-22",
       "symbol": "RKLB",
       "name": "Rocket Lab",
-      "changePct": -3.16,
-      "priceEur": 55.2,
+      "changePct": -7.89,
+      "priceEur": 52.5,
       "thresholdPct": 2,
       "direction": "down",
       "timestamp": "2026-12-22T09:59:46.103Z",
@@ -517,8 +487,8 @@
       "id": "MRVL-2026-12-22",
       "symbol": "MRVL",
       "name": "Marvell Technology",
-      "changePct": -3.1,
-      "priceEur": 154.52,
+      "changePct": -8.19,
+      "priceEur": 147.92,
       "thresholdPct": 2,
       "direction": "down",
       "timestamp": "2026-12-22T09:59:46.103Z",
@@ -530,8 +500,8 @@
           "url": "https://data.alpaca.markets/v2/stocks/MRVL/snapshot?feed=iex"
         },
         {
-          "title": "Yahoo Finance 9MW.DE",
-          "url": "https://finance.yahoo.com/quote/9MW.DE"
+          "title": "Yahoo Finance 9MW.F",
+          "url": "https://finance.yahoo.com/quote/9MW.F"
         },
         {
           "title": "Yahoo Finance EURUSD=X",
@@ -540,6 +510,36 @@
         {
           "title": "Yahoo Finance MRVL",
           "url": "https://finance.yahoo.com/quote/MRVL"
+        }
+      ]
+    },
+    {
+      "id": "SPCX-2026-12-22",
+      "symbol": "SPCX",
+      "name": "SpaceX",
+      "changePct": -2.65,
+      "priceEur": 138.2,
+      "thresholdPct": 2,
+      "direction": "down",
+      "timestamp": "2026-12-22T17:30:23.849Z",
+      "notified": false,
+      "example": false,
+      "sources": [
+        {
+          "title": "Alpaca Markets IEX SPCX",
+          "url": "https://data.alpaca.markets/v2/stocks/SPCX/snapshot?feed=iex"
+        },
+        {
+          "title": "Yahoo Finance SPX.SG",
+          "url": "https://finance.yahoo.com/quote/SPX.SG"
+        },
+        {
+          "title": "Yahoo Finance EURUSD=X",
+          "url": "https://finance.yahoo.com/quote/EURUSD=X"
+        },
+        {
+          "title": "Yahoo Finance SPCX",
+          "url": "https://finance.yahoo.com/quote/SPCX"
         }
       ]
     }
