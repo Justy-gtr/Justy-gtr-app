@@ -4,36 +4,6 @@
   "notes": "Bewegung von mindestens 2 Prozent am Tag in Euro. notified setzt der Assistent auf true, wenn er Bescheid gegeben hat.",
   "alerts": [
     {
-      "id": "SPCX-2026-12-09",
-      "symbol": "SPCX",
-      "name": "SpaceX",
-      "changePct": 5.54,
-      "priceEur": 127.22,
-      "thresholdPct": 2,
-      "direction": "up",
-      "timestamp": "2026-12-09T16:20:55.921Z",
-      "notified": false,
-      "example": false,
-      "sources": [
-        {
-          "title": "Alpaca Markets IEX SPCX",
-          "url": "https://data.alpaca.markets/v2/stocks/SPCX/snapshot?feed=iex"
-        },
-        {
-          "title": "Yahoo Finance SPX.DE",
-          "url": "https://finance.yahoo.com/quote/SPX.DE"
-        },
-        {
-          "title": "Yahoo Finance EURUSD=X",
-          "url": "https://finance.yahoo.com/quote/EURUSD=X"
-        },
-        {
-          "title": "Yahoo Finance SPCX",
-          "url": "https://finance.yahoo.com/quote/SPCX"
-        }
-      ]
-    },
-    {
       "id": "SPCX-2026-12-14",
       "symbol": "SPCX",
       "name": "SpaceX",
@@ -480,6 +450,36 @@
         {
           "title": "Yahoo Finance MRVL",
           "url": "https://finance.yahoo.com/quote/MRVL"
+        }
+      ]
+    },
+    {
+      "id": "SPCX-2026-12-23",
+      "symbol": "SPCX",
+      "name": "SpaceX",
+      "changePct": 7.75,
+      "priceEur": 148.8,
+      "thresholdPct": 2,
+      "direction": "up",
+      "timestamp": "2026-12-23T16:54:50.666Z",
+      "notified": false,
+      "example": false,
+      "sources": [
+        {
+          "title": "Alpaca Markets IEX SPCX",
+          "url": "https://data.alpaca.markets/v2/stocks/SPCX/snapshot?feed=iex"
+        },
+        {
+          "title": "Yahoo Finance SPX.DE",
+          "url": "https://finance.yahoo.com/quote/SPX.DE"
+        },
+        {
+          "title": "Yahoo Finance EURUSD=X",
+          "url": "https://finance.yahoo.com/quote/EURUSD=X"
+        },
+        {
+          "title": "Yahoo Finance SPCX",
+          "url": "https://finance.yahoo.com/quote/SPCX"
         }
       ]
     }
