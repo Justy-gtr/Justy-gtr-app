@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "example": false,
-  "asOf": "2026-12-23T21:53:29.560Z",
+  "asOf": "2026-12-24T05:46:57.579Z",
   "timezone": "Europe/Berlin",
   "everyMin": 15,
   "window": "Mo–Fr 14:00–22:00",
@@ -9,7 +9,7 @@
   "symbols": {
     "SPCX": {
       "hour": {
-        "hour": 22,
+        "hour": 6,
         "n": 0,
         "up": 0,
         "down": 0,
@@ -19,44 +19,12 @@
       },
       "ranges": {
         "5 Min": {
-          "patternId": "fallend",
-          "lines": [
-            {
-              "kind": "trend",
-              "i0": 0,
-              "i1": 51,
-              "eur0": 149.35158200290277,
-              "eur1": 145.13534107402032,
-              "marker": "fest",
-              "n": null,
-              "bounce": null
-            }
-          ]
+          "patternId": "band",
+          "lines": []
         },
         "15 Min": {
-          "patternId": "steigend",
-          "lines": [
-            {
-              "kind": "trend",
-              "i0": 0,
-              "i1": 67,
-              "eur0": 140.17854219948842,
-              "eur1": 148.1279283887469,
-              "marker": "fest",
-              "n": null,
-              "bounce": null
-            },
-            {
-              "kind": "support",
-              "i0": 0,
-              "i1": 67,
-              "eur0": 142.22,
-              "eur1": 142.22,
-              "marker": "2×",
-              "n": 2,
-              "bounce": 2
-            }
-          ]
+          "patternId": "unklar",
+          "lines": []
         },
         "4 Std": {
           "patternId": "inverse-kopf-schulter",
@@ -94,19 +62,8 @@
           ]
         },
         "1T": {
-          "patternId": "fallend",
-          "lines": [
-            {
-              "kind": "trend",
-              "i0": 0,
-              "i1": 51,
-              "eur0": 149.35158200290277,
-              "eur1": 145.13534107402032,
-              "marker": "fest",
-              "n": null,
-              "bounce": null
-            }
-          ]
+          "patternId": "band",
+          "lines": []
         },
         "1 Std": {
           "patternId": "kopf-schulter",
@@ -322,7 +279,7 @@
     },
     "TSLA": {
       "hour": {
-        "hour": 22,
+        "hour": 6,
         "n": 0,
         "up": 0,
         "down": 0,
@@ -332,34 +289,12 @@
       },
       "ranges": {
         "5 Min": {
-          "patternId": "steigend",
-          "lines": [
-            {
-              "kind": "trend",
-              "i0": 0,
-              "i1": 67,
-              "eur0": 366.21781329923334,
-              "eur1": 369.66806905370817,
-              "marker": "fest",
-              "n": null,
-              "bounce": null
-            }
-          ]
+          "patternId": "unklar",
+          "lines": []
         },
         "15 Min": {
-          "patternId": "steigend",
-          "lines": [
-            {
-              "kind": "trend",
-              "i0": 0,
-              "i1": 67,
-              "eur0": 363.0831585677746,
-              "eur1": 368.7291943734019,
-              "marker": "fest",
-              "n": null,
-              "bounce": null
-            }
-          ]
+          "patternId": "unklar",
+          "lines": []
         },
         "4 Std": {
           "patternId": "doppelboden",
@@ -387,19 +322,8 @@
           ]
         },
         "1T": {
-          "patternId": "steigend",
-          "lines": [
-            {
-              "kind": "trend",
-              "i0": 0,
-              "i1": 67,
-              "eur0": 366.21781329923334,
-              "eur1": 369.66806905370817,
-              "marker": "fest",
-              "n": null,
-              "bounce": null
-            }
-          ]
+          "patternId": "unklar",
+          "lines": []
         },
         "1 Std": {
           "patternId": "steigend",
@@ -585,7 +509,7 @@
     },
     "RKLB": {
       "hour": {
-        "hour": 22,
+        "hour": 6,
         "n": 0,
         "up": 0,
         "down": 0,
@@ -599,12 +523,32 @@
           "lines": []
         },
         "15 Min": {
-          "patternId": "unklar",
+          "patternId": "steigend",
           "lines": [
+            {
+              "kind": "trend",
+              "i0": 0,
+              "i1": 67,
+              "eur0": 52.66677749360605,
+              "eur1": 53.62881074168803,
+              "marker": "fest",
+              "n": null,
+              "bounce": null
+            },
+            {
+              "kind": "resistance",
+              "i0": 0,
+              "i1": 67,
+              "eur0": 53.4,
+              "eur1": 53.4,
+              "marker": "fest",
+              "n": 4,
+              "bounce": 4
+            },
             {
               "kind": "support",
               "i0": 0,
-              "i1": 58,
+              "i1": 67,
               "eur0": 53,
               "eur1": 53,
               "marker": "fest",
@@ -856,7 +800,7 @@
     },
     "MRVL": {
       "hour": {
-        "hour": 22,
+        "hour": 6,
         "n": 0,
         "up": 0,
         "down": 0,
@@ -866,32 +810,31 @@
       },
       "ranges": {
         "5 Min": {
+          "patternId": "unklar",
+          "lines": []
+        },
+        "15 Min": {
           "patternId": "steigend",
           "lines": [
             {
               "kind": "trend",
               "i0": 0,
-              "i1": 32,
-              "eur0": 149.18105169340456,
-              "eur1": 152.3322816399288,
+              "i1": 67,
+              "eur0": 148.28976982097169,
+              "eur1": 153.44170076726348,
               "marker": "fest",
               "n": null,
               "bounce": null
-            }
-          ]
-        },
-        "15 Min": {
-          "patternId": "doppelboden",
-          "lines": [
+            },
             {
               "kind": "support",
               "i0": 0,
               "i1": 67,
               "eur0": 149.5,
               "eur1": 149.5,
-              "marker": "fest",
-              "n": 4,
-              "bounce": 3
+              "marker": "2×",
+              "n": 2,
+              "bounce": 2
             }
           ]
         },
@@ -931,19 +874,8 @@
           ]
         },
         "1T": {
-          "patternId": "steigend",
-          "lines": [
-            {
-              "kind": "trend",
-              "i0": 0,
-              "i1": 32,
-              "eur0": 149.18105169340456,
-              "eur1": 152.3322816399288,
-              "marker": "fest",
-              "n": null,
-              "bounce": null
-            }
-          ]
+          "patternId": "unklar",
+          "lines": []
         },
         "1 Std": {
           "patternId": "kopf-schulter",

@@ -542,6 +542,36 @@
           "url": "https://finance.yahoo.com/quote/MRVL"
         }
       ]
+    },
+    {
+      "id": "SPCX-2026-12-24",
+      "symbol": "SPCX",
+      "name": "SpaceX",
+      "changePct": 4.88,
+      "priceEur": 148.8,
+      "thresholdPct": 2,
+      "direction": "up",
+      "timestamp": "2026-12-24T05:44:50.255Z",
+      "notified": false,
+      "example": false,
+      "sources": [
+        {
+          "title": "Alpaca Markets IEX SPCX",
+          "url": "https://data.alpaca.markets/v2/stocks/SPCX/snapshot?feed=iex"
+        },
+        {
+          "title": "Yahoo Finance SPX.DE",
+          "url": "https://finance.yahoo.com/quote/SPX.DE"
+        },
+        {
+          "title": "Yahoo Finance EURUSD=X",
+          "url": "https://finance.yahoo.com/quote/EURUSD=X"
+        },
+        {
+          "title": "Yahoo Finance SPCX",
+          "url": "https://finance.yahoo.com/quote/SPCX"
+        }
+      ]
     }
   ]
 }
