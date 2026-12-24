@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "example": false,
-  "asOf": "2026-12-24T17:15:34.776Z",
+  "asOf": "2026-12-24T18:24:57.209Z",
   "timezone": "Europe/Berlin",
   "everyMin": 15,
   "window": "Mo–Fr 14:00–22:00",
@@ -9,7 +9,7 @@
   "symbols": {
     "SPCX": {
       "hour": {
-        "hour": 18,
+        "hour": 19,
         "n": 0,
         "up": 0,
         "down": 0,
@@ -312,7 +312,7 @@
     },
     "TSLA": {
       "hour": {
-        "hour": 18,
+        "hour": 19,
         "n": 0,
         "up": 0,
         "down": 0,
@@ -542,13 +542,13 @@
     },
     "RKLB": {
       "hour": {
-        "hour": 18,
-        "n": 2,
-        "up": 0,
-        "down": 1,
-        "share": 0,
-        "avgUp": null,
-        "avgDown": -4.43
+        "hour": 19,
+        "n": 1,
+        "up": 1,
+        "down": 0,
+        "share": 100,
+        "avgUp": 3.29,
+        "avgDown": null
       },
       "ranges": {
         "5 Min": {
@@ -813,7 +813,7 @@
     },
     "MRVL": {
       "hour": {
-        "hour": 18,
+        "hour": 19,
         "n": 0,
         "up": 0,
         "down": 0,
