@@ -1,11 +1,11 @@
 {
-  "asOf": "2026-12-25T10:10:45.637Z",
+  "asOf": "2026-12-25T17:15:16.818Z",
   "example": false,
   "fx": {
     "pair": "EURUSD",
     "rate": 1.0716,
     "meaning": "USD je 1 EUR. Umrechnung: Preis_EUR = Preis_USD / rate.",
-    "asOf": "2026-12-25T10:10:45.637Z",
+    "asOf": "2026-12-25T17:15:16.818Z",
     "source": {
       "title": "Yahoo Finance EURUSD=X",
       "url": "https://finance.yahoo.com/quote/EURUSD=X"
@@ -10967,11 +10967,11 @@
         }
       ],
       "fetchError": null,
-      "overnightPhase": "vorboerse",
-      "overnightEur": 145.9,
-      "overnightHighEur": 146.73,
-      "overnightLowEur": 145.43,
-      "overnightAsOf": "2026-12-24T14:29:00.000Z",
+      "overnightPhase": "us",
+      "overnightEur": 144.76,
+      "overnightHighEur": 146.61,
+      "overnightLowEur": 144.55,
+      "overnightAsOf": "2026-12-24T17:59:59.000Z",
       "source": "alpaca-iex"
     },
     {
@@ -27961,11 +27961,11 @@
         }
       ],
       "fetchError": null,
-      "overnightPhase": "vorboerse",
-      "overnightEur": 372.41,
-      "overnightHighEur": 372.79,
-      "overnightLowEur": 368.68,
-      "overnightAsOf": "2026-12-24T14:29:00.000Z",
+      "overnightPhase": "us",
+      "overnightEur": 367.11,
+      "overnightHighEur": 372.59,
+      "overnightLowEur": 366.82,
+      "overnightAsOf": "2026-12-24T17:59:58.000Z",
       "source": "alpaca-iex"
     },
     {
@@ -41900,11 +41900,11 @@
         }
       ],
       "fetchError": null,
-      "overnightPhase": "vorboerse",
-      "overnightEur": 53.2,
-      "overnightHighEur": 54.02,
-      "overnightLowEur": 53.19,
-      "overnightAsOf": "2026-12-24T14:29:00.000Z",
+      "overnightPhase": "us",
+      "overnightEur": 52.68,
+      "overnightHighEur": 53.57,
+      "overnightLowEur": 52.43,
+      "overnightAsOf": "2026-12-24T17:59:58.000Z",
       "source": "alpaca-iex"
     },
     {
@@ -41920,11 +41920,11 @@
       "changePct": 1.41,
       "dayHighEur": 151,
       "dayLowEur": 147.48,
-      "overnightPhase": "vorboerse",
-      "overnightEur": 151.73,
-      "overnightHighEur": 154.62,
-      "overnightLowEur": 151.61,
-      "overnightAsOf": "2026-12-24T14:29:00.000Z",
+      "overnightPhase": "us",
+      "overnightEur": 150.03,
+      "overnightHighEur": 153.03,
+      "overnightLowEur": 148.76,
+      "overnightAsOf": "2026-12-24T17:59:58.000Z",
       "eurMethod": "direct_eur",
       "eurVenue": "Xetra",
       "eurSymbol": "9MW.DE",

@@ -174,7 +174,7 @@
   ],
   "example": false,
   "disclaimer": "Keine Anlageberatung. Hebel kann Totalverlust bedeuten. Vergangenheit, keine Vorhersage.",
-  "asOf": "2026-12-24T06:00:00+01:00",
+  "asOf": "2026-12-24T19:48:14+01:00",
   "fx": {
     "pair": "EURUSD",
     "rate": 1.0716,
@@ -333,10 +333,10 @@
           "url": "https://support.traderepublic.com/de-de/87"
         }
       ],
-      "priceUsd": 141.85,
-      "priceEur": 132.89,
+      "priceUsd": 141.06,
+      "priceEur": 132.15,
       "previousCloseUsd": 140.74,
-      "changePct": 0.79,
+      "changePct": 0.23,
       "eurMethod": "usd_div_eurusd",
       "sparkline": [
         114.43,
@@ -362,9 +362,9 @@
         132.43,
         126.02,
         131.56,
-        132.89
+        132.15
       ],
-      "asOf": "2026-12-24T06:00:00+01:00",
+      "asOf": "2026-12-24T19:48:14+01:00",
       "marketSource": {
         "title": "Alpaca Markets IEX NVDA",
         "url": "https://data.alpaca.markets/v2/stocks/NVDA/snapshot?feed=iex"
@@ -543,7 +543,7 @@
         197.42,
         197.96
       ],
-      "asOf": "2026-12-24T06:00:00+01:00",
+      "asOf": "2026-12-24T18:59:49+01:00",
       "marketSource": {
         "title": "Alpaca Markets IEX TTWO",
         "url": "https://data.alpaca.markets/v2/stocks/TTWO/snapshot?feed=iex"
@@ -728,7 +728,7 @@
         153.77,
         150.61
       ],
-      "asOf": "2026-12-24T06:00:00+01:00",
+      "asOf": "2026-12-24T18:59:58+01:00",
       "marketSource": {
         "title": "Alpaca Markets IEX MRVL",
         "url": "https://data.alpaca.markets/v2/stocks/MRVL/snapshot?feed=iex"
