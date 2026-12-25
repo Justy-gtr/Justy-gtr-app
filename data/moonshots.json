@@ -177,9 +177,9 @@
   "asOf": "2026-12-24T06:00:00+01:00",
   "fx": {
     "pair": "EURUSD",
-    "rate": 1.0704,
+    "rate": 1.0707,
     "meaning": "USD je 1 EUR. Umrechnung: Preis_EUR = Preis_USD / rate.",
-    "asOf": "2026-12-24T23:03:10+01:00",
+    "asOf": "2026-12-25T06:35:08+01:00",
     "source": {
       "title": "Yahoo Finance EURUSD=X",
       "url": "https://finance.yahoo.com/quote/EURUSD=X"
@@ -334,7 +334,7 @@
         }
       ],
       "priceUsd": 141.85,
-      "priceEur": 132.52,
+      "priceEur": 132.89,
       "previousCloseUsd": 140.74,
       "changePct": 0.79,
       "eurMethod": "usd_div_eurusd",
@@ -362,7 +362,7 @@
         132.43,
         126.02,
         131.56,
-        132.52
+        132.89
       ],
       "asOf": "2026-12-24T06:00:00+01:00",
       "marketSource": {
@@ -513,7 +513,7 @@
         }
       ],
       "priceUsd": 211.31,
-      "priceEur": 197.41,
+      "priceEur": 197.96,
       "previousCloseUsd": 211.34,
       "changePct": -0.01,
       "eurMethod": "usd_div_eurusd",
@@ -541,7 +541,7 @@
         196.59,
         198.19,
         197.42,
-        197.41
+        197.96
       ],
       "asOf": "2026-12-24T06:00:00+01:00",
       "marketSource": {
@@ -698,7 +698,7 @@
         }
       ],
       "priceUsd": 160.77,
-      "priceEur": 150.19,
+      "priceEur": 150.61,
       "previousCloseUsd": 164.57,
       "changePct": -2.31,
       "eurMethod": "usd_div_eurusd",
@@ -726,7 +726,7 @@
         163.76,
         150.87,
         153.77,
-        150.19
+        150.61
       ],
       "asOf": "2026-12-24T06:00:00+01:00",
       "marketSource": {
