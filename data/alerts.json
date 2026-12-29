@@ -572,6 +572,36 @@
           "url": "https://finance.yahoo.com/quote/TSLA"
         }
       ]
+    },
+    {
+      "id": "RKLB-2026-12-29",
+      "symbol": "RKLB",
+      "name": "Rocket Lab",
+      "changePct": -4.66,
+      "priceEur": 51.2,
+      "thresholdPct": 2,
+      "direction": "down",
+      "timestamp": "2026-12-29T06:49:31.068Z",
+      "notified": false,
+      "example": false,
+      "sources": [
+        {
+          "title": "Alpaca Markets IEX RKLB",
+          "url": "https://data.alpaca.markets/v2/stocks/RKLB/snapshot?feed=iex"
+        },
+        {
+          "title": "Yahoo Finance 6RJ0.SG",
+          "url": "https://finance.yahoo.com/quote/6RJ0.SG"
+        },
+        {
+          "title": "Yahoo Finance EURUSD=X",
+          "url": "https://finance.yahoo.com/quote/EURUSD=X"
+        },
+        {
+          "title": "Yahoo Finance RKLB",
+          "url": "https://finance.yahoo.com/quote/RKLB"
+        }
+      ]
     }
   ]
 }
