@@ -179,7 +179,7 @@
     "pair": "EURUSD",
     "rate": 1.0629,
     "meaning": "USD je 1 EUR. Umrechnung: Preis_EUR = Preis_USD / rate.",
-    "asOf": "2026-12-30T02:24:44+01:00",
+    "asOf": "2026-12-30T06:52:44+01:00",
     "source": {
       "title": "Yahoo Finance EURUSD=X",
       "url": "https://finance.yahoo.com/quote/EURUSD=X"
@@ -225,8 +225,8 @@
         "catalystLabel": "Nach Zahlen",
         "daysLabel": "Große Tage",
         "note": "Schluss am Zahlentag bis zum nächsten Handelstag.",
-        "from": "2024-11-18",
-        "to": "2026-12-28",
+        "from": "2024-11-19",
+        "to": "2026-12-29",
         "catalyst": {
           "n": 8,
           "up": 1,
@@ -339,7 +339,6 @@
       "changePct": -1.22,
       "eurMethod": "usd_div_eurusd",
       "sparkline": [
-        150.43,
         142.44,
         136.19,
         137.16,
@@ -411,8 +410,8 @@
         "catalystLabel": "Nach Zahlen",
         "daysLabel": "Große Tage",
         "note": "Schluss am Zahlentag bis zum nächsten Handelstag. Der nächste Termin ist ein Start, kein Zahlentag.",
-        "from": "2024-11-18",
-        "to": "2026-12-28",
+        "from": "2024-11-19",
+        "to": "2026-12-29",
         "catalyst": {
           "n": 7,
           "up": 1,
@@ -519,7 +518,6 @@
       "changePct": -0.63,
       "eurMethod": "usd_div_eurusd",
       "sparkline": [
-        190.82,
         202.06,
         207.38,
         209.82,
@@ -591,8 +589,8 @@
         "catalystLabel": "Nach Zahlen",
         "daysLabel": "Große Tage",
         "note": "Schluss am Zahlentag bis zum nächsten Handelstag.",
-        "from": "2024-11-18",
-        "to": "2026-12-28",
+        "from": "2024-11-19",
+        "to": "2026-12-29",
         "catalyst": {
           "n": 8,
           "up": 3,
@@ -705,7 +703,6 @@
       "changePct": -1.41,
       "eurMethod": "usd_div_eurusd",
       "sparkline": [
-        131.92,
         120.62,
         119.44,
         128.09,
