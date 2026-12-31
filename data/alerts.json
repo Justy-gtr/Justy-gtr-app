@@ -4,36 +4,6 @@
   "notes": "Bewegung von mindestens 2 Prozent am Tag in Euro. notified setzt der Assistent auf true, wenn er Bescheid gegeben hat.",
   "alerts": [
     {
-      "id": "SPCX-2026-12-17",
-      "symbol": "SPCX",
-      "name": "SpaceX",
-      "changePct": 2.02,
-      "priceEur": 141.42,
-      "thresholdPct": 2,
-      "direction": "up",
-      "timestamp": "2026-12-17T09:35:05.255Z",
-      "notified": false,
-      "example": false,
-      "sources": [
-        {
-          "title": "Alpaca Markets IEX SPCX",
-          "url": "https://data.alpaca.markets/v2/stocks/SPCX/snapshot?feed=iex"
-        },
-        {
-          "title": "Yahoo Finance SPX.SG",
-          "url": "https://finance.yahoo.com/quote/SPX.SG"
-        },
-        {
-          "title": "Yahoo Finance EURUSD=X",
-          "url": "https://finance.yahoo.com/quote/EURUSD=X"
-        },
-        {
-          "title": "Yahoo Finance SPCX",
-          "url": "https://finance.yahoo.com/quote/SPCX"
-        }
-      ]
-    },
-    {
       "id": "TSLA-2026-12-17",
       "symbol": "TSLA",
       "name": "Tesla",
@@ -420,36 +390,6 @@
         {
           "title": "Yahoo Finance RKLB",
           "url": "https://finance.yahoo.com/quote/RKLB"
-        }
-      ]
-    },
-    {
-      "id": "MRVL-2026-12-31",
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "changePct": 2.55,
-      "priceEur": 152.12,
-      "thresholdPct": 2,
-      "direction": "up",
-      "timestamp": "2026-12-30T23:30:22.548Z",
-      "notified": false,
-      "example": false,
-      "sources": [
-        {
-          "title": "Alpaca Markets IEX MRVL",
-          "url": "https://data.alpaca.markets/v2/stocks/MRVL/snapshot?feed=iex"
-        },
-        {
-          "title": "Yahoo Finance 9MW.DE",
-          "url": "https://finance.yahoo.com/quote/9MW.DE"
-        },
-        {
-          "title": "Yahoo Finance EURUSD=X",
-          "url": "https://finance.yahoo.com/quote/EURUSD=X"
-        },
-        {
-          "title": "Yahoo Finance MRVL",
-          "url": "https://finance.yahoo.com/quote/MRVL"
         }
       ]
     }
